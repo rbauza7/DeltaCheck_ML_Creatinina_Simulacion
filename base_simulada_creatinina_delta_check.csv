@@ -1,0 +1,2034 @@
+﻿id_paciente,sexo,edad,procedencia,fecha_resultado,creatinina,resultado_previo,delta_absoluto,delta_porcentual,tiempo_horas,tasa_cambio,alerta_delta,tipo_evento
+P0001,Masculino,36,Emergencia,2025-05-29 09:00:00,1.03,,,,,,,Sin alerta
+P0001,Masculino,36,Emergencia,2025-05-31 01:00:00,0.64,1.03,-0.39,-37.9,40.0,-0.234,Sí,Posible error
+P0001,Masculino,36,Emergencia,2025-06-01 12:00:00,0.72,0.64,0.08,12.5,35.0,0.055,No,Sin alerta
+P0001,Masculino,36,Emergencia,2025-06-02 09:00:00,0.69,0.72,-0.03,-4.2,21.0,-0.034,No,Sin alerta
+P0002,Masculino,37,Emergencia,2025-01-26 07:00:00,1.21,,,,,,,Sin alerta
+P0002,Masculino,37,Emergencia,2025-01-27 20:00:00,1.24,1.21,0.03,2.5,37.0,0.019,No,Sin alerta
+P0002,Masculino,37,Emergencia,2025-01-28 21:00:00,1.34,1.24,0.1,8.1,25.0,0.096,No,Sin alerta
+P0002,Masculino,37,Emergencia,2025-01-30 16:00:00,1.42,1.34,0.08,6.0,43.0,0.045,No,Sin alerta
+P0002,Masculino,37,Emergencia,2025-01-31 06:00:00,1.45,1.42,0.03,2.1,14.0,0.051,No,Sin alerta
+P0003,Femenino,60,Consulta externa,2025-06-01 05:00:00,0.96,,,,,,,Sin alerta
+P0003,Femenino,60,Consulta externa,2025-06-09 13:00:00,0.91,0.96,-0.05,-5.2,200.0,-0.006,No,Sin alerta
+P0003,Femenino,60,Consulta externa,2025-07-08 15:00:00,1.35,0.91,0.44,48.4,698.0,0.015,Sí,Posible error
+P0004,Femenino,57,Consulta externa,2025-03-22 22:00:00,1.68,,,,,,,Sin alerta
+P0004,Femenino,57,Consulta externa,2025-04-16 07:00:00,1.16,1.68,-0.52,-31.0,585.0,-0.021,Sí,Cambio clínico
+P0004,Femenino,57,Consulta externa,2025-04-20 11:00:00,1.15,1.16,-0.01,-0.9,100.0,-0.002,No,Sin alerta
+P0004,Femenino,57,Consulta externa,2025-05-18 04:00:00,1.11,1.15,-0.04,-3.5,665.0,-0.001,No,Sin alerta
+P0004,Femenino,57,Consulta externa,2025-06-16 14:00:00,1.08,1.11,-0.03,-2.7,706.0,-0.001,No,Sin alerta
+P0005,Masculino,21,Hospitalización,2025-01-13 17:00:00,1.96,,,,,,,Sin alerta
+P0005,Masculino,21,Hospitalización,2025-01-15 20:00:00,2.07,1.96,0.11,5.6,51.0,0.052,No,Sin alerta
+P0006,Femenino,73,Consulta externa,2025-01-29 22:00:00,0.99,,,,,,,Sin alerta
+P0006,Femenino,73,Consulta externa,2025-02-03 08:00:00,1.04,0.99,0.05,5.1,106.0,0.011,No,Sin alerta
+P0006,Femenino,73,Consulta externa,2025-02-12 20:00:00,0.62,1.04,-0.42,-40.4,228.0,-0.044,Sí,Cambio clínico
+P0006,Femenino,73,Consulta externa,2025-03-08 02:00:00,0.64,0.62,0.02,3.2,558.0,0.001,No,Sin alerta
+P0007,Femenino,40,Consulta externa,2025-05-04 10:00:00,0.82,,,,,,,Sin alerta
+P0007,Femenino,40,Consulta externa,2025-06-03 08:00:00,0.85,0.82,0.03,3.7,718.0,0.001,No,Sin alerta
+P0007,Femenino,40,Consulta externa,2025-06-12 10:00:00,1.41,0.85,0.56,65.9,218.0,0.062,Sí,Cambio clínico
+P0008,Masculino,75,Hospitalización,2025-04-19 09:00:00,1.26,,,,,,,Sin alerta
+P0008,Masculino,75,Hospitalización,2025-04-21 12:00:00,1.26,1.26,0.0,0.0,51.0,0.0,No,Sin alerta
+P0008,Masculino,75,Hospitalización,2025-04-24 03:00:00,1.26,1.26,0.0,0.0,63.0,0.0,No,Sin alerta
+P0009,Masculino,23,Hospitalización,2025-03-30 06:00:00,1.0,,,,,,,Sin alerta
+P0009,Masculino,23,Hospitalización,2025-04-01 13:00:00,0.81,1.0,-0.19,-19.0,55.0,-0.083,No,Sin alerta
+P0009,Masculino,23,Hospitalización,2025-04-02 21:00:00,0.74,0.81,-0.07,-8.6,32.0,-0.053,No,Sin alerta
+P0009,Masculino,23,Hospitalización,2025-04-05 12:00:00,2.26,0.74,1.52,205.4,63.0,0.579,Sí,Cambio extremo
+P0009,Masculino,23,Hospitalización,2025-04-08 02:00:00,2.15,2.26,-0.11,-4.9,62.0,-0.043,No,Sin alerta
+P0010,Masculino,66,Emergencia,2025-03-03 14:00:00,1.25,,,,,,,Sin alerta
+P0010,Masculino,66,Emergencia,2025-03-05 02:00:00,1.1,1.25,-0.15,-12.0,36.0,-0.1,No,Sin alerta
+P0010,Masculino,66,Emergencia,2025-03-05 21:00:00,1.1,1.1,0.0,0.0,19.0,0.0,No,Sin alerta
+P0010,Masculino,66,Emergencia,2025-03-07 08:00:00,0.78,1.1,-0.32,-29.1,35.0,-0.219,Sí,Cambio clínico
+P0010,Masculino,66,Emergencia,2025-03-08 03:00:00,0.88,0.78,0.1,12.8,19.0,0.126,No,Sin alerta
+P0010,Masculino,66,Emergencia,2025-03-08 20:00:00,0.83,0.88,-0.05,-5.7,17.0,-0.071,No,Sin alerta
+P0011,Masculino,35,Consulta externa,2025-04-28 02:00:00,0.87,,,,,,,Sin alerta
+P0011,Masculino,35,Consulta externa,2025-05-21 06:00:00,0.62,0.87,-0.25,-28.7,556.0,-0.011,Sí,Cambio clínico
+P0011,Masculino,35,Consulta externa,2025-05-27 18:00:00,0.98,0.62,0.36,58.1,156.0,0.055,Sí,Cambio clínico
+P0011,Masculino,35,Consulta externa,2025-06-04 16:00:00,1.01,0.98,0.03,3.1,190.0,0.004,No,Sin alerta
+P0011,Masculino,35,Consulta externa,2025-07-01 04:00:00,1.64,1.01,0.63,62.4,636.0,0.024,Sí,Cambio clínico
+P0012,Femenino,35,Consulta externa,2025-01-02 07:00:00,0.82,,,,,,,Sin alerta
+P0012,Femenino,35,Consulta externa,2025-01-07 04:00:00,0.8,0.82,-0.02,-2.4,117.0,-0.004,No,Sin alerta
+P0012,Femenino,35,Consulta externa,2025-01-21 00:00:00,0.86,0.8,0.06,7.5,332.0,0.004,No,Sin alerta
+P0012,Femenino,35,Consulta externa,2025-02-10 15:00:00,0.78,0.86,-0.08,-9.3,495.0,-0.004,No,Sin alerta
+P0013,Femenino,75,Consulta externa,2025-01-22 21:00:00,1.58,,,,,,,Sin alerta
+P0013,Femenino,75,Consulta externa,2025-02-09 18:00:00,1.57,1.58,-0.01,-0.6,429.0,-0.001,No,Sin alerta
+P0013,Femenino,75,Consulta externa,2025-02-17 01:00:00,1.61,1.57,0.04,2.5,175.0,0.005,No,Sin alerta
+P0013,Femenino,75,Consulta externa,2025-03-07 09:00:00,1.51,1.61,-0.1,-6.2,440.0,-0.005,No,Sin alerta
+P0014,Masculino,52,Hospitalización,2025-03-03 16:00:00,0.76,,,,,,,Sin alerta
+P0014,Masculino,52,Hospitalización,2025-03-06 08:00:00,0.77,0.76,0.01,1.3,64.0,0.004,No,Sin alerta
+P0015,Masculino,40,Hospitalización,2025-02-16 02:00:00,0.79,,,,,,,Sin alerta
+P0015,Masculino,40,Hospitalización,2025-02-18 19:00:00,0.81,0.79,0.02,2.5,65.0,0.007,No,Sin alerta
+P0015,Masculino,40,Hospitalización,2025-02-19 13:00:00,0.83,0.81,0.02,2.5,18.0,0.027,No,Sin alerta
+P0016,Masculino,51,Consulta externa,2025-05-16 22:00:00,1.02,,,,,,,Sin alerta
+P0016,Masculino,51,Consulta externa,2025-06-12 09:00:00,1.09,1.02,0.07,6.9,635.0,0.003,No,Sin alerta
+P0016,Masculino,51,Consulta externa,2025-06-27 15:00:00,1.1,1.09,0.01,0.9,366.0,0.001,No,Sin alerta
+P0017,Femenino,58,Hospitalización,2025-02-25 21:00:00,0.66,,,,,,,Sin alerta
+P0017,Femenino,58,Hospitalización,2025-02-26 17:00:00,1.22,0.66,0.56,84.8,20.0,0.672,Sí,Posible error
+P0017,Femenino,58,Hospitalización,2025-02-28 11:00:00,1.68,1.22,0.46,37.7,42.0,0.263,Sí,Cambio clínico
+P0017,Femenino,58,Hospitalización,2025-03-02 00:00:00,1.68,1.68,0.0,0.0,37.0,0.0,No,Sin alerta
+P0017,Femenino,58,Hospitalización,2025-03-04 16:00:00,1.76,1.68,0.08,4.8,64.0,0.03,No,Sin alerta
+P0017,Femenino,58,Hospitalización,2025-03-06 21:00:00,1.58,1.76,-0.18,-10.2,53.0,-0.082,No,Sin alerta
+P0018,Masculino,76,Hospitalización,2025-02-02 02:00:00,1.09,,,,,,,Sin alerta
+P0018,Masculino,76,Hospitalización,2025-02-04 15:00:00,1.68,1.09,0.59,54.1,61.0,0.232,Sí,Cambio clínico
+P0018,Masculino,76,Hospitalización,2025-02-05 18:00:00,1.56,1.68,-0.12,-7.1,27.0,-0.107,No,Sin alerta
+P0019,Masculino,26,Consulta externa,2025-02-06 07:00:00,1.15,,,,,,,Sin alerta
+P0019,Masculino,26,Consulta externa,2025-03-02 00:00:00,1.25,1.15,0.1,8.7,569.0,0.004,No,Sin alerta
+P0020,Femenino,29,Consulta externa,2025-04-27 08:00:00,0.83,,,,,,,Sin alerta
+P0020,Femenino,29,Consulta externa,2025-05-08 08:00:00,0.59,0.83,-0.24,-28.9,264.0,-0.022,Sí,Cambio clínico
+P0020,Femenino,29,Consulta externa,2025-05-19 05:00:00,0.64,0.59,0.05,8.5,261.0,0.005,No,Sin alerta
+P0020,Femenino,29,Consulta externa,2025-06-12 02:00:00,0.63,0.64,-0.01,-1.6,573.0,-0.0,No,Sin alerta
+P0020,Femenino,29,Consulta externa,2025-07-06 06:00:00,0.6,0.63,-0.03,-4.8,580.0,-0.001,No,Sin alerta
+P0020,Femenino,29,Consulta externa,2025-07-22 07:00:00,0.61,0.6,0.01,1.7,385.0,0.001,No,Sin alerta
+P0021,Masculino,23,Hospitalización,2025-04-18 02:00:00,1.14,,,,,,,Sin alerta
+P0021,Masculino,23,Hospitalización,2025-04-20 13:00:00,1.08,1.14,-0.06,-5.3,59.0,-0.024,No,Sin alerta
+P0021,Masculino,23,Hospitalización,2025-04-22 22:00:00,0.81,1.08,-0.27,-25.0,57.0,-0.114,Sí,Cambio clínico
+P0021,Masculino,23,Hospitalización,2025-04-24 12:00:00,0.87,0.81,0.06,7.4,38.0,0.038,No,Sin alerta
+P0021,Masculino,23,Hospitalización,2025-04-26 23:00:00,0.82,0.87,-0.05,-5.7,59.0,-0.02,No,Sin alerta
+P0022,Femenino,76,Hospitalización,2025-06-04 14:00:00,0.78,,,,,,,Sin alerta
+P0022,Femenino,76,Hospitalización,2025-06-05 21:00:00,0.73,0.78,-0.05,-6.4,31.0,-0.039,No,Sin alerta
+P0022,Femenino,76,Hospitalización,2025-06-08 17:00:00,0.86,0.73,0.13,17.8,68.0,0.046,No,Sin alerta
+P0022,Femenino,76,Hospitalización,2025-06-11 09:00:00,0.84,0.86,-0.02,-2.3,64.0,-0.008,No,Sin alerta
+P0022,Femenino,76,Hospitalización,2025-06-13 14:00:00,0.63,0.84,-0.21,-25.0,53.0,-0.095,Sí,Cambio clínico
+P0022,Femenino,76,Hospitalización,2025-06-16 08:00:00,0.74,0.63,0.11,17.5,66.0,0.04,No,Sin alerta
+P0023,Masculino,43,UCI,2025-01-08 04:00:00,0.93,,,,,,,Sin alerta
+P0023,Masculino,43,UCI,2025-01-08 11:00:00,1.0,0.93,0.07,7.5,7.0,0.24,No,Sin alerta
+P0023,Masculino,43,UCI,2025-01-09 06:00:00,1.09,1.0,0.09,9.0,19.0,0.114,No,Sin alerta
+P0024,Femenino,38,Hospitalización,2025-02-25 01:00:00,0.58,,,,,,,Sin alerta
+P0024,Femenino,38,Hospitalización,2025-02-26 00:00:00,0.69,0.58,0.11,19.0,23.0,0.115,No,Sin alerta
+P0024,Femenino,38,Hospitalización,2025-02-27 09:00:00,0.65,0.69,-0.04,-5.8,33.0,-0.029,No,Sin alerta
+P0024,Femenino,38,Hospitalización,2025-02-28 23:00:00,0.62,0.65,-0.03,-4.6,38.0,-0.019,No,Sin alerta
+P0024,Femenino,38,Hospitalización,2025-03-01 17:00:00,0.59,0.62,-0.03,-4.8,18.0,-0.04,No,Sin alerta
+P0024,Femenino,38,Hospitalización,2025-03-03 12:00:00,0.42,0.59,-0.17,-28.8,43.0,-0.095,Sí,Posible error
+P0025,Masculino,27,Emergencia,2025-05-08 11:00:00,1.18,,,,,,,Sin alerta
+P0025,Masculino,27,Emergencia,2025-05-09 15:00:00,1.2,1.18,0.02,1.7,28.0,0.017,No,Sin alerta
+P0025,Masculino,27,Emergencia,2025-05-11 12:00:00,1.32,1.2,0.12,10.0,45.0,0.064,No,Sin alerta
+P0025,Masculino,27,Emergencia,2025-05-13 04:00:00,1.26,1.32,-0.06,-4.5,40.0,-0.036,No,Sin alerta
+P0026,Masculino,75,Hospitalización,2025-06-28 10:00:00,1.2,,,,,,,Sin alerta
+P0026,Masculino,75,Hospitalización,2025-06-29 07:00:00,1.32,1.2,0.12,10.0,21.0,0.137,No,Sin alerta
+P0026,Masculino,75,Hospitalización,2025-07-01 02:00:00,1.3,1.32,-0.02,-1.5,43.0,-0.011,No,Sin alerta
+P0026,Masculino,75,Hospitalización,2025-07-03 05:00:00,1.42,1.3,0.12,9.2,51.0,0.056,No,Sin alerta
+P0026,Masculino,75,Hospitalización,2025-07-05 07:00:00,0.95,1.42,-0.47,-33.1,50.0,-0.226,Sí,Cambio clínico
+P0026,Masculino,75,Hospitalización,2025-07-06 13:00:00,0.97,0.95,0.02,2.1,30.0,0.016,No,Sin alerta
+P0027,Femenino,57,Emergencia,2025-05-02 17:00:00,0.68,,,,,,,Sin alerta
+P0027,Femenino,57,Emergencia,2025-05-03 22:00:00,0.73,0.68,0.05,7.4,29.0,0.041,No,Sin alerta
+P0028,Femenino,55,Consulta externa,2025-03-24 22:00:00,1.08,,,,,,,Sin alerta
+P0028,Femenino,55,Consulta externa,2025-04-11 04:00:00,1.16,1.08,0.08,7.4,414.0,0.005,No,Sin alerta
+P0028,Femenino,55,Consulta externa,2025-04-17 20:00:00,1.14,1.16,-0.02,-1.7,160.0,-0.003,No,Sin alerta
+P0029,Femenino,38,Hospitalización,2025-06-06 13:00:00,0.83,,,,,,,Sin alerta
+P0029,Femenino,38,Hospitalización,2025-06-08 17:00:00,0.88,0.83,0.05,6.0,52.0,0.023,No,Sin alerta
+P0029,Femenino,38,Hospitalización,2025-06-11 15:00:00,0.76,0.88,-0.12,-13.6,70.0,-0.041,No,Sin alerta
+P0030,Masculino,89,Consulta externa,2025-04-09 13:00:00,3.05,,,,,,,Sin alerta
+P0030,Masculino,89,Consulta externa,2025-05-04 21:00:00,2.72,3.05,-0.33,-10.8,608.0,-0.013,Sí,Sin alerta
+P0030,Masculino,89,Consulta externa,2025-05-08 13:00:00,2.56,2.72,-0.16,-5.9,88.0,-0.044,No,Sin alerta
+P0030,Masculino,89,Consulta externa,2025-05-15 12:00:00,2.67,2.56,0.11,4.3,167.0,0.016,No,Sin alerta
+P0031,Masculino,51,UCI,2025-03-23 20:00:00,1.19,,,,,,,Sin alerta
+P0031,Masculino,51,UCI,2025-03-24 18:00:00,3.96,1.19,2.77,232.8,22.0,3.022,Sí,Cambio extremo
+P0031,Masculino,51,UCI,2025-03-25 18:00:00,4.16,3.96,0.2,5.1,24.0,0.2,No,Sin alerta
+P0031,Masculino,51,UCI,2025-03-26 16:00:00,3.26,4.16,-0.9,-21.6,22.0,-0.982,Sí,Cambio clínico
+P0031,Masculino,51,UCI,2025-03-27 10:00:00,3.34,3.26,0.08,2.5,18.0,0.107,No,Sin alerta
+P0031,Masculino,51,UCI,2025-03-28 08:00:00,0.86,3.34,-2.48,-74.3,22.0,-2.705,Sí,Posible error
+P0032,Femenino,61,Hospitalización,2025-06-21 10:00:00,0.96,,,,,,,Sin alerta
+P0032,Femenino,61,Hospitalización,2025-06-22 07:00:00,0.98,0.96,0.02,2.1,21.0,0.023,No,Sin alerta
+P0032,Femenino,61,Hospitalización,2025-06-25 02:00:00,0.63,0.98,-0.35,-35.7,67.0,-0.125,Sí,Cambio clínico
+P0032,Femenino,61,Hospitalización,2025-06-27 02:00:00,0.6,0.63,-0.03,-4.8,48.0,-0.015,No,Sin alerta
+P0033,Masculino,78,UCI,2025-06-15 15:00:00,1.26,,,,,,,Sin alerta
+P0033,Masculino,78,UCI,2025-06-16 04:00:00,1.16,1.26,-0.1,-7.9,13.0,-0.185,No,Sin alerta
+P0033,Masculino,78,UCI,2025-06-16 13:00:00,1.26,1.16,0.1,8.6,9.0,0.267,No,Sin alerta
+P0033,Masculino,78,UCI,2025-06-16 21:00:00,1.12,1.26,-0.14,-11.1,8.0,-0.42,No,Sin alerta
+P0033,Masculino,78,UCI,2025-06-17 13:00:00,1.1,1.12,-0.02,-1.8,16.0,-0.03,No,Sin alerta
+P0034,Masculino,89,Hospitalización,2025-04-23 09:00:00,1.01,,,,,,,Sin alerta
+P0034,Masculino,89,Hospitalización,2025-04-25 05:00:00,1.0,1.01,-0.01,-1.0,44.0,-0.005,No,Sin alerta
+P0035,Masculino,40,Hospitalización,2025-05-28 19:00:00,0.99,,,,,,,Sin alerta
+P0035,Masculino,40,Hospitalización,2025-05-30 18:00:00,0.99,0.99,0.0,0.0,47.0,0.0,No,Sin alerta
+P0036,Masculino,31,Hospitalización,2025-05-26 08:00:00,2.67,,,,,,,Sin alerta
+P0036,Masculino,31,Hospitalización,2025-05-28 19:00:00,2.6,2.67,-0.07,-2.6,59.0,-0.028,No,Sin alerta
+P0036,Masculino,31,Hospitalización,2025-05-30 19:00:00,2.39,2.6,-0.21,-8.1,48.0,-0.105,No,Sin alerta
+P0037,Femenino,45,Hospitalización,2025-05-14 15:00:00,1.07,,,,,,,Sin alerta
+P0037,Femenino,45,Hospitalización,2025-05-16 02:00:00,1.05,1.07,-0.02,-1.9,35.0,-0.014,No,Sin alerta
+P0037,Femenino,45,Hospitalización,2025-05-16 22:00:00,0.7,1.05,-0.35,-33.3,20.0,-0.42,Sí,Cambio clínico
+P0037,Femenino,45,Hospitalización,2025-05-19 17:00:00,0.74,0.7,0.04,5.7,67.0,0.014,No,Sin alerta
+P0038,Femenino,60,Hospitalización,2025-03-17 23:00:00,1.12,,,,,,,Sin alerta
+P0038,Femenino,60,Hospitalización,2025-03-20 00:00:00,1.0,1.12,-0.12,-10.7,49.0,-0.059,No,Sin alerta
+P0038,Femenino,60,Hospitalización,2025-03-21 02:00:00,1.09,1.0,0.09,9.0,26.0,0.083,No,Sin alerta
+P0038,Femenino,60,Hospitalización,2025-03-21 21:00:00,0.88,1.09,-0.21,-19.3,19.0,-0.265,No,Sin alerta
+P0039,Masculino,81,Hospitalización,2025-04-28 17:00:00,1.14,,,,,,,Sin alerta
+P0039,Masculino,81,Hospitalización,2025-04-30 21:00:00,2.33,1.14,1.19,104.4,52.0,0.549,Sí,Posible error
+P0039,Masculino,81,Hospitalización,2025-05-02 13:00:00,1.71,2.33,-0.62,-26.6,40.0,-0.372,Sí,Cambio clínico
+P0039,Masculino,81,Hospitalización,2025-05-04 10:00:00,1.74,1.71,0.03,1.8,45.0,0.016,No,Sin alerta
+P0039,Masculino,81,Hospitalización,2025-05-07 02:00:00,1.67,1.74,-0.07,-4.0,64.0,-0.026,No,Sin alerta
+P0039,Masculino,81,Hospitalización,2025-05-08 23:00:00,2.73,1.67,1.06,63.5,45.0,0.565,Sí,Posible error
+P0040,Femenino,61,Hospitalización,2025-02-02 02:00:00,0.87,,,,,,,Sin alerta
+P0040,Femenino,61,Hospitalización,2025-02-03 10:00:00,1.0,0.87,0.13,14.9,32.0,0.098,No,Sin alerta
+P0041,Femenino,39,Hospitalización,2025-05-11 10:00:00,0.9,,,,,,,Sin alerta
+P0041,Femenino,39,Hospitalización,2025-05-13 22:00:00,0.84,0.9,-0.06,-6.7,60.0,-0.024,No,Sin alerta
+P0041,Femenino,39,Hospitalización,2025-05-15 12:00:00,0.83,0.84,-0.01,-1.2,38.0,-0.006,No,Sin alerta
+P0041,Femenino,39,Hospitalización,2025-05-18 01:00:00,0.84,0.83,0.01,1.2,61.0,0.004,No,Sin alerta
+P0041,Femenino,39,Hospitalización,2025-05-20 03:00:00,0.9,0.84,0.06,7.1,50.0,0.029,No,Sin alerta
+P0041,Femenino,39,Hospitalización,2025-05-22 09:00:00,0.96,0.9,0.06,6.7,54.0,0.027,No,Sin alerta
+P0042,Femenino,39,Consulta externa,2025-02-20 08:00:00,0.79,,,,,,,Sin alerta
+P0042,Femenino,39,Consulta externa,2025-03-01 05:00:00,2.07,0.79,1.28,162.0,213.0,0.144,Sí,Cambio extremo
+P0042,Femenino,39,Consulta externa,2025-03-15 16:00:00,2.17,2.07,0.1,4.8,347.0,0.007,No,Sin alerta
+P0042,Femenino,39,Consulta externa,2025-03-22 03:00:00,2.06,2.17,-0.11,-5.1,155.0,-0.017,No,Sin alerta
+P0042,Femenino,39,Consulta externa,2025-03-25 06:00:00,1.9,2.06,-0.16,-7.8,75.0,-0.051,No,Sin alerta
+P0043,Femenino,25,UCI,2025-05-17 03:00:00,0.85,,,,,,,Sin alerta
+P0043,Femenino,25,UCI,2025-05-17 23:00:00,0.76,0.85,-0.09,-10.6,20.0,-0.108,No,Sin alerta
+P0043,Femenino,25,UCI,2025-05-18 17:00:00,0.76,0.76,0.0,0.0,18.0,0.0,No,Sin alerta
+P0043,Femenino,25,UCI,2025-05-19 11:00:00,0.75,0.76,-0.01,-1.3,18.0,-0.013,No,Sin alerta
+P0043,Femenino,25,UCI,2025-05-19 20:00:00,0.82,0.75,0.07,9.3,9.0,0.187,No,Sin alerta
+P0043,Femenino,25,UCI,2025-05-20 17:00:00,0.75,0.82,-0.07,-8.5,21.0,-0.08,No,Sin alerta
+P0044,Femenino,40,Hospitalización,2025-05-20 01:00:00,1.58,,,,,,,Sin alerta
+P0044,Femenino,40,Hospitalización,2025-05-22 22:00:00,1.66,1.58,0.08,5.1,69.0,0.028,No,Sin alerta
+P0044,Femenino,40,Hospitalización,2025-05-24 10:00:00,0.48,1.66,-1.18,-71.1,36.0,-0.787,Sí,Cambio extremo
+P0044,Femenino,40,Hospitalización,2025-05-27 00:00:00,0.53,0.48,0.05,10.4,62.0,0.019,No,Sin alerta
+P0044,Femenino,40,Hospitalización,2025-05-28 02:00:00,0.53,0.53,0.0,0.0,26.0,0.0,No,Sin alerta
+P0044,Femenino,40,Hospitalización,2025-05-29 10:00:00,0.54,0.53,0.01,1.9,32.0,0.008,No,Sin alerta
+P0045,Masculino,54,Hospitalización,2025-06-13 13:00:00,0.79,,,,,,,Sin alerta
+P0045,Masculino,54,Hospitalización,2025-06-15 18:00:00,0.82,0.79,0.03,3.8,53.0,0.014,No,Sin alerta
+P0046,Masculino,63,Hospitalización,2025-03-31 20:00:00,1.12,,,,,,,Sin alerta
+P0046,Masculino,63,Hospitalización,2025-04-03 00:00:00,1.18,1.12,0.06,5.4,52.0,0.028,No,Sin alerta
+P0046,Masculino,63,Hospitalización,2025-04-04 11:00:00,1.22,1.18,0.04,3.4,35.0,0.027,No,Sin alerta
+P0046,Masculino,63,Hospitalización,2025-04-05 08:00:00,1.24,1.22,0.02,1.6,21.0,0.023,No,Sin alerta
+P0046,Masculino,63,Hospitalización,2025-04-06 15:00:00,0.59,1.24,-0.65,-52.4,31.0,-0.503,Sí,Cambio extremo
+P0046,Masculino,63,Hospitalización,2025-04-09 06:00:00,0.6,0.59,0.01,1.7,63.0,0.004,No,Sin alerta
+P0047,Masculino,86,Consulta externa,2025-01-05 01:00:00,1.32,,,,,,,Sin alerta
+P0047,Masculino,86,Consulta externa,2025-01-24 13:00:00,1.49,1.32,0.17,12.9,468.0,0.009,No,Sin alerta
+P0047,Masculino,86,Consulta externa,2025-02-20 18:00:00,1.43,1.49,-0.06,-4.0,653.0,-0.002,No,Sin alerta
+P0047,Masculino,86,Consulta externa,2025-03-17 16:00:00,1.48,1.43,0.05,3.5,598.0,0.002,No,Sin alerta
+P0048,Femenino,19,Emergencia,2025-02-10 07:00:00,1.01,,,,,,,Sin alerta
+P0048,Femenino,19,Emergencia,2025-02-10 19:00:00,0.93,1.01,-0.08,-7.9,12.0,-0.16,No,Sin alerta
+P0048,Femenino,19,Emergencia,2025-02-12 19:00:00,0.92,0.93,-0.01,-1.1,48.0,-0.005,No,Sin alerta
+P0049,Masculino,34,Hospitalización,2025-06-24 23:00:00,1.44,,,,,,,Sin alerta
+P0049,Masculino,34,Hospitalización,2025-06-25 20:00:00,1.32,1.44,-0.12,-8.3,21.0,-0.137,No,Sin alerta
+P0049,Masculino,34,Hospitalización,2025-06-27 11:00:00,1.43,1.32,0.11,8.3,39.0,0.068,No,Sin alerta
+P0050,Femenino,78,Consulta externa,2025-03-19 23:00:00,0.88,,,,,,,Sin alerta
+P0050,Femenino,78,Consulta externa,2025-04-15 02:00:00,0.9,0.88,0.02,2.3,627.0,0.001,No,Sin alerta
+P0050,Femenino,78,Consulta externa,2025-05-13 21:00:00,0.87,0.9,-0.03,-3.3,691.0,-0.001,No,Sin alerta
+P0050,Femenino,78,Consulta externa,2025-05-30 22:00:00,0.66,0.87,-0.21,-24.1,409.0,-0.012,Sí,Cambio clínico
+P0050,Femenino,78,Consulta externa,2025-06-22 06:00:00,0.7,0.66,0.04,6.1,536.0,0.002,No,Sin alerta
+P0051,Masculino,48,Hospitalización,2025-04-21 15:00:00,1.02,,,,,,,Sin alerta
+P0051,Masculino,48,Hospitalización,2025-04-24 02:00:00,0.98,1.02,-0.04,-3.9,59.0,-0.016,No,Sin alerta
+P0051,Masculino,48,Hospitalización,2025-04-26 16:00:00,3.1,0.98,2.12,216.3,62.0,0.821,Sí,Cambio extremo
+P0052,Masculino,21,Hospitalización,2025-04-21 07:00:00,0.99,,,,,,,Sin alerta
+P0052,Masculino,21,Hospitalización,2025-04-22 12:00:00,0.95,0.99,-0.04,-4.0,29.0,-0.033,No,Sin alerta
+P0052,Masculino,21,Hospitalización,2025-04-23 14:00:00,0.92,0.95,-0.03,-3.2,26.0,-0.028,No,Sin alerta
+P0053,Masculino,28,Consulta externa,2025-03-01 18:00:00,1.04,,,,,,,Sin alerta
+P0053,Masculino,28,Consulta externa,2025-03-26 11:00:00,1.03,1.04,-0.01,-1.0,593.0,-0.0,No,Sin alerta
+P0053,Masculino,28,Consulta externa,2025-04-17 18:00:00,1.12,1.03,0.09,8.7,535.0,0.004,No,Sin alerta
+P0053,Masculino,28,Consulta externa,2025-05-08 23:00:00,1.17,1.12,0.05,4.5,509.0,0.002,No,Sin alerta
+P0053,Masculino,28,Consulta externa,2025-06-06 00:00:00,1.15,1.17,-0.02,-1.7,673.0,-0.001,No,Sin alerta
+P0054,Masculino,51,Emergencia,2025-03-29 03:00:00,0.73,,,,,,,Sin alerta
+P0054,Masculino,51,Emergencia,2025-03-30 10:00:00,0.78,0.73,0.05,6.8,31.0,0.039,No,Sin alerta
+P0054,Masculino,51,Emergencia,2025-04-01 08:00:00,0.82,0.78,0.04,5.1,46.0,0.021,No,Sin alerta
+P0055,Femenino,62,Consulta externa,2025-02-05 07:00:00,1.0,,,,,,,Sin alerta
+P0055,Femenino,62,Consulta externa,2025-02-23 18:00:00,1.0,1.0,0.0,0.0,443.0,0.0,No,Sin alerta
+P0055,Femenino,62,Consulta externa,2025-03-19 17:00:00,1.72,1.0,0.72,72.0,575.0,0.03,Sí,Cambio clínico
+P0055,Femenino,62,Consulta externa,2025-03-31 15:00:00,5.08,1.72,3.36,195.3,286.0,0.282,Sí,Cambio extremo
+P0055,Femenino,62,Consulta externa,2025-04-17 20:00:00,4.58,5.08,-0.5,-9.8,413.0,-0.029,Sí,Sin alerta
+P0056,Femenino,55,Hospitalización,2025-04-05 06:00:00,0.56,,,,,,,Sin alerta
+P0056,Femenino,55,Hospitalización,2025-04-07 16:00:00,0.6,0.56,0.04,7.1,58.0,0.017,No,Sin alerta
+P0056,Femenino,55,Hospitalización,2025-04-09 13:00:00,0.61,0.6,0.01,1.7,45.0,0.005,No,Sin alerta
+P0056,Femenino,55,Hospitalización,2025-04-11 08:00:00,0.63,0.61,0.02,3.3,43.0,0.011,No,Sin alerta
+P0056,Femenino,55,Hospitalización,2025-04-14 03:00:00,0.61,0.63,-0.02,-3.2,67.0,-0.007,No,Sin alerta
+P0056,Femenino,55,Hospitalización,2025-04-15 17:00:00,0.62,0.61,0.01,1.6,38.0,0.006,No,Sin alerta
+P0057,Masculino,49,Emergencia,2025-01-16 17:00:00,1.01,,,,,,,Sin alerta
+P0057,Masculino,49,Emergencia,2025-01-17 02:00:00,1.51,1.01,0.5,49.5,9.0,1.333,Sí,Cambio clínico
+P0057,Masculino,49,Emergencia,2025-01-17 11:00:00,1.54,1.51,0.03,2.0,9.0,0.08,No,Sin alerta
+P0058,Masculino,53,Hospitalización,2025-06-22 07:00:00,1.04,,,,,,,Sin alerta
+P0058,Masculino,53,Hospitalización,2025-06-24 23:00:00,1.01,1.04,-0.03,-2.9,64.0,-0.011,No,Sin alerta
+P0058,Masculino,53,Hospitalización,2025-06-26 22:00:00,0.97,1.01,-0.04,-4.0,47.0,-0.02,No,Sin alerta
+P0058,Masculino,53,Hospitalización,2025-06-28 13:00:00,1.04,0.97,0.07,7.2,39.0,0.043,No,Sin alerta
+P0058,Masculino,53,Hospitalización,2025-06-29 09:00:00,1.04,1.04,0.0,0.0,20.0,0.0,No,Sin alerta
+P0058,Masculino,53,Hospitalización,2025-06-30 06:00:00,0.94,1.04,-0.1,-9.6,21.0,-0.114,No,Sin alerta
+P0059,Masculino,54,Emergencia,2025-03-17 20:00:00,1.22,,,,,,,Sin alerta
+P0059,Masculino,54,Emergencia,2025-03-18 18:00:00,1.29,1.22,0.07,5.7,22.0,0.076,No,Sin alerta
+P0060,Femenino,54,Hospitalización,2025-06-14 11:00:00,1.03,,,,,,,Sin alerta
+P0060,Femenino,54,Hospitalización,2025-06-16 09:00:00,1.06,1.03,0.03,2.9,46.0,0.016,No,Sin alerta
+P0060,Femenino,54,Hospitalización,2025-06-19 09:00:00,1.07,1.06,0.01,0.9,72.0,0.003,No,Sin alerta
+P0061,Femenino,89,Consulta externa,2025-01-04 09:00:00,0.95,,,,,,,Sin alerta
+P0061,Femenino,89,Consulta externa,2025-01-29 09:00:00,1.97,0.95,1.02,107.4,600.0,0.041,Sí,Posible error
+P0061,Femenino,89,Consulta externa,2025-02-05 23:00:00,1.97,1.97,0.0,0.0,182.0,0.0,No,Sin alerta
+P0061,Femenino,89,Consulta externa,2025-02-09 23:00:00,2.17,1.97,0.2,10.2,96.0,0.05,No,Sin alerta
+P0061,Femenino,89,Consulta externa,2025-02-28 17:00:00,2.17,2.17,0.0,0.0,450.0,0.0,No,Sin alerta
+P0062,Masculino,33,Hospitalización,2025-06-10 14:00:00,1.23,,,,,,,Sin alerta
+P0062,Masculino,33,Hospitalización,2025-06-13 04:00:00,2.39,1.23,1.16,94.3,62.0,0.449,Sí,Posible error
+P0062,Masculino,33,Hospitalización,2025-06-14 04:00:00,2.43,2.39,0.04,1.7,24.0,0.04,No,Sin alerta
+P0062,Masculino,33,Hospitalización,2025-06-15 00:00:00,2.46,2.43,0.03,1.2,20.0,0.036,No,Sin alerta
+P0062,Masculino,33,Hospitalización,2025-06-16 03:00:00,2.58,2.46,0.12,4.9,27.0,0.107,No,Sin alerta
+P0062,Masculino,33,Hospitalización,2025-06-18 21:00:00,2.6,2.58,0.02,0.8,66.0,0.007,No,Sin alerta
+P0063,Masculino,72,Hospitalización,2025-05-03 00:00:00,0.88,,,,,,,Sin alerta
+P0063,Masculino,72,Hospitalización,2025-05-04 18:00:00,0.78,0.88,-0.1,-11.4,42.0,-0.057,No,Sin alerta
+P0063,Masculino,72,Hospitalización,2025-05-07 00:00:00,0.78,0.78,0.0,0.0,54.0,0.0,No,Sin alerta
+P0064,Masculino,49,Emergencia,2025-03-07 05:00:00,0.98,,,,,,,Sin alerta
+P0064,Masculino,49,Emergencia,2025-03-09 05:00:00,0.93,0.98,-0.05,-5.1,48.0,-0.025,No,Sin alerta
+P0064,Masculino,49,Emergencia,2025-03-10 05:00:00,0.96,0.93,0.03,3.2,24.0,0.03,No,Sin alerta
+P0065,Femenino,38,Consulta externa,2025-04-14 05:00:00,0.61,,,,,,,Sin alerta
+P0065,Femenino,38,Consulta externa,2025-04-23 13:00:00,0.67,0.61,0.06,9.8,224.0,0.006,No,Sin alerta
+P0065,Femenino,38,Consulta externa,2025-05-07 18:00:00,2.12,0.67,1.45,216.4,341.0,0.102,Sí,Cambio extremo
+P0065,Femenino,38,Consulta externa,2025-06-06 09:00:00,2.03,2.12,-0.09,-4.2,711.0,-0.003,No,Sin alerta
+P0065,Femenino,38,Consulta externa,2025-06-14 20:00:00,2.08,2.03,0.05,2.5,203.0,0.006,No,Sin alerta
+P0066,Femenino,44,Consulta externa,2025-05-11 21:00:00,0.87,,,,,,,Sin alerta
+P0066,Femenino,44,Consulta externa,2025-05-31 02:00:00,1.33,0.87,0.46,52.9,461.0,0.024,Sí,Cambio clínico
+P0066,Femenino,44,Consulta externa,2025-06-06 08:00:00,1.32,1.33,-0.01,-0.8,150.0,-0.002,No,Sin alerta
+P0066,Femenino,44,Consulta externa,2025-06-18 03:00:00,1.96,1.32,0.64,48.5,283.0,0.054,Sí,Cambio clínico
+P0066,Femenino,44,Consulta externa,2025-07-17 03:00:00,2.07,1.96,0.11,5.6,696.0,0.004,No,Sin alerta
+P0066,Femenino,44,Consulta externa,2025-08-04 03:00:00,1.99,2.07,-0.08,-3.9,432.0,-0.004,No,Sin alerta
+P0067,Femenino,62,Hospitalización,2025-03-22 04:00:00,0.85,,,,,,,Sin alerta
+P0067,Femenino,62,Hospitalización,2025-03-23 00:00:00,1.55,0.85,0.7,82.4,20.0,0.84,Sí,Posible error
+P0067,Femenino,62,Hospitalización,2025-03-25 04:00:00,1.58,1.55,0.03,1.9,52.0,0.014,No,Sin alerta
+P0067,Femenino,62,Hospitalización,2025-03-25 22:00:00,2.77,1.58,1.19,75.3,18.0,1.587,Sí,Cambio clínico
+P0068,Masculino,32,Emergencia,2025-01-21 18:00:00,1.16,,,,,,,Sin alerta
+P0068,Masculino,32,Emergencia,2025-01-22 17:00:00,0.3,1.16,-0.86,-74.1,23.0,-0.897,Sí,Cambio extremo
+P0068,Masculino,32,Emergencia,2025-01-23 03:00:00,0.32,0.3,0.02,6.7,10.0,0.048,No,Sin alerta
+P0068,Masculino,32,Emergencia,2025-01-24 02:00:00,0.31,0.32,-0.01,-3.1,23.0,-0.01,No,Sin alerta
+P0068,Masculino,32,Emergencia,2025-01-25 13:00:00,0.43,0.31,0.12,38.7,35.0,0.082,Sí,Cambio clínico
+P0069,Femenino,36,Hospitalización,2025-03-10 10:00:00,0.54,,,,,,,Sin alerta
+P0069,Femenino,36,Hospitalización,2025-03-11 17:00:00,0.53,0.54,-0.01,-1.9,31.0,-0.008,No,Sin alerta
+P0069,Femenino,36,Hospitalización,2025-03-14 17:00:00,0.33,0.53,-0.2,-37.7,72.0,-0.067,Sí,Cambio clínico
+P0070,Femenino,66,Hospitalización,2025-01-10 05:00:00,1.13,,,,,,,Sin alerta
+P0070,Femenino,66,Hospitalización,2025-01-12 02:00:00,1.17,1.13,0.04,3.5,45.0,0.021,No,Sin alerta
+P0070,Femenino,66,Hospitalización,2025-01-14 18:00:00,1.16,1.17,-0.01,-0.9,64.0,-0.004,No,Sin alerta
+P0070,Femenino,66,Hospitalización,2025-01-16 02:00:00,1.67,1.16,0.51,44.0,32.0,0.383,Sí,Cambio clínico
+P0071,Femenino,27,Emergencia,2025-01-24 06:00:00,1.09,,,,,,,Sin alerta
+P0071,Femenino,27,Emergencia,2025-01-24 19:00:00,1.08,1.09,-0.01,-0.9,13.0,-0.018,No,Sin alerta
+P0071,Femenino,27,Emergencia,2025-01-25 13:00:00,1.13,1.08,0.05,4.6,18.0,0.067,No,Sin alerta
+P0071,Femenino,27,Emergencia,2025-01-25 19:00:00,1.2,1.13,0.07,6.2,6.0,0.28,No,Sin alerta
+P0071,Femenino,27,Emergencia,2025-01-26 03:00:00,2.58,1.2,1.38,115.0,8.0,4.14,Sí,Posible error
+P0072,Masculino,22,Consulta externa,2025-01-21 14:00:00,1.58,,,,,,,Sin alerta
+P0072,Masculino,22,Consulta externa,2025-02-14 04:00:00,1.56,1.58,-0.02,-1.3,566.0,-0.001,No,Sin alerta
+P0073,Femenino,26,Hospitalización,2025-05-04 18:00:00,0.65,,,,,,,Sin alerta
+P0073,Femenino,26,Hospitalización,2025-05-06 11:00:00,0.59,0.65,-0.06,-9.2,41.0,-0.035,No,Sin alerta
+P0073,Femenino,26,Hospitalización,2025-05-09 02:00:00,0.59,0.59,0.0,0.0,63.0,0.0,No,Sin alerta
+P0074,Masculino,53,Hospitalización,2025-04-11 18:00:00,0.85,,,,,,,Sin alerta
+P0074,Masculino,53,Hospitalización,2025-04-13 07:00:00,0.97,0.85,0.12,14.1,37.0,0.078,No,Sin alerta
+P0074,Masculino,53,Hospitalización,2025-04-15 21:00:00,1.0,0.97,0.03,3.1,62.0,0.012,No,Sin alerta
+P0074,Masculino,53,Hospitalización,2025-04-18 19:00:00,0.3,1.0,-0.7,-70.0,70.0,-0.24,Sí,Cambio extremo
+P0074,Masculino,53,Hospitalización,2025-04-21 06:00:00,0.33,0.3,0.03,10.0,59.0,0.012,No,Sin alerta
+P0074,Masculino,53,Hospitalización,2025-04-22 09:00:00,1.39,0.33,1.06,321.2,27.0,0.942,Sí,Posible error
+P0075,Masculino,72,Hospitalización,2025-04-01 09:00:00,1.0,,,,,,,Sin alerta
+P0075,Masculino,72,Hospitalización,2025-04-02 16:00:00,0.93,1.0,-0.07,-7.0,31.0,-0.054,No,Sin alerta
+P0075,Masculino,72,Hospitalización,2025-04-04 14:00:00,0.87,0.93,-0.06,-6.5,46.0,-0.031,No,Sin alerta
+P0075,Masculino,72,Hospitalización,2025-04-07 03:00:00,0.85,0.87,-0.02,-2.3,61.0,-0.008,No,Sin alerta
+P0076,Masculino,40,Emergencia,2025-01-07 18:00:00,0.87,,,,,,,Sin alerta
+P0076,Masculino,40,Emergencia,2025-01-09 00:00:00,1.55,0.87,0.68,78.2,30.0,0.544,Sí,Cambio clínico
+P0076,Masculino,40,Emergencia,2025-01-10 07:00:00,1.55,1.55,0.0,0.0,31.0,0.0,No,Sin alerta
+P0077,Femenino,20,Consulta externa,2025-04-11 15:00:00,0.48,,,,,,,Sin alerta
+P0077,Femenino,20,Consulta externa,2025-04-30 08:00:00,0.53,0.48,0.05,10.4,449.0,0.003,No,Sin alerta
+P0078,Femenino,63,Consulta externa,2025-01-11 14:00:00,1.11,,,,,,,Sin alerta
+P0078,Femenino,63,Consulta externa,2025-02-01 21:00:00,1.0,1.11,-0.11,-9.9,511.0,-0.005,No,Sin alerta
+P0078,Femenino,63,Consulta externa,2025-02-19 05:00:00,1.0,1.0,0.0,0.0,416.0,0.0,No,Sin alerta
+P0079,Femenino,44,Hospitalización,2025-01-06 04:00:00,0.89,,,,,,,Sin alerta
+P0079,Femenino,44,Hospitalización,2025-01-07 04:00:00,0.83,0.89,-0.06,-6.7,24.0,-0.06,No,Sin alerta
+P0080,Femenino,63,Hospitalización,2025-03-20 08:00:00,1.14,,,,,,,Sin alerta
+P0080,Femenino,63,Hospitalización,2025-03-23 03:00:00,1.39,1.14,0.25,21.9,67.0,0.09,Sí,Sin alerta
+P0081,Femenino,26,Emergencia,2025-06-15 11:00:00,0.71,,,,,,,Sin alerta
+P0081,Femenino,26,Emergencia,2025-06-16 09:00:00,0.72,0.71,0.01,1.4,22.0,0.011,No,Sin alerta
+P0081,Femenino,26,Emergencia,2025-06-18 06:00:00,0.77,0.72,0.05,6.9,45.0,0.027,No,Sin alerta
+P0081,Femenino,26,Emergencia,2025-06-19 05:00:00,0.74,0.77,-0.03,-3.9,23.0,-0.031,No,Sin alerta
+P0082,Masculino,45,Hospitalización,2025-05-29 02:00:00,1.84,,,,,,,Sin alerta
+P0082,Masculino,45,Hospitalización,2025-05-30 09:00:00,1.29,1.84,-0.55,-29.9,31.0,-0.426,Sí,Cambio clínico
+P0082,Masculino,45,Hospitalización,2025-05-31 17:00:00,1.23,1.29,-0.06,-4.7,32.0,-0.045,No,Sin alerta
+P0083,Femenino,32,Consulta externa,2025-03-25 06:00:00,0.83,,,,,,,Sin alerta
+P0083,Femenino,32,Consulta externa,2025-04-20 23:00:00,0.9,0.83,0.07,8.4,641.0,0.003,No,Sin alerta
+P0084,Masculino,28,Hospitalización,2025-04-08 03:00:00,0.91,,,,,,,Sin alerta
+P0084,Masculino,28,Hospitalización,2025-04-09 15:00:00,1.03,0.91,0.12,13.2,36.0,0.08,No,Sin alerta
+P0084,Masculino,28,Hospitalización,2025-04-12 00:00:00,1.09,1.03,0.06,5.8,57.0,0.025,No,Sin alerta
+P0084,Masculino,28,Hospitalización,2025-04-14 19:00:00,0.68,1.09,-0.41,-37.6,67.0,-0.147,Sí,Cambio clínico
+P0085,Femenino,75,Consulta externa,2025-02-25 23:00:00,1.96,,,,,,,Sin alerta
+P0085,Femenino,75,Consulta externa,2025-03-14 02:00:00,1.98,1.96,0.02,1.0,387.0,0.001,No,Sin alerta
+P0085,Femenino,75,Consulta externa,2025-03-19 01:00:00,2.12,1.98,0.14,7.1,119.0,0.028,No,Sin alerta
+P0086,Femenino,52,Emergencia,2025-05-16 08:00:00,0.71,,,,,,,Sin alerta
+P0086,Femenino,52,Emergencia,2025-05-18 02:00:00,0.71,0.71,0.0,0.0,42.0,0.0,No,Sin alerta
+P0086,Femenino,52,Emergencia,2025-05-19 07:00:00,0.74,0.71,0.03,4.2,29.0,0.025,No,Sin alerta
+P0086,Femenino,52,Emergencia,2025-05-21 00:00:00,2.04,0.74,1.3,175.7,41.0,0.761,Sí,Cambio extremo
+P0086,Femenino,52,Emergencia,2025-05-22 02:00:00,1.34,2.04,-0.7,-34.3,26.0,-0.646,Sí,Posible error
+P0087,Masculino,27,Emergencia,2025-02-21 07:00:00,1.03,,,,,,,Sin alerta
+P0087,Masculino,27,Emergencia,2025-02-22 12:00:00,1.02,1.03,-0.01,-1.0,29.0,-0.008,No,Sin alerta
+P0087,Masculino,27,Emergencia,2025-02-24 05:00:00,1.12,1.02,0.1,9.8,41.0,0.059,No,Sin alerta
+P0087,Masculino,27,Emergencia,2025-02-25 04:00:00,1.19,1.12,0.07,6.2,23.0,0.073,No,Sin alerta
+P0087,Masculino,27,Emergencia,2025-02-26 12:00:00,1.11,1.19,-0.08,-6.7,32.0,-0.06,No,Sin alerta
+P0088,Masculino,53,Emergencia,2025-01-28 04:00:00,0.72,,,,,,,Sin alerta
+P0088,Masculino,53,Emergencia,2025-01-29 14:00:00,1.1,0.72,0.38,52.8,34.0,0.268,Sí,Cambio clínico
+P0088,Masculino,53,Emergencia,2025-01-31 06:00:00,1.07,1.1,-0.03,-2.7,40.0,-0.018,No,Sin alerta
+P0088,Masculino,53,Emergencia,2025-02-01 00:00:00,1.19,1.07,0.12,11.2,18.0,0.16,No,Sin alerta
+P0088,Masculino,53,Emergencia,2025-02-01 14:00:00,1.24,1.19,0.05,4.2,14.0,0.086,No,Sin alerta
+P0088,Masculino,53,Emergencia,2025-02-02 03:00:00,1.15,1.24,-0.09,-7.3,13.0,-0.166,No,Sin alerta
+P0089,Masculino,66,Hospitalización,2025-01-14 03:00:00,1.06,,,,,,,Sin alerta
+P0089,Masculino,66,Hospitalización,2025-01-17 00:00:00,0.94,1.06,-0.12,-11.3,69.0,-0.042,No,Sin alerta
+P0089,Masculino,66,Hospitalización,2025-01-18 05:00:00,0.9,0.94,-0.04,-4.3,29.0,-0.033,No,Sin alerta
+P0089,Masculino,66,Hospitalización,2025-01-20 05:00:00,0.97,0.9,0.07,7.8,48.0,0.035,No,Sin alerta
+P0090,Masculino,87,Emergencia,2025-03-06 17:00:00,1.12,,,,,,,Sin alerta
+P0090,Masculino,87,Emergencia,2025-03-08 03:00:00,1.18,1.12,0.06,5.4,34.0,0.042,No,Sin alerta
+P0090,Masculino,87,Emergencia,2025-03-09 23:00:00,1.15,1.18,-0.03,-2.5,44.0,-0.016,No,Sin alerta
+P0091,Masculino,60,Hospitalización,2025-03-27 13:00:00,0.94,,,,,,,Sin alerta
+P0091,Masculino,60,Hospitalización,2025-03-29 21:00:00,0.88,0.94,-0.06,-6.4,56.0,-0.026,No,Sin alerta
+P0091,Masculino,60,Hospitalización,2025-04-01 00:00:00,0.96,0.88,0.08,9.1,51.0,0.038,No,Sin alerta
+P0091,Masculino,60,Hospitalización,2025-04-03 08:00:00,0.32,0.96,-0.64,-66.7,56.0,-0.274,Sí,Cambio extremo
+P0091,Masculino,60,Hospitalización,2025-04-05 07:00:00,0.33,0.32,0.01,3.1,47.0,0.005,No,Sin alerta
+P0091,Masculino,60,Hospitalización,2025-04-07 01:00:00,0.33,0.33,0.0,0.0,42.0,0.0,No,Sin alerta
+P0092,Masculino,83,Emergencia,2025-03-27 21:00:00,1.15,,,,,,,Sin alerta
+P0092,Masculino,83,Emergencia,2025-03-29 11:00:00,1.72,1.15,0.57,49.6,38.0,0.36,Sí,Cambio clínico
+P0092,Masculino,83,Emergencia,2025-03-30 14:00:00,2.35,1.72,0.63,36.6,27.0,0.56,Sí,Posible error
+P0092,Masculino,83,Emergencia,2025-03-31 18:00:00,2.48,2.35,0.13,5.5,28.0,0.111,No,Sin alerta
+P0092,Masculino,83,Emergencia,2025-04-01 08:00:00,2.32,2.48,-0.16,-6.5,14.0,-0.274,No,Sin alerta
+P0092,Masculino,83,Emergencia,2025-04-01 19:00:00,2.79,2.32,0.47,20.3,11.0,1.025,Sí,Sin alerta
+P0093,Femenino,82,Hospitalización,2025-03-21 14:00:00,2.03,,,,,,,Sin alerta
+P0093,Femenino,82,Hospitalización,2025-03-22 09:00:00,1.98,2.03,-0.05,-2.5,19.0,-0.063,No,Sin alerta
+P0093,Femenino,82,Hospitalización,2025-03-24 22:00:00,1.9,1.98,-0.08,-4.0,61.0,-0.031,No,Sin alerta
+P0093,Femenino,82,Hospitalización,2025-03-25 23:00:00,2.14,1.9,0.24,12.6,25.0,0.23,No,Sin alerta
+P0093,Femenino,82,Hospitalización,2025-03-28 21:00:00,3.33,2.14,1.19,55.6,70.0,0.408,Sí,Cambio clínico
+P0094,Masculino,86,Hospitalización,2025-02-27 03:00:00,1.08,,,,,,,Sin alerta
+P0094,Masculino,86,Hospitalización,2025-02-28 11:00:00,1.24,1.08,0.16,14.8,32.0,0.12,No,Sin alerta
+P0094,Masculino,86,Hospitalización,2025-03-01 09:00:00,1.29,1.24,0.05,4.0,22.0,0.055,No,Sin alerta
+P0095,Femenino,19,Hospitalización,2025-03-18 03:00:00,0.68,,,,,,,Sin alerta
+P0095,Femenino,19,Hospitalización,2025-03-20 00:00:00,0.76,0.68,0.08,11.8,45.0,0.043,No,Sin alerta
+P0095,Femenino,19,Hospitalización,2025-03-22 05:00:00,0.7,0.76,-0.06,-7.9,53.0,-0.027,No,Sin alerta
+P0095,Femenino,19,Hospitalización,2025-03-24 09:00:00,0.75,0.7,0.05,7.1,52.0,0.023,No,Sin alerta
+P0095,Femenino,19,Hospitalización,2025-03-25 06:00:00,0.43,0.75,-0.32,-42.7,21.0,-0.366,Sí,Cambio clínico
+P0096,Femenino,85,UCI,2025-03-29 10:00:00,1.03,,,,,,,Sin alerta
+P0096,Femenino,85,UCI,2025-03-30 06:00:00,0.99,1.03,-0.04,-3.9,20.0,-0.048,No,Sin alerta
+P0097,Masculino,58,Hospitalización,2025-06-14 03:00:00,0.64,,,,,,,Sin alerta
+P0097,Masculino,58,Hospitalización,2025-06-16 07:00:00,0.54,0.64,-0.1,-15.6,52.0,-0.046,No,Sin alerta
+P0097,Masculino,58,Hospitalización,2025-06-18 06:00:00,0.53,0.54,-0.01,-1.9,47.0,-0.005,No,Sin alerta
+P0098,Masculino,37,Hospitalización,2025-02-03 11:00:00,1.31,,,,,,,Sin alerta
+P0098,Masculino,37,Hospitalización,2025-02-05 19:00:00,1.23,1.31,-0.08,-6.1,56.0,-0.034,No,Sin alerta
+P0098,Masculino,37,Hospitalización,2025-02-08 14:00:00,1.22,1.23,-0.01,-0.8,67.0,-0.004,No,Sin alerta
+P0098,Masculino,37,Hospitalización,2025-02-09 11:00:00,1.98,1.22,0.76,62.3,21.0,0.869,Sí,Cambio clínico
+P0098,Masculino,37,Hospitalización,2025-02-11 19:00:00,1.04,1.98,-0.94,-47.5,56.0,-0.403,Sí,Posible error
+P0098,Masculino,37,Hospitalización,2025-02-12 17:00:00,0.95,1.04,-0.09,-8.7,22.0,-0.098,No,Sin alerta
+P0099,Femenino,28,Hospitalización,2025-06-11 02:00:00,0.73,,,,,,,Sin alerta
+P0099,Femenino,28,Hospitalización,2025-06-13 05:00:00,0.66,0.73,-0.07,-9.6,51.0,-0.033,No,Sin alerta
+P0099,Femenino,28,Hospitalización,2025-06-16 02:00:00,0.7,0.66,0.04,6.1,69.0,0.014,No,Sin alerta
+P0099,Femenino,28,Hospitalización,2025-06-18 17:00:00,1.06,0.7,0.36,51.4,63.0,0.137,Sí,Cambio clínico
+P0100,Masculino,55,Emergencia,2025-01-11 16:00:00,0.85,,,,,,,Sin alerta
+P0100,Masculino,55,Emergencia,2025-01-12 15:00:00,0.81,0.85,-0.04,-4.7,23.0,-0.042,No,Sin alerta
+P0100,Masculino,55,Emergencia,2025-01-13 07:00:00,0.88,0.81,0.07,8.6,16.0,0.105,No,Sin alerta
+P0100,Masculino,55,Emergencia,2025-01-14 10:00:00,0.93,0.88,0.05,5.7,27.0,0.044,No,Sin alerta
+P0100,Masculino,55,Emergencia,2025-01-15 05:00:00,2.03,0.93,1.1,118.3,19.0,1.389,Sí,Posible error
+P0101,Femenino,72,Consulta externa,2025-02-17 21:00:00,0.64,,,,,,,Sin alerta
+P0101,Femenino,72,Consulta externa,2025-02-28 02:00:00,0.68,0.64,0.04,6.3,245.0,0.004,No,Sin alerta
+P0101,Femenino,72,Consulta externa,2025-03-07 12:00:00,0.6,0.68,-0.08,-11.8,178.0,-0.011,No,Sin alerta
+P0101,Femenino,72,Consulta externa,2025-03-14 00:00:00,0.64,0.6,0.04,6.7,156.0,0.006,No,Sin alerta
+P0101,Femenino,72,Consulta externa,2025-03-30 13:00:00,0.59,0.64,-0.05,-7.8,397.0,-0.003,No,Sin alerta
+P0101,Femenino,72,Consulta externa,2025-04-23 06:00:00,0.63,0.59,0.04,6.8,569.0,0.002,No,Sin alerta
+P0102,Femenino,67,Emergencia,2025-02-14 05:00:00,0.69,,,,,,,Sin alerta
+P0102,Femenino,67,Emergencia,2025-02-14 20:00:00,0.65,0.69,-0.04,-5.8,15.0,-0.064,No,Sin alerta
+P0102,Femenino,67,Emergencia,2025-02-15 14:00:00,0.65,0.65,0.0,0.0,18.0,0.0,No,Sin alerta
+P0102,Femenino,67,Emergencia,2025-02-16 11:00:00,0.55,0.65,-0.1,-15.4,21.0,-0.114,No,Sin alerta
+P0103,Masculino,50,Hospitalización,2025-02-14 06:00:00,1.09,,,,,,,Sin alerta
+P0103,Masculino,50,Hospitalización,2025-02-16 11:00:00,1.16,1.09,0.07,6.4,53.0,0.032,No,Sin alerta
+P0103,Masculino,50,Hospitalización,2025-02-18 02:00:00,1.06,1.16,-0.1,-8.6,39.0,-0.062,No,Sin alerta
+P0103,Masculino,50,Hospitalización,2025-02-19 22:00:00,1.03,1.06,-0.03,-2.8,44.0,-0.016,No,Sin alerta
+P0103,Masculino,50,Hospitalización,2025-02-22 04:00:00,1.08,1.03,0.05,4.9,54.0,0.022,No,Sin alerta
+P0104,Masculino,19,Hospitalización,2025-04-22 01:00:00,0.92,,,,,,,Sin alerta
+P0104,Masculino,19,Hospitalización,2025-04-23 02:00:00,0.9,0.92,-0.02,-2.2,25.0,-0.019,No,Sin alerta
+P0104,Masculino,19,Hospitalización,2025-04-24 03:00:00,0.86,0.9,-0.04,-4.4,25.0,-0.038,No,Sin alerta
+P0104,Masculino,19,Hospitalización,2025-04-24 23:00:00,0.86,0.86,0.0,0.0,20.0,0.0,No,Sin alerta
+P0104,Masculino,19,Hospitalización,2025-04-26 14:00:00,0.91,0.86,0.05,5.8,39.0,0.031,No,Sin alerta
+P0104,Masculino,19,Hospitalización,2025-04-28 22:00:00,2.43,0.91,1.52,167.0,56.0,0.651,Sí,Posible error
+P0105,Femenino,34,Emergencia,2025-02-15 15:00:00,2.4,,,,,,,Sin alerta
+P0105,Femenino,34,Emergencia,2025-02-16 07:00:00,2.3,2.4,-0.1,-4.2,16.0,-0.15,No,Sin alerta
+P0106,Masculino,71,Hospitalización,2025-04-01 13:00:00,1.29,,,,,,,Sin alerta
+P0106,Masculino,71,Hospitalización,2025-04-04 13:00:00,0.54,1.29,-0.75,-58.1,72.0,-0.25,Sí,Cambio extremo
+P0106,Masculino,71,Hospitalización,2025-04-07 00:00:00,0.42,0.54,-0.12,-22.2,59.0,-0.049,Sí,Cambio clínico
+P0106,Masculino,71,Hospitalización,2025-04-07 22:00:00,0.39,0.42,-0.03,-7.1,22.0,-0.033,No,Sin alerta
+P0106,Masculino,71,Hospitalización,2025-04-09 06:00:00,0.42,0.39,0.03,7.7,32.0,0.022,No,Sin alerta
+P0106,Masculino,71,Hospitalización,2025-04-10 13:00:00,0.44,0.42,0.02,4.8,31.0,0.015,No,Sin alerta
+P0107,Femenino,63,Consulta externa,2025-04-08 07:00:00,1.07,,,,,,,Sin alerta
+P0107,Femenino,63,Consulta externa,2025-04-28 14:00:00,1.06,1.07,-0.01,-0.9,487.0,-0.0,No,Sin alerta
+P0107,Femenino,63,Consulta externa,2025-05-01 22:00:00,0.97,1.06,-0.09,-8.5,80.0,-0.027,No,Sin alerta
+P0107,Femenino,63,Consulta externa,2025-05-27 12:00:00,0.9,0.97,-0.07,-7.2,614.0,-0.003,No,Sin alerta
+P0107,Femenino,63,Consulta externa,2025-06-23 03:00:00,0.92,0.9,0.02,2.2,639.0,0.001,No,Sin alerta
+P0107,Femenino,63,Consulta externa,2025-07-11 01:00:00,0.77,0.92,-0.15,-16.3,430.0,-0.008,No,Sin alerta
+P0108,Femenino,83,Emergencia,2025-05-10 18:00:00,0.77,,,,,,,Sin alerta
+P0108,Femenino,83,Emergencia,2025-05-11 20:00:00,1.06,0.77,0.29,37.7,26.0,0.268,Sí,Cambio clínico
+P0108,Femenino,83,Emergencia,2025-05-12 04:00:00,0.9,1.06,-0.16,-15.1,8.0,-0.48,No,Sin alerta
+P0109,Femenino,36,Consulta externa,2025-03-11 11:00:00,0.52,,,,,,,Sin alerta
+P0109,Femenino,36,Consulta externa,2025-03-29 15:00:00,1.17,0.52,0.65,125.0,436.0,0.036,Sí,Posible error
+P0110,Femenino,77,Consulta externa,2025-05-22 11:00:00,1.24,,,,,,,Sin alerta
+P0110,Femenino,77,Consulta externa,2025-05-25 13:00:00,1.16,1.24,-0.08,-6.5,74.0,-0.026,No,Sin alerta
+P0110,Femenino,77,Consulta externa,2025-06-11 06:00:00,1.2,1.16,0.04,3.4,401.0,0.002,No,Sin alerta
+P0110,Femenino,77,Consulta externa,2025-06-20 06:00:00,1.33,1.2,0.13,10.8,216.0,0.014,No,Sin alerta
+P0111,Masculino,83,Hospitalización,2025-05-02 11:00:00,1.24,,,,,,,Sin alerta
+P0111,Masculino,83,Hospitalización,2025-05-03 19:00:00,1.31,1.24,0.07,5.6,32.0,0.053,No,Sin alerta
+P0111,Masculino,83,Hospitalización,2025-05-05 21:00:00,1.36,1.31,0.05,3.8,50.0,0.024,No,Sin alerta
+P0111,Masculino,83,Hospitalización,2025-05-06 15:00:00,1.4,1.36,0.04,2.9,18.0,0.053,No,Sin alerta
+P0111,Masculino,83,Hospitalización,2025-05-08 11:00:00,1.67,1.4,0.27,19.3,44.0,0.147,No,Sin alerta
+P0112,Masculino,55,Hospitalización,2025-04-19 14:00:00,1.01,,,,,,,Sin alerta
+P0112,Masculino,55,Hospitalización,2025-04-20 18:00:00,0.97,1.01,-0.04,-4.0,28.0,-0.034,No,Sin alerta
+P0112,Masculino,55,Hospitalización,2025-04-23 07:00:00,0.97,0.97,0.0,0.0,61.0,0.0,No,Sin alerta
+P0112,Masculino,55,Hospitalización,2025-04-25 10:00:00,0.9,0.97,-0.07,-7.2,51.0,-0.033,No,Sin alerta
+P0113,Masculino,38,Emergencia,2025-04-06 04:00:00,0.9,,,,,,,Sin alerta
+P0113,Masculino,38,Emergencia,2025-04-07 12:00:00,0.93,0.9,0.03,3.3,32.0,0.023,No,Sin alerta
+P0114,Masculino,25,Hospitalización,2025-03-28 22:00:00,1.04,,,,,,,Sin alerta
+P0114,Masculino,25,Hospitalización,2025-03-31 18:00:00,0.98,1.04,-0.06,-5.8,68.0,-0.021,No,Sin alerta
+P0114,Masculino,25,Hospitalización,2025-04-02 10:00:00,0.98,0.98,0.0,0.0,40.0,0.0,No,Sin alerta
+P0114,Masculino,25,Hospitalización,2025-04-05 04:00:00,0.76,0.98,-0.22,-22.4,66.0,-0.08,Sí,Posible error
+P0115,Masculino,80,Hospitalización,2025-02-13 16:00:00,1.28,,,,,,,Sin alerta
+P0115,Masculino,80,Hospitalización,2025-02-16 13:00:00,1.33,1.28,0.05,3.9,69.0,0.017,No,Sin alerta
+P0115,Masculino,80,Hospitalización,2025-02-18 01:00:00,1.25,1.33,-0.08,-6.0,36.0,-0.053,No,Sin alerta
+P0115,Masculino,80,Hospitalización,2025-02-20 09:00:00,1.22,1.25,-0.03,-2.4,56.0,-0.013,No,Sin alerta
+P0115,Masculino,80,Hospitalización,2025-02-21 03:00:00,0.54,1.22,-0.68,-55.7,18.0,-0.907,Sí,Posible error
+P0116,Masculino,75,Hospitalización,2025-05-09 18:00:00,1.15,,,,,,,Sin alerta
+P0116,Masculino,75,Hospitalización,2025-05-10 19:00:00,1.08,1.15,-0.07,-6.1,25.0,-0.067,No,Sin alerta
+P0116,Masculino,75,Hospitalización,2025-05-13 05:00:00,1.03,1.08,-0.05,-4.6,58.0,-0.021,No,Sin alerta
+P0116,Masculino,75,Hospitalización,2025-05-14 08:00:00,1.01,1.03,-0.02,-1.9,27.0,-0.018,No,Sin alerta
+P0116,Masculino,75,Hospitalización,2025-05-15 16:00:00,1.71,1.01,0.7,69.3,32.0,0.525,Sí,Cambio clínico
+P0116,Masculino,75,Hospitalización,2025-05-18 09:00:00,1.72,1.71,0.01,0.6,65.0,0.004,No,Sin alerta
+P0117,Femenino,24,UCI,2025-02-21 13:00:00,0.7,,,,,,,Sin alerta
+P0117,Femenino,24,UCI,2025-02-22 02:00:00,0.75,0.7,0.05,7.1,13.0,0.092,No,Sin alerta
+P0117,Femenino,24,UCI,2025-02-23 02:00:00,0.77,0.75,0.02,2.7,24.0,0.02,No,Sin alerta
+P0117,Femenino,24,UCI,2025-02-23 22:00:00,0.74,0.77,-0.03,-3.9,20.0,-0.036,No,Sin alerta
+P0117,Femenino,24,UCI,2025-02-24 06:00:00,0.78,0.74,0.04,5.4,8.0,0.12,No,Sin alerta
+P0118,Masculino,69,UCI,2025-04-03 19:00:00,1.23,,,,,,,Sin alerta
+P0118,Masculino,69,UCI,2025-04-04 12:00:00,1.68,1.23,0.45,36.6,17.0,0.635,Sí,Posible error
+P0118,Masculino,69,UCI,2025-04-04 20:00:00,1.76,1.68,0.08,4.8,8.0,0.24,No,Sin alerta
+P0118,Masculino,69,UCI,2025-04-05 06:00:00,1.72,1.76,-0.04,-2.3,10.0,-0.096,No,Sin alerta
+P0119,Masculino,49,Consulta externa,2025-01-16 23:00:00,2.26,,,,,,,Sin alerta
+P0119,Masculino,49,Consulta externa,2025-01-26 13:00:00,3.09,2.26,0.83,36.7,230.0,0.087,Sí,Posible error
+P0119,Masculino,49,Consulta externa,2025-02-09 06:00:00,2.95,3.09,-0.14,-4.5,329.0,-0.01,No,Sin alerta
+P0120,Femenino,18,Consulta externa,2025-04-10 07:00:00,1.94,,,,,,,Sin alerta
+P0120,Femenino,18,Consulta externa,2025-05-03 08:00:00,1.82,1.94,-0.12,-6.2,553.0,-0.005,No,Sin alerta
+P0120,Femenino,18,Consulta externa,2025-05-26 23:00:00,1.62,1.82,-0.2,-11.0,567.0,-0.008,No,Sin alerta
+P0120,Femenino,18,Consulta externa,2025-06-24 07:00:00,1.78,1.62,0.16,9.9,680.0,0.006,No,Sin alerta
+P0120,Femenino,18,Consulta externa,2025-06-28 06:00:00,1.67,1.78,-0.11,-6.2,95.0,-0.028,No,Sin alerta
+P0121,Femenino,88,Hospitalización,2025-06-26 05:00:00,1.09,,,,,,,Sin alerta
+P0121,Femenino,88,Hospitalización,2025-06-28 01:00:00,1.24,1.09,0.15,13.8,44.0,0.082,No,Sin alerta
+P0121,Femenino,88,Hospitalización,2025-06-29 16:00:00,0.41,1.24,-0.83,-66.9,39.0,-0.511,Sí,Cambio extremo
+P0121,Femenino,88,Hospitalización,2025-07-02 04:00:00,0.39,0.41,-0.02,-4.9,60.0,-0.008,No,Sin alerta
+P0121,Femenino,88,Hospitalización,2025-07-05 04:00:00,0.38,0.39,-0.01,-2.6,72.0,-0.003,No,Sin alerta
+P0121,Femenino,88,Hospitalización,2025-07-06 21:00:00,0.26,0.38,-0.12,-31.6,41.0,-0.07,Sí,Cambio extremo
+P0122,Femenino,64,Consulta externa,2025-05-31 16:00:00,0.9,,,,,,,Sin alerta
+P0122,Femenino,64,Consulta externa,2025-06-20 07:00:00,0.87,0.9,-0.03,-3.3,471.0,-0.002,No,Sin alerta
+P0122,Femenino,64,Consulta externa,2025-07-12 12:00:00,0.87,0.87,0.0,0.0,533.0,0.0,No,Sin alerta
+P0122,Femenino,64,Consulta externa,2025-07-23 22:00:00,0.87,0.87,0.0,0.0,274.0,0.0,No,Sin alerta
+P0122,Femenino,64,Consulta externa,2025-08-10 17:00:00,1.28,0.87,0.41,47.1,427.0,0.023,Sí,Cambio clínico
+P0123,Masculino,82,Hospitalización,2025-04-11 14:00:00,1.17,,,,,,,Sin alerta
+P0123,Masculino,82,Hospitalización,2025-04-13 18:00:00,0.86,1.17,-0.31,-26.5,52.0,-0.143,Sí,Cambio clínico
+P0123,Masculino,82,Hospitalización,2025-04-16 08:00:00,0.88,0.86,0.02,2.3,62.0,0.008,No,Sin alerta
+P0123,Masculino,82,Hospitalización,2025-04-17 21:00:00,0.92,0.88,0.04,4.5,37.0,0.026,No,Sin alerta
+P0124,Masculino,56,Hospitalización,2025-02-26 12:00:00,1.08,,,,,,,Sin alerta
+P0124,Masculino,56,Hospitalización,2025-02-27 17:00:00,1.6,1.08,0.52,48.1,29.0,0.43,Sí,Cambio clínico
+P0124,Masculino,56,Hospitalización,2025-02-28 22:00:00,1.76,1.6,0.16,10.0,29.0,0.132,No,Sin alerta
+P0124,Masculino,56,Hospitalización,2025-03-01 17:00:00,2.48,1.76,0.72,40.9,19.0,0.909,Sí,Cambio clínico
+P0125,Masculino,34,Consulta externa,2025-06-10 04:00:00,1.23,,,,,,,Sin alerta
+P0125,Masculino,34,Consulta externa,2025-06-25 07:00:00,0.73,1.23,-0.5,-40.7,363.0,-0.033,Sí,Posible error
+P0125,Masculino,34,Consulta externa,2025-07-13 00:00:00,0.76,0.73,0.03,4.1,425.0,0.002,No,Sin alerta
+P0125,Masculino,34,Consulta externa,2025-08-10 14:00:00,0.79,0.76,0.03,3.9,686.0,0.001,No,Sin alerta
+P0125,Masculino,34,Consulta externa,2025-08-24 02:00:00,0.9,0.79,0.11,13.9,324.0,0.008,No,Sin alerta
+P0126,Femenino,58,Consulta externa,2025-04-29 11:00:00,0.72,,,,,,,Sin alerta
+P0126,Femenino,58,Consulta externa,2025-05-22 14:00:00,0.79,0.72,0.07,9.7,555.0,0.003,No,Sin alerta
+P0126,Femenino,58,Consulta externa,2025-06-20 16:00:00,2.0,0.79,1.21,153.2,698.0,0.042,Sí,Cambio extremo
+P0126,Femenino,58,Consulta externa,2025-07-18 09:00:00,1.9,2.0,-0.1,-5.0,665.0,-0.004,No,Sin alerta
+P0126,Femenino,58,Consulta externa,2025-07-27 02:00:00,0.58,1.9,-1.32,-69.5,209.0,-0.152,Sí,Cambio extremo
+P0126,Femenino,58,Consulta externa,2025-08-15 02:00:00,0.56,0.58,-0.02,-3.4,456.0,-0.001,No,Sin alerta
+P0127,Masculino,21,UCI,2025-02-21 11:00:00,1.18,,,,,,,Sin alerta
+P0127,Masculino,21,UCI,2025-02-22 03:00:00,1.22,1.18,0.04,3.4,16.0,0.06,No,Sin alerta
+P0127,Masculino,21,UCI,2025-02-22 18:00:00,0.84,1.22,-0.38,-31.1,15.0,-0.608,Sí,Cambio clínico
+P0128,Masculino,62,Hospitalización,2025-02-16 22:00:00,1.42,,,,,,,Sin alerta
+P0128,Masculino,62,Hospitalización,2025-02-18 12:00:00,1.46,1.42,0.04,2.8,38.0,0.025,No,Sin alerta
+P0128,Masculino,62,Hospitalización,2025-02-20 01:00:00,1.3,1.46,-0.16,-11.0,37.0,-0.104,No,Sin alerta
+P0129,Masculino,62,Emergencia,2025-03-04 02:00:00,1.1,,,,,,,Sin alerta
+P0129,Masculino,62,Emergencia,2025-03-05 23:00:00,1.08,1.1,-0.02,-1.8,45.0,-0.011,No,Sin alerta
+P0129,Masculino,62,Emergencia,2025-03-07 01:00:00,1.12,1.08,0.04,3.7,26.0,0.037,No,Sin alerta
+P0130,Masculino,68,Emergencia,2025-01-24 12:00:00,1.18,,,,,,,Sin alerta
+P0130,Masculino,68,Emergencia,2025-01-26 05:00:00,1.29,1.18,0.11,9.3,41.0,0.064,No,Sin alerta
+P0130,Masculino,68,Emergencia,2025-01-27 20:00:00,1.21,1.29,-0.08,-6.2,39.0,-0.049,No,Sin alerta
+P0130,Masculino,68,Emergencia,2025-01-29 04:00:00,1.14,1.21,-0.07,-5.8,32.0,-0.053,No,Sin alerta
+P0131,Femenino,46,Emergencia,2025-06-21 12:00:00,0.52,,,,,,,Sin alerta
+P0131,Femenino,46,Emergencia,2025-06-21 19:00:00,0.52,0.52,0.0,0.0,7.0,0.0,No,Sin alerta
+P0131,Femenino,46,Emergencia,2025-06-23 18:00:00,0.46,0.52,-0.06,-11.5,47.0,-0.031,No,Sin alerta
+P0131,Femenino,46,Emergencia,2025-06-24 11:00:00,0.51,0.46,0.05,10.9,17.0,0.071,No,Sin alerta
+P0132,Femenino,55,Emergencia,2025-04-18 23:00:00,0.71,,,,,,,Sin alerta
+P0132,Femenino,55,Emergencia,2025-04-20 15:00:00,0.74,0.71,0.03,4.2,40.0,0.018,No,Sin alerta
+P0132,Femenino,55,Emergencia,2025-04-20 23:00:00,1.92,0.74,1.18,159.5,8.0,3.54,Sí,Posible error
+P0132,Femenino,55,Emergencia,2025-04-21 21:00:00,2.99,1.92,1.07,55.7,22.0,1.167,Sí,Cambio clínico
+P0133,Masculino,52,UCI,2025-05-26 08:00:00,1.11,,,,,,,Sin alerta
+P0133,Masculino,52,UCI,2025-05-26 14:00:00,1.18,1.11,0.07,6.3,6.0,0.28,No,Sin alerta
+P0133,Masculino,52,UCI,2025-05-26 20:00:00,1.13,1.18,-0.05,-4.2,6.0,-0.2,No,Sin alerta
+P0133,Masculino,52,UCI,2025-05-27 11:00:00,1.17,1.13,0.04,3.5,15.0,0.064,No,Sin alerta
+P0133,Masculino,52,UCI,2025-05-28 11:00:00,1.2,1.17,0.03,2.6,24.0,0.03,No,Sin alerta
+P0133,Masculino,52,UCI,2025-05-28 19:00:00,1.24,1.2,0.04,3.3,8.0,0.12,No,Sin alerta
+P0134,Masculino,32,Hospitalización,2025-05-22 12:00:00,0.72,,,,,,,Sin alerta
+P0134,Masculino,32,Hospitalización,2025-05-24 01:00:00,0.42,0.72,-0.3,-41.7,37.0,-0.195,Sí,Posible error
+P0134,Masculino,32,Hospitalización,2025-05-25 18:00:00,0.38,0.42,-0.04,-9.5,41.0,-0.023,No,Sin alerta
+P0134,Masculino,32,Hospitalización,2025-05-26 22:00:00,0.37,0.38,-0.01,-2.6,28.0,-0.009,No,Sin alerta
+P0134,Masculino,32,Hospitalización,2025-05-28 05:00:00,0.38,0.37,0.01,2.7,31.0,0.008,No,Sin alerta
+P0134,Masculino,32,Hospitalización,2025-05-29 12:00:00,0.37,0.38,-0.01,-2.6,31.0,-0.008,No,Sin alerta
+P0135,Femenino,23,Consulta externa,2025-04-26 07:00:00,1.02,,,,,,,Sin alerta
+P0135,Femenino,23,Consulta externa,2025-05-25 17:00:00,1.96,1.02,0.94,92.2,706.0,0.032,Sí,Posible error
+P0136,Femenino,45,UCI,2025-05-31 02:00:00,0.78,,,,,,,Sin alerta
+P0136,Femenino,45,UCI,2025-05-31 13:00:00,0.79,0.78,0.01,1.3,11.0,0.022,No,Sin alerta
+P0136,Femenino,45,UCI,2025-05-31 20:00:00,0.77,0.79,-0.02,-2.5,7.0,-0.069,No,Sin alerta
+P0137,Femenino,29,Hospitalización,2025-04-27 14:00:00,0.9,,,,,,,Sin alerta
+P0137,Femenino,29,Hospitalización,2025-04-30 13:00:00,0.93,0.9,0.03,3.3,71.0,0.01,No,Sin alerta
+P0137,Femenino,29,Hospitalización,2025-05-02 14:00:00,0.93,0.93,0.0,0.0,49.0,0.0,No,Sin alerta
+P0137,Femenino,29,Hospitalización,2025-05-04 20:00:00,0.99,0.93,0.06,6.5,54.0,0.027,No,Sin alerta
+P0137,Femenino,29,Hospitalización,2025-05-07 08:00:00,0.9,0.99,-0.09,-9.1,60.0,-0.036,No,Sin alerta
+P0137,Femenino,29,Hospitalización,2025-05-09 14:00:00,0.91,0.9,0.01,1.1,54.0,0.004,No,Sin alerta
+P0138,Masculino,81,Hospitalización,2025-03-13 19:00:00,1.08,,,,,,,Sin alerta
+P0138,Masculino,81,Hospitalización,2025-03-14 19:00:00,1.13,1.08,0.05,4.6,24.0,0.05,No,Sin alerta
+P0138,Masculino,81,Hospitalización,2025-03-16 05:00:00,1.14,1.13,0.01,0.9,34.0,0.007,No,Sin alerta
+P0138,Masculino,81,Hospitalización,2025-03-17 18:00:00,0.71,1.14,-0.43,-37.7,37.0,-0.279,Sí,Cambio clínico
+P0138,Masculino,81,Hospitalización,2025-03-18 16:00:00,0.57,0.71,-0.14,-19.7,22.0,-0.153,No,Sin alerta
+P0138,Masculino,81,Hospitalización,2025-03-21 09:00:00,1.55,0.57,0.98,171.9,65.0,0.362,Sí,Cambio extremo
+P0139,Femenino,70,Emergencia,2025-05-31 20:00:00,1.08,,,,,,,Sin alerta
+P0139,Femenino,70,Emergencia,2025-06-01 22:00:00,2.77,1.08,1.69,156.5,26.0,1.56,Sí,Posible error
+P0139,Femenino,70,Emergencia,2025-06-02 21:00:00,2.4,2.77,-0.37,-13.4,23.0,-0.386,Sí,Sin alerta
+P0139,Femenino,70,Emergencia,2025-06-03 12:00:00,2.6,2.4,0.2,8.3,15.0,0.32,No,Sin alerta
+P0139,Femenino,70,Emergencia,2025-06-04 11:00:00,2.58,2.6,-0.02,-0.8,23.0,-0.021,No,Sin alerta
+P0140,Femenino,89,Hospitalización,2025-05-07 17:00:00,0.76,,,,,,,Sin alerta
+P0140,Femenino,89,Hospitalización,2025-05-09 17:00:00,0.73,0.76,-0.03,-3.9,48.0,-0.015,No,Sin alerta
+P0140,Femenino,89,Hospitalización,2025-05-10 23:00:00,0.74,0.73,0.01,1.4,30.0,0.008,No,Sin alerta
+P0140,Femenino,89,Hospitalización,2025-05-12 07:00:00,0.85,0.74,0.11,14.9,32.0,0.082,No,Sin alerta
+P0140,Femenino,89,Hospitalización,2025-05-15 05:00:00,1.31,0.85,0.46,54.1,70.0,0.158,Sí,Cambio clínico
+P0140,Femenino,89,Hospitalización,2025-05-16 13:00:00,1.4,1.31,0.09,6.9,32.0,0.067,No,Sin alerta
+P0141,Masculino,61,Hospitalización,2025-02-12 23:00:00,1.16,,,,,,,Sin alerta
+P0141,Masculino,61,Hospitalización,2025-02-14 11:00:00,1.14,1.16,-0.02,-1.7,36.0,-0.013,No,Sin alerta
+P0141,Masculino,61,Hospitalización,2025-02-16 03:00:00,1.27,1.14,0.13,11.4,40.0,0.078,No,Sin alerta
+P0141,Masculino,61,Hospitalización,2025-02-19 00:00:00,1.36,1.27,0.09,7.1,69.0,0.031,No,Sin alerta
+P0142,Femenino,85,Consulta externa,2025-01-18 00:00:00,1.11,,,,,,,Sin alerta
+P0142,Femenino,85,Consulta externa,2025-01-31 22:00:00,1.58,1.11,0.47,42.3,334.0,0.034,Sí,Posible error
+P0142,Femenino,85,Consulta externa,2025-02-21 00:00:00,1.57,1.58,-0.01,-0.6,482.0,-0.0,No,Sin alerta
+P0142,Femenino,85,Consulta externa,2025-03-05 04:00:00,1.49,1.57,-0.08,-5.1,292.0,-0.007,No,Sin alerta
+P0143,Masculino,83,Emergencia,2025-05-31 00:00:00,1.21,,,,,,,Sin alerta
+P0143,Masculino,83,Emergencia,2025-06-01 05:00:00,1.18,1.21,-0.03,-2.5,29.0,-0.025,No,Sin alerta
+P0143,Masculino,83,Emergencia,2025-06-02 06:00:00,1.34,1.18,0.16,13.6,25.0,0.154,No,Sin alerta
+P0143,Masculino,83,Emergencia,2025-06-04 05:00:00,1.43,1.34,0.09,6.7,47.0,0.046,No,Sin alerta
+P0143,Masculino,83,Emergencia,2025-06-04 23:00:00,1.26,1.43,-0.17,-11.9,18.0,-0.227,No,Sin alerta
+P0144,Masculino,86,Consulta externa,2025-04-03 23:00:00,1.11,,,,,,,Sin alerta
+P0144,Masculino,86,Consulta externa,2025-05-02 16:00:00,1.22,1.11,0.11,9.9,689.0,0.004,No,Sin alerta
+P0144,Masculino,86,Consulta externa,2025-05-16 06:00:00,1.17,1.22,-0.05,-4.1,326.0,-0.004,No,Sin alerta
+P0144,Masculino,86,Consulta externa,2025-06-07 06:00:00,1.34,1.17,0.17,14.5,528.0,0.008,No,Sin alerta
+P0145,Femenino,27,Hospitalización,2025-02-08 06:00:00,0.86,,,,,,,Sin alerta
+P0145,Femenino,27,Hospitalización,2025-02-09 11:00:00,0.79,0.86,-0.07,-8.1,29.0,-0.058,No,Sin alerta
+P0145,Femenino,27,Hospitalización,2025-02-11 17:00:00,0.8,0.79,0.01,1.3,54.0,0.004,No,Sin alerta
+P0145,Femenino,27,Hospitalización,2025-02-14 00:00:00,0.84,0.8,0.04,5.0,55.0,0.017,No,Sin alerta
+P0146,Masculino,70,Hospitalización,2025-05-15 18:00:00,1.18,,,,,,,Sin alerta
+P0146,Masculino,70,Hospitalización,2025-05-17 22:00:00,0.96,1.18,-0.22,-18.6,52.0,-0.102,No,Sin alerta
+P0146,Masculino,70,Hospitalización,2025-05-20 00:00:00,0.95,0.96,-0.01,-1.0,50.0,-0.005,No,Sin alerta
+P0146,Masculino,70,Hospitalización,2025-05-21 23:00:00,0.87,0.95,-0.08,-8.4,47.0,-0.041,No,Sin alerta
+P0146,Masculino,70,Hospitalización,2025-05-24 16:00:00,0.94,0.87,0.07,8.0,65.0,0.026,No,Sin alerta
+P0146,Masculino,70,Hospitalización,2025-05-26 07:00:00,0.94,0.94,0.0,0.0,39.0,0.0,No,Sin alerta
+P0147,Femenino,50,Consulta externa,2025-04-07 17:00:00,0.69,,,,,,,Sin alerta
+P0147,Femenino,50,Consulta externa,2025-04-13 08:00:00,0.67,0.69,-0.02,-2.9,135.0,-0.004,No,Sin alerta
+P0148,Masculino,87,Consulta externa,2025-05-13 03:00:00,1.13,,,,,,,Sin alerta
+P0148,Masculino,87,Consulta externa,2025-05-31 16:00:00,1.15,1.13,0.02,1.8,445.0,0.001,No,Sin alerta
+P0148,Masculino,87,Consulta externa,2025-06-13 02:00:00,0.97,1.15,-0.18,-15.7,298.0,-0.014,No,Sin alerta
+P0148,Masculino,87,Consulta externa,2025-06-20 18:00:00,0.99,0.97,0.02,2.1,184.0,0.003,No,Sin alerta
+P0148,Masculino,87,Consulta externa,2025-07-12 22:00:00,1.04,0.99,0.05,5.1,532.0,0.002,No,Sin alerta
+P0149,Femenino,27,Consulta externa,2025-03-04 09:00:00,1.0,,,,,,,Sin alerta
+P0149,Femenino,27,Consulta externa,2025-03-26 10:00:00,1.01,1.0,0.01,1.0,529.0,0.0,No,Sin alerta
+P0149,Femenino,27,Consulta externa,2025-04-08 01:00:00,1.08,1.01,0.07,6.9,303.0,0.006,No,Sin alerta
+P0149,Femenino,27,Consulta externa,2025-04-13 06:00:00,1.13,1.08,0.05,4.6,125.0,0.01,No,Sin alerta
+P0149,Femenino,27,Consulta externa,2025-04-19 17:00:00,1.28,1.13,0.15,13.3,155.0,0.023,No,Sin alerta
+P0149,Femenino,27,Consulta externa,2025-05-12 13:00:00,1.19,1.28,-0.09,-7.0,548.0,-0.004,No,Sin alerta
+P0150,Femenino,44,Hospitalización,2025-01-22 09:00:00,0.7,,,,,,,Sin alerta
+P0150,Femenino,44,Hospitalización,2025-01-24 00:00:00,0.77,0.7,0.07,10.0,39.0,0.043,No,Sin alerta
+P0150,Femenino,44,Hospitalización,2025-01-26 12:00:00,0.75,0.77,-0.02,-2.6,60.0,-0.008,No,Sin alerta
+P0150,Femenino,44,Hospitalización,2025-01-28 06:00:00,0.81,0.75,0.06,8.0,42.0,0.034,No,Sin alerta
+P0150,Femenino,44,Hospitalización,2025-01-31 03:00:00,0.8,0.81,-0.01,-1.2,69.0,-0.003,No,Sin alerta
+P0151,Femenino,81,Consulta externa,2025-06-30 12:00:00,1.15,,,,,,,Sin alerta
+P0151,Femenino,81,Consulta externa,2025-07-04 03:00:00,0.73,1.15,-0.42,-36.5,87.0,-0.116,Sí,Cambio clínico
+P0151,Femenino,81,Consulta externa,2025-07-10 17:00:00,0.66,0.73,-0.07,-9.6,158.0,-0.011,No,Sin alerta
+P0151,Femenino,81,Consulta externa,2025-07-25 12:00:00,0.59,0.66,-0.07,-10.6,355.0,-0.005,No,Sin alerta
+P0151,Femenino,81,Consulta externa,2025-08-09 23:00:00,0.62,0.59,0.03,5.1,371.0,0.002,No,Sin alerta
+P0151,Femenino,81,Consulta externa,2025-09-03 05:00:00,0.61,0.62,-0.01,-1.6,582.0,-0.0,No,Sin alerta
+P0152,Femenino,89,Hospitalización,2025-01-25 09:00:00,1.04,,,,,,,Sin alerta
+P0152,Femenino,89,Hospitalización,2025-01-28 05:00:00,1.13,1.04,0.09,8.7,68.0,0.032,No,Sin alerta
+P0152,Femenino,89,Hospitalización,2025-01-29 00:00:00,1.12,1.13,-0.01,-0.9,19.0,-0.013,No,Sin alerta
+P0152,Femenino,89,Hospitalización,2025-01-30 09:00:00,1.1,1.12,-0.02,-1.8,33.0,-0.015,No,Sin alerta
+P0152,Femenino,89,Hospitalización,2025-02-02 08:00:00,1.19,1.1,0.09,8.2,71.0,0.03,No,Sin alerta
+P0152,Femenino,89,Hospitalización,2025-02-04 19:00:00,2.23,1.19,1.04,87.4,59.0,0.423,Sí,Posible error
+P0153,Femenino,66,Emergencia,2025-04-16 01:00:00,0.78,,,,,,,Sin alerta
+P0153,Femenino,66,Emergencia,2025-04-16 11:00:00,0.61,0.78,-0.17,-21.8,10.0,-0.408,Sí,Cambio clínico
+P0153,Femenino,66,Emergencia,2025-04-16 17:00:00,0.6,0.61,-0.01,-1.6,6.0,-0.04,No,Sin alerta
+P0153,Femenino,66,Emergencia,2025-04-18 01:00:00,0.62,0.6,0.02,3.3,32.0,0.015,No,Sin alerta
+P0153,Femenino,66,Emergencia,2025-04-18 17:00:00,0.67,0.62,0.05,8.1,16.0,0.075,No,Sin alerta
+P0154,Masculino,49,Emergencia,2025-03-12 22:00:00,0.78,,,,,,,Sin alerta
+P0154,Masculino,49,Emergencia,2025-03-13 15:00:00,0.86,0.78,0.08,10.3,17.0,0.113,No,Sin alerta
+P0155,Femenino,61,Consulta externa,2025-06-19 18:00:00,1.12,,,,,,,Sin alerta
+P0155,Femenino,61,Consulta externa,2025-07-09 06:00:00,1.14,1.12,0.02,1.8,468.0,0.001,No,Sin alerta
+P0155,Femenino,61,Consulta externa,2025-07-16 19:00:00,1.08,1.14,-0.06,-5.3,181.0,-0.008,No,Sin alerta
+P0155,Femenino,61,Consulta externa,2025-08-07 09:00:00,1.13,1.08,0.05,4.6,518.0,0.002,No,Sin alerta
+P0155,Femenino,61,Consulta externa,2025-08-11 12:00:00,2.67,1.13,1.54,136.3,99.0,0.373,Sí,Cambio extremo
+P0155,Femenino,61,Consulta externa,2025-08-24 04:00:00,1.18,2.67,-1.49,-55.8,304.0,-0.118,Sí,Posible error
+P0156,Femenino,44,UCI,2025-01-15 09:00:00,0.79,,,,,,,Sin alerta
+P0156,Femenino,44,UCI,2025-01-15 20:00:00,0.89,0.79,0.1,12.7,11.0,0.218,No,Sin alerta
+P0156,Femenino,44,UCI,2025-01-16 08:00:00,0.93,0.89,0.04,4.5,12.0,0.08,No,Sin alerta
+P0157,Masculino,42,Hospitalización,2025-06-28 14:00:00,0.88,,,,,,,Sin alerta
+P0157,Masculino,42,Hospitalización,2025-06-30 07:00:00,0.82,0.88,-0.06,-6.8,41.0,-0.035,No,Sin alerta
+P0157,Masculino,42,Hospitalización,2025-07-01 15:00:00,0.73,0.82,-0.09,-11.0,32.0,-0.067,No,Sin alerta
+P0157,Masculino,42,Hospitalización,2025-07-04 00:00:00,0.26,0.73,-0.47,-64.4,57.0,-0.198,Sí,Cambio extremo
+P0157,Masculino,42,Hospitalización,2025-07-06 00:00:00,0.36,0.26,0.1,38.5,48.0,0.05,Sí,Cambio clínico
+P0157,Masculino,42,Hospitalización,2025-07-06 23:00:00,0.59,0.36,0.23,63.9,23.0,0.24,Sí,Cambio clínico
+P0158,Masculino,63,Consulta externa,2025-05-26 03:00:00,1.18,,,,,,,Sin alerta
+P0158,Masculino,63,Consulta externa,2025-06-01 11:00:00,1.19,1.18,0.01,0.8,152.0,0.002,No,Sin alerta
+P0158,Masculino,63,Consulta externa,2025-06-20 17:00:00,1.16,1.19,-0.03,-2.5,462.0,-0.002,No,Sin alerta
+P0158,Masculino,63,Consulta externa,2025-07-08 18:00:00,1.11,1.16,-0.05,-4.3,433.0,-0.003,No,Sin alerta
+P0158,Masculino,63,Consulta externa,2025-07-13 04:00:00,0.82,1.11,-0.29,-26.1,106.0,-0.066,Sí,Cambio clínico
+P0158,Masculino,63,Consulta externa,2025-07-28 14:00:00,2.65,0.82,1.83,223.2,370.0,0.119,Sí,Cambio extremo
+P0159,Masculino,54,Hospitalización,2025-06-01 17:00:00,0.65,,,,,,,Sin alerta
+P0159,Masculino,54,Hospitalización,2025-06-02 11:00:00,0.66,0.65,0.01,1.5,18.0,0.013,No,Sin alerta
+P0159,Masculino,54,Hospitalización,2025-06-05 05:00:00,0.6,0.66,-0.06,-9.1,66.0,-0.022,No,Sin alerta
+P0160,Masculino,71,Hospitalización,2025-01-12 02:00:00,1.25,,,,,,,Sin alerta
+P0160,Masculino,71,Hospitalización,2025-01-13 07:00:00,1.29,1.25,0.04,3.2,29.0,0.033,No,Sin alerta
+P0160,Masculino,71,Hospitalización,2025-01-14 21:00:00,1.16,1.29,-0.13,-10.1,38.0,-0.082,No,Sin alerta
+P0160,Masculino,71,Hospitalización,2025-01-15 21:00:00,1.17,1.16,0.01,0.9,24.0,0.01,No,Sin alerta
+P0160,Masculino,71,Hospitalización,2025-01-18 03:00:00,1.11,1.17,-0.06,-5.1,54.0,-0.027,No,Sin alerta
+P0160,Masculino,71,Hospitalización,2025-01-20 15:00:00,1.1,1.11,-0.01,-0.9,60.0,-0.004,No,Sin alerta
+P0161,Femenino,63,Consulta externa,2025-03-05 17:00:00,1.21,,,,,,,Sin alerta
+P0161,Femenino,63,Consulta externa,2025-03-27 09:00:00,1.34,1.21,0.13,10.7,520.0,0.006,No,Sin alerta
+P0161,Femenino,63,Consulta externa,2025-04-04 16:00:00,1.32,1.34,-0.02,-1.5,199.0,-0.002,No,Sin alerta
+P0161,Femenino,63,Consulta externa,2025-04-30 03:00:00,1.27,1.32,-0.05,-3.8,611.0,-0.002,No,Sin alerta
+P0161,Femenino,63,Consulta externa,2025-05-20 19:00:00,1.31,1.27,0.04,3.1,496.0,0.002,No,Sin alerta
+P0162,Masculino,24,Hospitalización,2025-04-23 05:00:00,0.94,,,,,,,Sin alerta
+P0162,Masculino,24,Hospitalización,2025-04-25 19:00:00,0.94,0.94,0.0,0.0,62.0,0.0,No,Sin alerta
+P0162,Masculino,24,Hospitalización,2025-04-27 05:00:00,0.96,0.94,0.02,2.1,34.0,0.014,No,Sin alerta
+P0162,Masculino,24,Hospitalización,2025-04-28 13:00:00,0.83,0.96,-0.13,-13.5,32.0,-0.098,No,Sin alerta
+P0162,Masculino,24,Hospitalización,2025-04-30 00:00:00,0.84,0.83,0.01,1.2,35.0,0.007,No,Sin alerta
+P0163,Femenino,47,Hospitalización,2025-01-25 07:00:00,0.79,,,,,,,Sin alerta
+P0163,Femenino,47,Hospitalización,2025-01-27 19:00:00,1.2,0.79,0.41,51.9,60.0,0.164,Sí,Cambio clínico
+P0163,Femenino,47,Hospitalización,2025-01-30 11:00:00,1.38,1.2,0.18,15.0,64.0,0.067,No,Sin alerta
+P0163,Femenino,47,Hospitalización,2025-02-01 12:00:00,1.73,1.38,0.35,25.4,49.0,0.171,Sí,Posible error
+P0163,Femenino,47,Hospitalización,2025-02-02 07:00:00,1.77,1.73,0.04,2.3,19.0,0.051,No,Sin alerta
+P0164,Masculino,87,Consulta externa,2025-04-02 17:00:00,1.05,,,,,,,Sin alerta
+P0164,Masculino,87,Consulta externa,2025-05-01 11:00:00,2.83,1.05,1.78,169.5,690.0,0.062,Sí,Posible error
+P0164,Masculino,87,Consulta externa,2025-05-25 20:00:00,1.84,2.83,-0.99,-35.0,585.0,-0.041,Sí,Cambio clínico
+P0164,Masculino,87,Consulta externa,2025-06-01 07:00:00,1.9,1.84,0.06,3.3,155.0,0.009,No,Sin alerta
+P0164,Masculino,87,Consulta externa,2025-06-25 02:00:00,1.81,1.9,-0.09,-4.7,571.0,-0.004,No,Sin alerta
+P0165,Femenino,55,Emergencia,2025-02-24 18:00:00,0.9,,,,,,,Sin alerta
+P0165,Femenino,55,Emergencia,2025-02-25 12:00:00,0.86,0.9,-0.04,-4.4,18.0,-0.053,No,Sin alerta
+P0165,Femenino,55,Emergencia,2025-02-27 04:00:00,2.46,0.86,1.6,186.0,40.0,0.96,Sí,Posible error
+P0165,Femenino,55,Emergencia,2025-02-27 13:00:00,2.68,2.46,0.22,8.9,9.0,0.587,No,Sin alerta
+P0165,Femenino,55,Emergencia,2025-02-27 22:00:00,2.51,2.68,-0.17,-6.3,9.0,-0.453,No,Sin alerta
+P0166,Masculino,30,Emergencia,2025-03-13 17:00:00,0.86,,,,,,,Sin alerta
+P0166,Masculino,30,Emergencia,2025-03-14 10:00:00,1.07,0.86,0.21,24.4,17.0,0.296,Sí,Sin alerta
+P0166,Masculino,30,Emergencia,2025-03-15 11:00:00,1.12,1.07,0.05,4.7,25.0,0.048,No,Sin alerta
+P0166,Masculino,30,Emergencia,2025-03-16 15:00:00,1.16,1.12,0.04,3.6,28.0,0.034,No,Sin alerta
+P0166,Masculino,30,Emergencia,2025-03-18 13:00:00,1.2,1.16,0.04,3.4,46.0,0.021,No,Sin alerta
+P0167,Masculino,70,Hospitalización,2025-01-09 12:00:00,1.41,,,,,,,Sin alerta
+P0167,Masculino,70,Hospitalización,2025-01-12 06:00:00,1.32,1.41,-0.09,-6.4,66.0,-0.033,No,Sin alerta
+P0167,Masculino,70,Hospitalización,2025-01-14 08:00:00,1.43,1.32,0.11,8.3,50.0,0.053,No,Sin alerta
+P0167,Masculino,70,Hospitalización,2025-01-17 01:00:00,1.59,1.43,0.16,11.2,65.0,0.059,No,Sin alerta
+P0168,Femenino,46,Hospitalización,2025-03-25 14:00:00,0.65,,,,,,,Sin alerta
+P0168,Femenino,46,Hospitalización,2025-03-26 09:00:00,0.69,0.65,0.04,6.2,19.0,0.051,No,Sin alerta
+P0168,Femenino,46,Hospitalización,2025-03-28 09:00:00,0.7,0.69,0.01,1.4,48.0,0.005,No,Sin alerta
+P0169,Masculino,27,Consulta externa,2025-01-31 04:00:00,1.06,,,,,,,Sin alerta
+P0169,Masculino,27,Consulta externa,2025-02-20 21:00:00,1.19,1.06,0.13,12.3,497.0,0.006,No,Sin alerta
+P0170,Masculino,67,UCI,2025-05-04 05:00:00,1.07,,,,,,,Sin alerta
+P0170,Masculino,67,UCI,2025-05-04 20:00:00,0.97,1.07,-0.1,-9.3,15.0,-0.16,No,Sin alerta
+P0170,Masculino,67,UCI,2025-05-05 03:00:00,0.9,0.97,-0.07,-7.2,7.0,-0.24,No,Sin alerta
+P0170,Masculino,67,UCI,2025-05-06 01:00:00,1.46,0.9,0.56,62.2,22.0,0.611,Sí,Cambio clínico
+P0171,Femenino,21,Consulta externa,2025-01-09 13:00:00,0.95,,,,,,,Sin alerta
+P0171,Femenino,21,Consulta externa,2025-01-17 07:00:00,0.6,0.95,-0.35,-36.8,186.0,-0.045,Sí,Cambio clínico
+P0171,Femenino,21,Consulta externa,2025-01-26 20:00:00,0.64,0.6,0.04,6.7,229.0,0.004,No,Sin alerta
+P0171,Femenino,21,Consulta externa,2025-02-13 23:00:00,0.61,0.64,-0.03,-4.7,435.0,-0.002,No,Sin alerta
+P0172,Femenino,60,Hospitalización,2025-01-29 02:00:00,1.09,,,,,,,Sin alerta
+P0172,Femenino,60,Hospitalización,2025-01-30 09:00:00,1.2,1.09,0.11,10.1,31.0,0.085,No,Sin alerta
+P0173,Femenino,45,Consulta externa,2025-01-15 15:00:00,0.64,,,,,,,Sin alerta
+P0173,Femenino,45,Consulta externa,2025-01-21 23:00:00,0.49,0.64,-0.15,-23.4,152.0,-0.024,Sí,Cambio clínico
+P0173,Femenino,45,Consulta externa,2025-01-31 01:00:00,0.47,0.49,-0.02,-4.1,218.0,-0.002,No,Sin alerta
+P0174,Femenino,62,Consulta externa,2025-02-20 13:00:00,0.89,,,,,,,Sin alerta
+P0174,Femenino,62,Consulta externa,2025-03-07 22:00:00,0.93,0.89,0.04,4.5,369.0,0.003,No,Sin alerta
+P0175,Masculino,86,Hospitalización,2025-03-03 19:00:00,1.43,,,,,,,Sin alerta
+P0175,Masculino,86,Hospitalización,2025-03-05 06:00:00,1.54,1.43,0.11,7.7,35.0,0.075,No,Sin alerta
+P0176,Femenino,40,Consulta externa,2025-03-30 12:00:00,0.67,,,,,,,Sin alerta
+P0176,Femenino,40,Consulta externa,2025-04-20 08:00:00,0.6,0.67,-0.07,-10.4,500.0,-0.003,No,Sin alerta
+P0176,Femenino,40,Consulta externa,2025-05-09 11:00:00,0.64,0.6,0.04,6.7,459.0,0.002,No,Sin alerta
+P0177,Masculino,47,Consulta externa,2025-03-12 21:00:00,1.15,,,,,,,Sin alerta
+P0177,Masculino,47,Consulta externa,2025-04-01 19:00:00,1.24,1.15,0.09,7.8,478.0,0.005,No,Sin alerta
+P0177,Masculino,47,Consulta externa,2025-04-07 20:00:00,1.22,1.24,-0.02,-1.6,145.0,-0.003,No,Sin alerta
+P0177,Masculino,47,Consulta externa,2025-04-19 19:00:00,1.6,1.22,0.38,31.1,287.0,0.032,Sí,Cambio clínico
+P0178,Masculino,23,Hospitalización,2025-01-29 06:00:00,0.77,,,,,,,Sin alerta
+P0178,Masculino,23,Hospitalización,2025-01-30 16:00:00,0.66,0.77,-0.11,-14.3,34.0,-0.078,No,Sin alerta
+P0178,Masculino,23,Hospitalización,2025-02-01 00:00:00,0.65,0.66,-0.01,-1.5,32.0,-0.008,No,Sin alerta
+P0178,Masculino,23,Hospitalización,2025-02-02 12:00:00,0.73,0.65,0.08,12.3,36.0,0.053,No,Sin alerta
+P0178,Masculino,23,Hospitalización,2025-02-03 17:00:00,0.87,0.73,0.14,19.2,29.0,0.116,No,Sin alerta
+P0178,Masculino,23,Hospitalización,2025-02-05 01:00:00,0.94,0.87,0.07,8.0,32.0,0.052,No,Sin alerta
+P0179,Femenino,47,Hospitalización,2025-04-02 01:00:00,1.03,,,,,,,Sin alerta
+P0179,Femenino,47,Hospitalización,2025-04-04 05:00:00,0.95,1.03,-0.08,-7.8,52.0,-0.037,No,Sin alerta
+P0180,Masculino,37,Consulta externa,2025-04-12 04:00:00,1.04,,,,,,,Sin alerta
+P0180,Masculino,37,Consulta externa,2025-04-22 14:00:00,1.19,1.04,0.15,14.4,250.0,0.014,No,Sin alerta
+P0180,Masculino,37,Consulta externa,2025-05-14 17:00:00,1.24,1.19,0.05,4.2,531.0,0.002,No,Sin alerta
+P0180,Masculino,37,Consulta externa,2025-06-12 12:00:00,1.13,1.24,-0.11,-8.9,691.0,-0.004,No,Sin alerta
+P0181,Masculino,72,Emergencia,2025-06-14 22:00:00,1.03,,,,,,,Sin alerta
+P0181,Masculino,72,Emergencia,2025-06-16 14:00:00,1.06,1.03,0.03,2.9,40.0,0.018,No,Sin alerta
+P0182,Masculino,45,Emergencia,2025-04-10 18:00:00,2.22,,,,,,,Sin alerta
+P0182,Masculino,45,Emergencia,2025-04-11 09:00:00,2.18,2.22,-0.04,-1.8,15.0,-0.064,No,Sin alerta
+P0182,Masculino,45,Emergencia,2025-04-12 06:00:00,2.12,2.18,-0.06,-2.8,21.0,-0.069,No,Sin alerta
+P0182,Masculino,45,Emergencia,2025-04-13 17:00:00,2.16,2.12,0.04,1.9,35.0,0.027,No,Sin alerta
+P0182,Masculino,45,Emergencia,2025-04-15 01:00:00,2.36,2.16,0.2,9.3,32.0,0.15,No,Sin alerta
+P0183,Femenino,80,Hospitalización,2025-04-27 07:00:00,2.75,,,,,,,Sin alerta
+P0183,Femenino,80,Hospitalización,2025-04-28 10:00:00,2.06,2.75,-0.69,-25.1,27.0,-0.613,Sí,Cambio clínico
+P0184,Masculino,48,Consulta externa,2025-01-02 12:00:00,0.94,,,,,,,Sin alerta
+P0184,Masculino,48,Consulta externa,2025-01-15 17:00:00,1.59,0.94,0.65,69.1,317.0,0.049,Sí,Posible error
+P0184,Masculino,48,Consulta externa,2025-02-14 02:00:00,1.45,1.59,-0.14,-8.8,705.0,-0.005,No,Sin alerta
+P0185,Femenino,70,Consulta externa,2025-03-05 04:00:00,1.14,,,,,,,Sin alerta
+P0185,Femenino,70,Consulta externa,2025-03-16 06:00:00,0.54,1.14,-0.6,-52.6,266.0,-0.054,Sí,Cambio extremo
+P0186,Masculino,32,Consulta externa,2025-04-03 09:00:00,0.84,,,,,,,Sin alerta
+P0186,Masculino,32,Consulta externa,2025-04-14 08:00:00,0.82,0.84,-0.02,-2.4,263.0,-0.002,No,Sin alerta
+P0186,Masculino,32,Consulta externa,2025-04-26 11:00:00,0.86,0.82,0.04,4.9,291.0,0.003,No,Sin alerta
+P0187,Femenino,61,Consulta externa,2025-04-21 16:00:00,0.97,,,,,,,Sin alerta
+P0187,Femenino,61,Consulta externa,2025-04-30 03:00:00,0.95,0.97,-0.02,-2.1,203.0,-0.002,No,Sin alerta
+P0187,Femenino,61,Consulta externa,2025-05-12 15:00:00,0.93,0.95,-0.02,-2.1,300.0,-0.002,No,Sin alerta
+P0187,Femenino,61,Consulta externa,2025-06-08 13:00:00,1.0,0.93,0.07,7.5,646.0,0.003,No,Sin alerta
+P0188,Femenino,31,Consulta externa,2025-05-20 06:00:00,1.06,,,,,,,Sin alerta
+P0188,Femenino,31,Consulta externa,2025-05-26 20:00:00,2.05,1.06,0.99,93.4,158.0,0.15,Sí,Posible error
+P0189,Femenino,83,Consulta externa,2025-05-11 11:00:00,0.85,,,,,,,Sin alerta
+P0189,Femenino,83,Consulta externa,2025-05-20 10:00:00,1.41,0.85,0.56,65.9,215.0,0.063,Sí,Cambio clínico
+P0190,Masculino,47,Emergencia,2025-05-22 08:00:00,0.92,,,,,,,Sin alerta
+P0190,Masculino,47,Emergencia,2025-05-23 20:00:00,1.0,0.92,0.08,8.7,36.0,0.053,No,Sin alerta
+P0191,Femenino,19,Consulta externa,2025-01-17 22:00:00,0.75,,,,,,,Sin alerta
+P0191,Femenino,19,Consulta externa,2025-02-14 05:00:00,0.81,0.75,0.06,8.0,655.0,0.002,No,Sin alerta
+P0191,Femenino,19,Consulta externa,2025-03-14 14:00:00,0.8,0.81,-0.01,-1.2,681.0,-0.0,No,Sin alerta
+P0191,Femenino,19,Consulta externa,2025-03-28 11:00:00,0.79,0.8,-0.01,-1.3,333.0,-0.001,No,Sin alerta
+P0191,Femenino,19,Consulta externa,2025-04-12 03:00:00,0.79,0.79,0.0,0.0,352.0,0.0,No,Sin alerta
+P0191,Femenino,19,Consulta externa,2025-04-26 13:00:00,0.81,0.79,0.02,2.5,346.0,0.001,No,Sin alerta
+P0192,Femenino,80,Hospitalización,2025-03-14 13:00:00,1.02,,,,,,,Sin alerta
+P0192,Femenino,80,Hospitalización,2025-03-16 09:00:00,1.09,1.02,0.07,6.9,44.0,0.038,No,Sin alerta
+P0192,Femenino,80,Hospitalización,2025-03-19 02:00:00,1.18,1.09,0.09,8.3,65.0,0.033,No,Sin alerta
+P0192,Femenino,80,Hospitalización,2025-03-21 09:00:00,1.03,1.18,-0.15,-12.7,55.0,-0.065,No,Sin alerta
+P0192,Femenino,80,Hospitalización,2025-03-23 12:00:00,1.12,1.03,0.09,8.7,51.0,0.042,No,Sin alerta
+P0193,Femenino,45,UCI,2025-02-25 09:00:00,1.03,,,,,,,Sin alerta
+P0193,Femenino,45,UCI,2025-02-26 02:00:00,1.12,1.03,0.09,8.7,17.0,0.127,No,Sin alerta
+P0194,Femenino,29,Consulta externa,2025-04-01 23:00:00,0.99,,,,,,,Sin alerta
+P0194,Femenino,29,Consulta externa,2025-05-01 08:00:00,0.88,0.99,-0.11,-11.1,705.0,-0.004,No,Sin alerta
+P0195,Femenino,39,Emergencia,2025-02-19 13:00:00,0.8,,,,,,,Sin alerta
+P0195,Femenino,39,Emergencia,2025-02-20 06:00:00,1.1,0.8,0.3,37.5,17.0,0.424,Sí,Cambio clínico
+P0196,Masculino,32,Hospitalización,2025-01-08 12:00:00,0.7,,,,,,,Sin alerta
+P0196,Masculino,32,Hospitalización,2025-01-10 02:00:00,0.7,0.7,0.0,0.0,38.0,0.0,No,Sin alerta
+P0196,Masculino,32,Hospitalización,2025-01-11 15:00:00,0.69,0.7,-0.01,-1.4,37.0,-0.006,No,Sin alerta
+P0196,Masculino,32,Hospitalización,2025-01-13 19:00:00,0.74,0.69,0.05,7.2,52.0,0.023,No,Sin alerta
+P0196,Masculino,32,Hospitalización,2025-01-16 04:00:00,0.71,0.74,-0.03,-4.1,57.0,-0.013,No,Sin alerta
+P0197,Masculino,66,UCI,2025-06-08 23:00:00,1.03,,,,,,,Sin alerta
+P0197,Masculino,66,UCI,2025-06-09 11:00:00,1.05,1.03,0.02,1.9,12.0,0.04,No,Sin alerta
+P0198,Masculino,88,Consulta externa,2025-04-25 23:00:00,1.96,,,,,,,Sin alerta
+P0198,Masculino,88,Consulta externa,2025-05-02 09:00:00,1.82,1.96,-0.14,-7.1,154.0,-0.022,No,Sin alerta
+P0198,Masculino,88,Consulta externa,2025-05-31 00:00:00,1.72,1.82,-0.1,-5.5,687.0,-0.003,No,Sin alerta
+P0198,Masculino,88,Consulta externa,2025-06-16 16:00:00,1.85,1.72,0.13,7.6,400.0,0.008,No,Sin alerta
+P0199,Femenino,70,Hospitalización,2025-06-25 02:00:00,0.92,,,,,,,Sin alerta
+P0199,Femenino,70,Hospitalización,2025-06-27 00:00:00,2.36,0.92,1.44,156.5,46.0,0.751,Sí,Posible error
+P0199,Femenino,70,Hospitalización,2025-06-28 07:00:00,2.24,2.36,-0.12,-5.1,31.0,-0.093,No,Sin alerta
+P0199,Femenino,70,Hospitalización,2025-07-01 02:00:00,2.33,2.24,0.09,4.0,67.0,0.032,No,Sin alerta
+P0200,Femenino,61,Consulta externa,2025-06-24 03:00:00,1.13,,,,,,,Sin alerta
+P0200,Femenino,61,Consulta externa,2025-07-03 15:00:00,1.22,1.13,0.09,8.0,228.0,0.009,No,Sin alerta
+P0200,Femenino,61,Consulta externa,2025-07-13 07:00:00,1.22,1.22,0.0,0.0,232.0,0.0,No,Sin alerta
+P0200,Femenino,61,Consulta externa,2025-08-04 02:00:00,1.26,1.22,0.04,3.3,523.0,0.002,No,Sin alerta
+P0200,Femenino,61,Consulta externa,2025-08-29 22:00:00,1.16,1.26,-0.1,-7.9,620.0,-0.004,No,Sin alerta
+P0200,Femenino,61,Consulta externa,2025-09-20 20:00:00,1.97,1.16,0.81,69.8,526.0,0.037,Sí,Cambio clínico
+P0201,Masculino,62,Consulta externa,2025-02-27 04:00:00,1.2,,,,,,,Sin alerta
+P0201,Masculino,62,Consulta externa,2025-03-08 05:00:00,1.03,1.2,-0.17,-14.2,217.0,-0.019,No,Sin alerta
+P0201,Masculino,62,Consulta externa,2025-03-11 10:00:00,1.07,1.03,0.04,3.9,77.0,0.012,No,Sin alerta
+P0201,Masculino,62,Consulta externa,2025-04-09 09:00:00,1.64,1.07,0.57,53.3,695.0,0.02,Sí,Cambio clínico
+P0201,Masculino,62,Consulta externa,2025-04-24 02:00:00,1.83,1.64,0.19,11.6,353.0,0.013,No,Sin alerta
+P0202,Masculino,66,Hospitalización,2025-01-08 02:00:00,1.25,,,,,,,Sin alerta
+P0202,Masculino,66,Hospitalización,2025-01-10 19:00:00,1.17,1.25,-0.08,-6.4,65.0,-0.03,No,Sin alerta
+P0202,Masculino,66,Hospitalización,2025-01-11 17:00:00,3.8,1.17,2.63,224.8,22.0,2.869,Sí,Cambio extremo
+P0202,Masculino,66,Hospitalización,2025-01-12 19:00:00,3.32,3.8,-0.48,-12.6,26.0,-0.443,Sí,Sin alerta
+P0203,Masculino,81,Hospitalización,2025-04-02 09:00:00,1.21,,,,,,,Sin alerta
+P0203,Masculino,81,Hospitalización,2025-04-04 20:00:00,1.12,1.21,-0.09,-7.4,59.0,-0.037,No,Sin alerta
+P0204,Femenino,33,Hospitalización,2025-06-30 00:00:00,0.83,,,,,,,Sin alerta
+P0204,Femenino,33,Hospitalización,2025-07-02 02:00:00,0.87,0.83,0.04,4.8,50.0,0.019,No,Sin alerta
+P0204,Femenino,33,Hospitalización,2025-07-04 15:00:00,0.7,0.87,-0.17,-19.5,61.0,-0.067,No,Sin alerta
+P0204,Femenino,33,Hospitalización,2025-07-06 21:00:00,0.7,0.7,0.0,0.0,54.0,0.0,No,Sin alerta
+P0205,Masculino,21,Hospitalización,2025-01-22 10:00:00,2.21,,,,,,,Sin alerta
+P0205,Masculino,21,Hospitalización,2025-01-23 14:00:00,2.24,2.21,0.03,1.4,28.0,0.026,No,Sin alerta
+P0205,Masculino,21,Hospitalización,2025-01-25 21:00:00,2.43,2.24,0.19,8.5,55.0,0.083,No,Sin alerta
+P0205,Masculino,21,Hospitalización,2025-01-27 21:00:00,2.13,2.43,-0.3,-12.3,48.0,-0.15,Sí,Sin alerta
+P0206,Masculino,82,Hospitalización,2025-02-15 13:00:00,1.09,,,,,,,Sin alerta
+P0206,Masculino,82,Hospitalización,2025-02-17 04:00:00,1.18,1.09,0.09,8.3,39.0,0.055,No,Sin alerta
+P0206,Masculino,82,Hospitalización,2025-02-19 00:00:00,1.13,1.18,-0.05,-4.2,44.0,-0.027,No,Sin alerta
+P0206,Masculino,82,Hospitalización,2025-02-20 06:00:00,1.21,1.13,0.08,7.1,30.0,0.064,No,Sin alerta
+P0206,Masculino,82,Hospitalización,2025-02-21 11:00:00,0.59,1.21,-0.62,-51.2,29.0,-0.513,Sí,Cambio extremo
+P0207,Femenino,22,Hospitalización,2025-03-17 11:00:00,0.84,,,,,,,Sin alerta
+P0207,Femenino,22,Hospitalización,2025-03-19 05:00:00,0.79,0.84,-0.05,-6.0,42.0,-0.029,No,Sin alerta
+P0207,Femenino,22,Hospitalización,2025-03-19 23:00:00,0.81,0.79,0.02,2.5,18.0,0.027,No,Sin alerta
+P0207,Femenino,22,Hospitalización,2025-03-22 05:00:00,0.74,0.81,-0.07,-8.6,54.0,-0.031,No,Sin alerta
+P0208,Femenino,28,Hospitalización,2025-06-28 00:00:00,0.88,,,,,,,Sin alerta
+P0208,Femenino,28,Hospitalización,2025-06-29 16:00:00,0.88,0.88,0.0,0.0,40.0,0.0,No,Sin alerta
+P0208,Femenino,28,Hospitalización,2025-07-01 03:00:00,0.99,0.88,0.11,12.5,35.0,0.075,No,Sin alerta
+P0208,Femenino,28,Hospitalización,2025-07-02 15:00:00,0.94,0.99,-0.05,-5.1,36.0,-0.033,No,Sin alerta
+P0208,Femenino,28,Hospitalización,2025-07-03 16:00:00,0.94,0.94,0.0,0.0,25.0,0.0,No,Sin alerta
+P0208,Femenino,28,Hospitalización,2025-07-04 18:00:00,0.91,0.94,-0.03,-3.2,26.0,-0.028,No,Sin alerta
+P0209,Masculino,70,Consulta externa,2025-06-14 01:00:00,1.22,,,,,,,Sin alerta
+P0209,Masculino,70,Consulta externa,2025-06-29 20:00:00,1.24,1.22,0.02,1.6,379.0,0.001,No,Sin alerta
+P0209,Masculino,70,Consulta externa,2025-07-09 16:00:00,1.3,1.24,0.06,4.8,236.0,0.006,No,Sin alerta
+P0209,Masculino,70,Consulta externa,2025-08-05 19:00:00,1.3,1.3,0.0,0.0,651.0,0.0,No,Sin alerta
+P0210,Femenino,38,Consulta externa,2025-06-24 23:00:00,0.75,,,,,,,Sin alerta
+P0210,Femenino,38,Consulta externa,2025-07-20 13:00:00,0.7,0.75,-0.05,-6.7,614.0,-0.002,No,Sin alerta
+P0210,Femenino,38,Consulta externa,2025-07-30 17:00:00,0.25,0.7,-0.45,-64.3,244.0,-0.044,Sí,Cambio extremo
+P0210,Femenino,38,Consulta externa,2025-08-26 00:00:00,0.25,0.25,0.0,0.0,631.0,0.0,No,Sin alerta
+P0210,Femenino,38,Consulta externa,2025-09-19 01:00:00,0.25,0.25,0.0,0.0,577.0,0.0,No,Sin alerta
+P0210,Femenino,38,Consulta externa,2025-09-29 06:00:00,0.25,0.25,0.0,0.0,245.0,0.0,No,Sin alerta
+P0211,Femenino,20,Consulta externa,2025-04-05 18:00:00,0.77,,,,,,,Sin alerta
+P0211,Femenino,20,Consulta externa,2025-04-12 03:00:00,1.08,0.77,0.31,40.3,153.0,0.049,Sí,Cambio clínico
+P0211,Femenino,20,Consulta externa,2025-05-07 06:00:00,1.09,1.08,0.01,0.9,603.0,0.0,No,Sin alerta
+P0211,Femenino,20,Consulta externa,2025-05-27 02:00:00,1.03,1.09,-0.06,-5.5,476.0,-0.003,No,Sin alerta
+P0211,Femenino,20,Consulta externa,2025-06-25 03:00:00,1.04,1.03,0.01,1.0,697.0,0.0,No,Sin alerta
+P0211,Femenino,20,Consulta externa,2025-07-14 05:00:00,1.09,1.04,0.05,4.8,458.0,0.003,No,Sin alerta
+P0212,Femenino,72,Hospitalización,2025-01-28 06:00:00,1.36,,,,,,,Sin alerta
+P0212,Femenino,72,Hospitalización,2025-01-29 07:00:00,1.35,1.36,-0.01,-0.7,25.0,-0.01,No,Sin alerta
+P0212,Femenino,72,Hospitalización,2025-01-30 09:00:00,1.37,1.35,0.02,1.5,26.0,0.018,No,Sin alerta
+P0212,Femenino,72,Hospitalización,2025-01-31 14:00:00,1.12,1.37,-0.25,-18.2,29.0,-0.207,No,Sin alerta
+P0212,Femenino,72,Hospitalización,2025-02-02 22:00:00,1.09,1.12,-0.03,-2.7,56.0,-0.013,No,Sin alerta
+P0213,Femenino,29,Emergencia,2025-03-12 14:00:00,0.8,,,,,,,Sin alerta
+P0213,Femenino,29,Emergencia,2025-03-13 06:00:00,0.91,0.8,0.11,13.7,16.0,0.165,No,Sin alerta
+P0214,Femenino,26,Hospitalización,2025-05-21 20:00:00,0.98,,,,,,,Sin alerta
+P0214,Femenino,26,Hospitalización,2025-05-22 23:00:00,0.96,0.98,-0.02,-2.0,27.0,-0.018,No,Sin alerta
+P0214,Femenino,26,Hospitalización,2025-05-24 01:00:00,0.91,0.96,-0.05,-5.2,26.0,-0.046,No,Sin alerta
+P0215,Masculino,67,Emergencia,2025-05-06 22:00:00,1.3,,,,,,,Sin alerta
+P0215,Masculino,67,Emergencia,2025-05-07 21:00:00,1.25,1.3,-0.05,-3.8,23.0,-0.052,No,Sin alerta
+P0215,Masculino,67,Emergencia,2025-05-09 21:00:00,1.19,1.25,-0.06,-4.8,48.0,-0.03,No,Sin alerta
+P0216,Masculino,33,Hospitalización,2025-04-25 12:00:00,0.87,,,,,,,Sin alerta
+P0216,Masculino,33,Hospitalización,2025-04-27 04:00:00,0.67,0.87,-0.2,-23.0,40.0,-0.12,Sí,Cambio clínico
+P0216,Masculino,33,Hospitalización,2025-04-28 21:00:00,0.27,0.67,-0.4,-59.7,41.0,-0.234,Sí,Cambio extremo
+P0216,Masculino,33,Hospitalización,2025-04-29 15:00:00,0.28,0.27,0.01,3.7,18.0,0.013,No,Sin alerta
+P0216,Masculino,33,Hospitalización,2025-05-01 05:00:00,2.02,0.28,1.74,621.4,38.0,1.099,Sí,Posible error
+P0216,Masculino,33,Hospitalización,2025-05-02 22:00:00,2.08,2.02,0.06,3.0,41.0,0.035,No,Sin alerta
+P0217,Masculino,45,Consulta externa,2025-02-26 17:00:00,0.94,,,,,,,Sin alerta
+P0217,Masculino,45,Consulta externa,2025-03-24 08:00:00,1.0,0.94,0.06,6.4,615.0,0.002,No,Sin alerta
+P0217,Masculino,45,Consulta externa,2025-03-30 06:00:00,0.83,1.0,-0.17,-17.0,142.0,-0.029,No,Sin alerta
+P0217,Masculino,45,Consulta externa,2025-04-12 19:00:00,0.82,0.83,-0.01,-1.2,325.0,-0.001,No,Sin alerta
+P0217,Masculino,45,Consulta externa,2025-05-09 22:00:00,0.84,0.82,0.02,2.4,651.0,0.001,No,Sin alerta
+P0218,Masculino,48,Consulta externa,2025-05-16 08:00:00,0.92,,,,,,,Sin alerta
+P0218,Masculino,48,Consulta externa,2025-06-06 22:00:00,1.42,0.92,0.5,54.3,518.0,0.023,Sí,Posible error
+P0219,Femenino,87,Consulta externa,2025-05-05 02:00:00,1.28,,,,,,,Sin alerta
+P0219,Femenino,87,Consulta externa,2025-05-08 23:00:00,1.9,1.28,0.62,48.4,93.0,0.16,Sí,Cambio clínico
+P0220,Masculino,37,Emergencia,2025-03-25 07:00:00,2.12,,,,,,,Sin alerta
+P0220,Masculino,37,Emergencia,2025-03-25 18:00:00,0.75,2.12,-1.37,-64.6,11.0,-2.989,Sí,Cambio extremo
+P0220,Masculino,37,Emergencia,2025-03-26 11:00:00,0.73,0.75,-0.02,-2.7,17.0,-0.028,No,Sin alerta
+P0220,Masculino,37,Emergencia,2025-03-27 20:00:00,1.14,0.73,0.41,56.2,33.0,0.298,Sí,Cambio clínico
+P0220,Masculino,37,Emergencia,2025-03-29 04:00:00,1.13,1.14,-0.01,-0.9,32.0,-0.008,No,Sin alerta
+P0220,Masculino,37,Emergencia,2025-03-30 17:00:00,1.11,1.13,-0.02,-1.8,37.0,-0.013,No,Sin alerta
+P0221,Masculino,24,Emergencia,2025-04-27 10:00:00,0.86,,,,,,,Sin alerta
+P0221,Masculino,24,Emergencia,2025-04-27 23:00:00,0.85,0.86,-0.01,-1.2,13.0,-0.018,No,Sin alerta
+P0221,Masculino,24,Emergencia,2025-04-28 13:00:00,0.76,0.85,-0.09,-10.6,14.0,-0.154,No,Sin alerta
+P0222,Masculino,37,Hospitalización,2025-01-23 20:00:00,0.88,,,,,,,Sin alerta
+P0222,Masculino,37,Hospitalización,2025-01-25 10:00:00,0.83,0.88,-0.05,-5.7,38.0,-0.032,No,Sin alerta
+P0222,Masculino,37,Hospitalización,2025-01-26 08:00:00,0.79,0.83,-0.04,-4.8,22.0,-0.044,No,Sin alerta
+P0222,Masculino,37,Hospitalización,2025-01-28 04:00:00,0.79,0.79,0.0,0.0,44.0,0.0,No,Sin alerta
+P0222,Masculino,37,Hospitalización,2025-01-29 15:00:00,0.76,0.79,-0.03,-3.8,35.0,-0.021,No,Sin alerta
+P0223,Masculino,22,Hospitalización,2025-03-23 11:00:00,0.73,,,,,,,Sin alerta
+P0223,Masculino,22,Hospitalización,2025-03-26 02:00:00,0.8,0.73,0.07,9.6,63.0,0.027,No,Sin alerta
+P0223,Masculino,22,Hospitalización,2025-03-27 13:00:00,0.73,0.8,-0.07,-8.8,35.0,-0.048,No,Sin alerta
+P0223,Masculino,22,Hospitalización,2025-03-29 15:00:00,0.68,0.73,-0.05,-6.8,50.0,-0.024,No,Sin alerta
+P0224,Femenino,87,Hospitalización,2025-03-19 23:00:00,0.99,,,,,,,Sin alerta
+P0224,Femenino,87,Hospitalización,2025-03-22 11:00:00,0.69,0.99,-0.3,-30.3,60.0,-0.12,Sí,Cambio clínico
+P0224,Femenino,87,Hospitalización,2025-03-25 11:00:00,0.85,0.69,0.16,23.2,72.0,0.053,Sí,Cambio clínico
+P0224,Femenino,87,Hospitalización,2025-03-26 07:00:00,0.55,0.85,-0.3,-35.3,20.0,-0.36,Sí,Cambio clínico
+P0224,Femenino,87,Hospitalización,2025-03-27 09:00:00,0.71,0.55,0.16,29.1,26.0,0.148,Sí,Cambio clínico
+P0225,Femenino,54,Hospitalización,2025-05-14 21:00:00,0.97,,,,,,,Sin alerta
+P0225,Femenino,54,Hospitalización,2025-05-15 23:00:00,0.96,0.97,-0.01,-1.0,26.0,-0.009,No,Sin alerta
+P0225,Femenino,54,Hospitalización,2025-05-18 10:00:00,0.86,0.96,-0.1,-10.4,59.0,-0.041,No,Sin alerta
+P0225,Femenino,54,Hospitalización,2025-05-20 08:00:00,0.85,0.86,-0.01,-1.2,46.0,-0.005,No,Sin alerta
+P0225,Femenino,54,Hospitalización,2025-05-21 16:00:00,0.87,0.85,0.02,2.4,32.0,0.015,No,Sin alerta
+P0225,Femenino,54,Hospitalización,2025-05-22 10:00:00,0.93,0.87,0.06,6.9,18.0,0.08,No,Sin alerta
+P0226,Femenino,57,Consulta externa,2025-05-31 18:00:00,0.65,,,,,,,Sin alerta
+P0226,Femenino,57,Consulta externa,2025-06-17 09:00:00,0.66,0.65,0.01,1.5,399.0,0.001,No,Sin alerta
+P0226,Femenino,57,Consulta externa,2025-07-10 08:00:00,0.65,0.66,-0.01,-1.5,551.0,-0.0,No,Sin alerta
+P0226,Femenino,57,Consulta externa,2025-07-29 15:00:00,0.45,0.65,-0.2,-30.8,463.0,-0.01,Sí,Cambio clínico
+P0227,Femenino,80,Consulta externa,2025-05-06 02:00:00,0.86,,,,,,,Sin alerta
+P0227,Femenino,80,Consulta externa,2025-06-03 19:00:00,0.79,0.86,-0.07,-8.1,689.0,-0.002,No,Sin alerta
+P0227,Femenino,80,Consulta externa,2025-06-19 20:00:00,0.79,0.79,0.0,0.0,385.0,0.0,No,Sin alerta
+P0227,Femenino,80,Consulta externa,2025-06-23 07:00:00,0.8,0.79,0.01,1.3,83.0,0.003,No,Sin alerta
+P0227,Femenino,80,Consulta externa,2025-07-06 18:00:00,0.81,0.8,0.01,1.3,323.0,0.001,No,Sin alerta
+P0227,Femenino,80,Consulta externa,2025-07-18 07:00:00,0.82,0.81,0.01,1.2,277.0,0.001,No,Sin alerta
+P0228,Femenino,61,Emergencia,2025-06-17 04:00:00,1.01,,,,,,,Sin alerta
+P0228,Femenino,61,Emergencia,2025-06-18 06:00:00,1.16,1.01,0.15,14.9,26.0,0.138,No,Sin alerta
+P0228,Femenino,61,Emergencia,2025-06-19 22:00:00,1.13,1.16,-0.03,-2.6,40.0,-0.018,No,Sin alerta
+P0228,Femenino,61,Emergencia,2025-06-20 14:00:00,1.22,1.13,0.09,8.0,16.0,0.135,No,Sin alerta
+P0228,Femenino,61,Emergencia,2025-06-22 13:00:00,1.52,1.22,0.3,24.6,47.0,0.153,Sí,Posible error
+P0229,Masculino,55,UCI,2025-01-10 14:00:00,0.9,,,,,,,Sin alerta
+P0229,Masculino,55,UCI,2025-01-11 08:00:00,0.91,0.9,0.01,1.1,18.0,0.013,No,Sin alerta
+P0229,Masculino,55,UCI,2025-01-12 04:00:00,1.42,0.91,0.51,56.0,20.0,0.612,Sí,Cambio clínico
+P0229,Masculino,55,UCI,2025-01-12 17:00:00,1.41,1.42,-0.01,-0.7,13.0,-0.018,No,Sin alerta
+P0229,Masculino,55,UCI,2025-01-12 23:00:00,0.96,1.41,-0.45,-31.9,6.0,-1.8,Sí,Cambio clínico
+P0230,Masculino,59,Hospitalización,2025-01-24 17:00:00,1.26,,,,,,,Sin alerta
+P0230,Masculino,59,Hospitalización,2025-01-26 19:00:00,1.33,1.26,0.07,5.6,50.0,0.034,No,Sin alerta
+P0230,Masculino,59,Hospitalización,2025-01-29 06:00:00,1.34,1.33,0.01,0.8,59.0,0.004,No,Sin alerta
+P0231,Femenino,35,Consulta externa,2025-02-04 08:00:00,0.85,,,,,,,Sin alerta
+P0231,Femenino,35,Consulta externa,2025-02-14 02:00:00,1.16,0.85,0.31,36.5,234.0,0.032,Sí,Posible error
+P0231,Femenino,35,Consulta externa,2025-02-26 17:00:00,1.14,1.16,-0.02,-1.7,303.0,-0.002,No,Sin alerta
+P0231,Femenino,35,Consulta externa,2025-03-24 15:00:00,0.72,1.14,-0.42,-36.8,622.0,-0.016,Sí,Posible error
+P0231,Femenino,35,Consulta externa,2025-04-18 00:00:00,0.77,0.72,0.05,6.9,585.0,0.002,No,Sin alerta
+P0232,Femenino,24,UCI,2025-03-02 05:00:00,0.91,,,,,,,Sin alerta
+P0232,Femenino,24,UCI,2025-03-03 03:00:00,0.97,0.91,0.06,6.6,22.0,0.065,No,Sin alerta
+P0232,Femenino,24,UCI,2025-03-03 21:00:00,0.87,0.97,-0.1,-10.3,18.0,-0.133,No,Sin alerta
+P0232,Femenino,24,UCI,2025-03-04 06:00:00,0.91,0.87,0.04,4.6,9.0,0.107,No,Sin alerta
+P0232,Femenino,24,UCI,2025-03-05 04:00:00,0.87,0.91,-0.04,-4.4,22.0,-0.044,No,Sin alerta
+P0233,Femenino,76,Hospitalización,2025-03-24 05:00:00,1.13,,,,,,,Sin alerta
+P0233,Femenino,76,Hospitalización,2025-03-25 21:00:00,1.1,1.13,-0.03,-2.7,40.0,-0.018,No,Sin alerta
+P0233,Femenino,76,Hospitalización,2025-03-28 01:00:00,1.17,1.1,0.07,6.4,52.0,0.032,No,Sin alerta
+P0233,Femenino,76,Hospitalización,2025-03-29 02:00:00,1.05,1.17,-0.12,-10.3,25.0,-0.115,No,Sin alerta
+P0233,Femenino,76,Hospitalización,2025-03-31 01:00:00,1.04,1.05,-0.01,-1.0,47.0,-0.005,No,Sin alerta
+P0234,Femenino,78,Consulta externa,2025-03-06 21:00:00,2.14,,,,,,,Sin alerta
+P0234,Femenino,78,Consulta externa,2025-03-21 07:00:00,2.22,2.14,0.08,3.7,346.0,0.006,No,Sin alerta
+P0235,Femenino,76,Consulta externa,2025-03-01 05:00:00,0.73,,,,,,,Sin alerta
+P0235,Femenino,76,Consulta externa,2025-03-13 20:00:00,1.27,0.73,0.54,74.0,303.0,0.043,Sí,Posible error
+P0235,Femenino,76,Consulta externa,2025-03-30 12:00:00,1.35,1.27,0.08,6.3,400.0,0.005,No,Sin alerta
+P0235,Femenino,76,Consulta externa,2025-04-28 20:00:00,1.34,1.35,-0.01,-0.7,704.0,-0.0,No,Sin alerta
+P0235,Femenino,76,Consulta externa,2025-05-05 21:00:00,1.32,1.34,-0.02,-1.5,169.0,-0.003,No,Sin alerta
+P0235,Femenino,76,Consulta externa,2025-05-11 12:00:00,2.27,1.32,0.95,72.0,135.0,0.169,Sí,Cambio clínico
+P0236,Masculino,73,Hospitalización,2025-05-03 20:00:00,1.19,,,,,,,Sin alerta
+P0236,Masculino,73,Hospitalización,2025-05-06 07:00:00,0.77,1.19,-0.42,-35.3,59.0,-0.171,Sí,Cambio clínico
+P0236,Masculino,73,Hospitalización,2025-05-07 04:00:00,0.67,0.77,-0.1,-13.0,21.0,-0.114,No,Sin alerta
+P0236,Masculino,73,Hospitalización,2025-05-08 06:00:00,0.7,0.67,0.03,4.5,26.0,0.028,No,Sin alerta
+P0236,Masculino,73,Hospitalización,2025-05-10 15:00:00,0.6,0.7,-0.1,-14.3,57.0,-0.042,No,Sin alerta
+P0236,Masculino,73,Hospitalización,2025-05-11 22:00:00,0.64,0.6,0.04,6.7,31.0,0.031,No,Sin alerta
+P0237,Femenino,37,Hospitalización,2025-06-23 16:00:00,1.04,,,,,,,Sin alerta
+P0237,Femenino,37,Hospitalización,2025-06-24 10:00:00,1.08,1.04,0.04,3.8,18.0,0.053,No,Sin alerta
+P0237,Femenino,37,Hospitalización,2025-06-26 16:00:00,1.22,1.08,0.14,13.0,54.0,0.062,No,Sin alerta
+P0237,Femenino,37,Hospitalización,2025-06-27 19:00:00,1.31,1.22,0.09,7.4,27.0,0.08,No,Sin alerta
+P0237,Femenino,37,Hospitalización,2025-06-29 07:00:00,1.42,1.31,0.11,8.4,36.0,0.073,No,Sin alerta
+P0237,Femenino,37,Hospitalización,2025-07-01 17:00:00,1.46,1.42,0.04,2.8,58.0,0.017,No,Sin alerta
+P0238,Masculino,64,Emergencia,2025-03-09 23:00:00,1.5,,,,,,,Sin alerta
+P0238,Masculino,64,Emergencia,2025-03-10 16:00:00,1.5,1.5,0.0,0.0,17.0,0.0,No,Sin alerta
+P0238,Masculino,64,Emergencia,2025-03-11 02:00:00,0.94,1.5,-0.56,-37.3,10.0,-1.344,Sí,Cambio clínico
+P0239,Masculino,69,Hospitalización,2025-02-24 05:00:00,1.27,,,,,,,Sin alerta
+P0239,Masculino,69,Hospitalización,2025-02-26 19:00:00,1.2,1.27,-0.07,-5.5,62.0,-0.027,No,Sin alerta
+P0239,Masculino,69,Hospitalización,2025-02-28 21:00:00,1.16,1.2,-0.04,-3.3,50.0,-0.019,No,Sin alerta
+P0239,Masculino,69,Hospitalización,2025-03-02 12:00:00,1.21,1.16,0.05,4.3,39.0,0.031,No,Sin alerta
+P0239,Masculino,69,Hospitalización,2025-03-04 05:00:00,1.23,1.21,0.02,1.7,41.0,0.012,No,Sin alerta
+P0239,Masculino,69,Hospitalización,2025-03-05 12:00:00,1.79,1.23,0.56,45.5,31.0,0.434,Sí,Cambio clínico
+P0240,Masculino,54,UCI,2025-05-29 10:00:00,1.01,,,,,,,Sin alerta
+P0240,Masculino,54,UCI,2025-05-29 19:00:00,0.27,1.01,-0.74,-73.3,9.0,-1.973,Sí,Cambio extremo
+P0240,Masculino,54,UCI,2025-05-30 05:00:00,0.26,0.27,-0.01,-3.7,10.0,-0.024,No,Sin alerta
+P0240,Masculino,54,UCI,2025-05-30 12:00:00,0.27,0.26,0.01,3.8,7.0,0.034,No,Sin alerta
+P0240,Masculino,54,UCI,2025-05-30 19:00:00,0.25,0.27,-0.02,-7.4,7.0,-0.069,No,Sin alerta
+P0240,Masculino,54,UCI,2025-05-31 12:00:00,0.25,0.25,0.0,0.0,17.0,0.0,No,Sin alerta
+P0241,Femenino,22,Emergencia,2025-06-14 18:00:00,1.79,,,,,,,Sin alerta
+P0241,Femenino,22,Emergencia,2025-06-15 10:00:00,1.9,1.79,0.11,6.1,16.0,0.165,No,Sin alerta
+P0241,Femenino,22,Emergencia,2025-06-15 23:00:00,1.81,1.9,-0.09,-4.7,13.0,-0.166,No,Sin alerta
+P0241,Femenino,22,Emergencia,2025-06-16 23:00:00,1.26,1.81,-0.55,-30.4,24.0,-0.55,Sí,Cambio clínico
+P0241,Femenino,22,Emergencia,2025-06-18 10:00:00,1.38,1.26,0.12,9.5,35.0,0.082,No,Sin alerta
+P0242,Femenino,65,Hospitalización,2025-04-14 14:00:00,0.98,,,,,,,Sin alerta
+P0242,Femenino,65,Hospitalización,2025-04-17 09:00:00,1.17,0.98,0.19,19.4,67.0,0.068,No,Sin alerta
+P0242,Femenino,65,Hospitalización,2025-04-18 16:00:00,1.18,1.17,0.01,0.9,31.0,0.008,No,Sin alerta
+P0242,Femenino,65,Hospitalización,2025-04-20 12:00:00,0.94,1.18,-0.24,-20.3,44.0,-0.131,Sí,Cambio clínico
+P0243,Masculino,23,Emergencia,2025-05-14 21:00:00,0.97,,,,,,,Sin alerta
+P0243,Masculino,23,Emergencia,2025-05-15 07:00:00,0.96,0.97,-0.01,-1.0,10.0,-0.024,No,Sin alerta
+P0243,Masculino,23,Emergencia,2025-05-16 04:00:00,1.08,0.96,0.12,12.5,21.0,0.137,No,Sin alerta
+P0243,Masculino,23,Emergencia,2025-05-17 17:00:00,1.03,1.08,-0.05,-4.6,37.0,-0.032,No,Sin alerta
+P0243,Masculino,23,Emergencia,2025-05-18 06:00:00,1.07,1.03,0.04,3.9,13.0,0.074,No,Sin alerta
+P0244,Masculino,60,Consulta externa,2025-02-18 10:00:00,0.84,,,,,,,Sin alerta
+P0244,Masculino,60,Consulta externa,2025-02-27 17:00:00,0.76,0.84,-0.08,-9.5,223.0,-0.009,No,Sin alerta
+P0245,Masculino,79,Consulta externa,2025-01-15 08:00:00,1.41,,,,,,,Sin alerta
+P0245,Masculino,79,Consulta externa,2025-02-06 01:00:00,1.38,1.41,-0.03,-2.1,521.0,-0.001,No,Sin alerta
+P0246,Masculino,66,Consulta externa,2025-03-11 22:00:00,2.57,,,,,,,Sin alerta
+P0246,Masculino,66,Consulta externa,2025-04-06 19:00:00,2.55,2.57,-0.02,-0.8,621.0,-0.001,No,Sin alerta
+P0247,Masculino,57,UCI,2025-06-10 13:00:00,1.24,,,,,,,Sin alerta
+P0247,Masculino,57,UCI,2025-06-11 11:00:00,1.3,1.24,0.06,4.8,22.0,0.065,No,Sin alerta
+P0247,Masculino,57,UCI,2025-06-12 03:00:00,0.39,1.3,-0.91,-70.0,16.0,-1.365,Sí,Cambio extremo
+P0247,Masculino,57,UCI,2025-06-12 16:00:00,0.38,0.39,-0.01,-2.6,13.0,-0.018,No,Sin alerta
+P0248,Femenino,50,UCI,2025-04-24 03:00:00,0.89,,,,,,,Sin alerta
+P0248,Femenino,50,UCI,2025-04-24 17:00:00,0.97,0.89,0.08,9.0,14.0,0.137,No,Sin alerta
+P0248,Femenino,50,UCI,2025-04-25 16:00:00,0.33,0.97,-0.64,-66.0,23.0,-0.668,Sí,Posible error
+P0248,Femenino,50,UCI,2025-04-26 01:00:00,0.34,0.33,0.01,3.0,9.0,0.027,No,Sin alerta
+P0248,Femenino,50,UCI,2025-04-26 14:00:00,0.33,0.34,-0.01,-2.9,13.0,-0.018,No,Sin alerta
+P0248,Femenino,50,UCI,2025-04-27 03:00:00,0.33,0.33,0.0,0.0,13.0,0.0,No,Sin alerta
+P0249,Femenino,48,Consulta externa,2025-05-13 05:00:00,1.05,,,,,,,Sin alerta
+P0249,Femenino,48,Consulta externa,2025-06-07 22:00:00,1.06,1.05,0.01,1.0,617.0,0.0,No,Sin alerta
+P0249,Femenino,48,Consulta externa,2025-06-11 03:00:00,1.05,1.06,-0.01,-0.9,77.0,-0.003,No,Sin alerta
+P0249,Femenino,48,Consulta externa,2025-06-24 15:00:00,1.07,1.05,0.02,1.9,324.0,0.001,No,Sin alerta
+P0249,Femenino,48,Consulta externa,2025-07-19 20:00:00,1.04,1.07,-0.03,-2.8,605.0,-0.001,No,Sin alerta
+P0250,Femenino,66,Hospitalización,2025-06-11 22:00:00,0.94,,,,,,,Sin alerta
+P0250,Femenino,66,Hospitalización,2025-06-13 08:00:00,0.97,0.94,0.03,3.2,34.0,0.021,No,Sin alerta
+P0251,Femenino,88,Hospitalización,2025-02-21 13:00:00,1.2,,,,,,,Sin alerta
+P0251,Femenino,88,Hospitalización,2025-02-23 02:00:00,1.04,1.2,-0.16,-13.3,37.0,-0.104,No,Sin alerta
+P0251,Femenino,88,Hospitalización,2025-02-24 11:00:00,1.13,1.04,0.09,8.7,33.0,0.065,No,Sin alerta
+P0251,Femenino,88,Hospitalización,2025-02-27 11:00:00,1.12,1.13,-0.01,-0.9,72.0,-0.003,No,Sin alerta
+P0251,Femenino,88,Hospitalización,2025-03-01 17:00:00,1.11,1.12,-0.01,-0.9,54.0,-0.004,No,Sin alerta
+P0252,Masculino,65,Emergencia,2025-04-14 20:00:00,1.02,,,,,,,Sin alerta
+P0252,Masculino,65,Emergencia,2025-04-15 14:00:00,0.63,1.02,-0.39,-38.2,18.0,-0.52,Sí,Cambio clínico
+P0252,Masculino,65,Emergencia,2025-04-15 20:00:00,0.52,0.63,-0.11,-17.5,6.0,-0.44,No,Sin alerta
+P0252,Masculino,65,Emergencia,2025-04-17 01:00:00,1.54,0.52,1.02,196.2,29.0,0.844,Sí,Cambio extremo
+P0252,Masculino,65,Emergencia,2025-04-17 14:00:00,1.51,1.54,-0.03,-1.9,13.0,-0.055,No,Sin alerta
+P0253,Masculino,45,Hospitalización,2025-02-02 10:00:00,1.03,,,,,,,Sin alerta
+P0253,Masculino,45,Hospitalización,2025-02-03 11:00:00,1.01,1.03,-0.02,-1.9,25.0,-0.019,No,Sin alerta
+P0253,Masculino,45,Hospitalización,2025-02-05 04:00:00,0.75,1.01,-0.26,-25.7,41.0,-0.152,Sí,Cambio clínico
+P0253,Masculino,45,Hospitalización,2025-02-07 04:00:00,0.68,0.75,-0.07,-9.3,48.0,-0.035,No,Sin alerta
+P0254,Masculino,50,Consulta externa,2025-02-04 02:00:00,0.91,,,,,,,Sin alerta
+P0254,Masculino,50,Consulta externa,2025-02-07 05:00:00,0.88,0.91,-0.03,-3.3,75.0,-0.01,No,Sin alerta
+P0254,Masculino,50,Consulta externa,2025-02-26 00:00:00,0.81,0.88,-0.07,-8.0,451.0,-0.004,No,Sin alerta
+P0254,Masculino,50,Consulta externa,2025-03-01 20:00:00,0.81,0.81,0.0,0.0,92.0,0.0,No,Sin alerta
+P0254,Masculino,50,Consulta externa,2025-03-07 12:00:00,0.82,0.81,0.01,1.2,136.0,0.002,No,Sin alerta
+P0254,Masculino,50,Consulta externa,2025-03-13 07:00:00,0.84,0.82,0.02,2.4,139.0,0.003,No,Sin alerta
+P0255,Masculino,35,Hospitalización,2025-04-28 07:00:00,0.99,,,,,,,Sin alerta
+P0255,Masculino,35,Hospitalización,2025-04-29 22:00:00,0.77,0.99,-0.22,-22.2,39.0,-0.135,Sí,Cambio clínico
+P0255,Masculino,35,Hospitalización,2025-05-02 18:00:00,0.7,0.77,-0.07,-9.1,68.0,-0.025,No,Sin alerta
+P0255,Masculino,35,Hospitalización,2025-05-04 03:00:00,0.75,0.7,0.05,7.1,33.0,0.036,No,Sin alerta
+P0255,Masculino,35,Hospitalización,2025-05-05 23:00:00,0.7,0.75,-0.05,-6.7,44.0,-0.027,No,Sin alerta
+P0255,Masculino,35,Hospitalización,2025-05-08 16:00:00,1.79,0.7,1.09,155.7,65.0,0.402,Sí,Posible error
+P0256,Femenino,41,Hospitalización,2025-04-27 10:00:00,1.05,,,,,,,Sin alerta
+P0256,Femenino,41,Hospitalización,2025-04-29 02:00:00,0.85,1.05,-0.2,-19.0,40.0,-0.12,No,Sin alerta
+P0256,Femenino,41,Hospitalización,2025-05-01 18:00:00,0.89,0.85,0.04,4.7,64.0,0.015,No,Sin alerta
+P0256,Femenino,41,Hospitalización,2025-05-03 17:00:00,0.92,0.89,0.03,3.4,47.0,0.015,No,Sin alerta
+P0256,Femenino,41,Hospitalización,2025-05-06 10:00:00,0.96,0.92,0.04,4.3,65.0,0.015,No,Sin alerta
+P0257,Femenino,39,Hospitalización,2025-03-29 19:00:00,0.99,,,,,,,Sin alerta
+P0257,Femenino,39,Hospitalización,2025-03-30 23:00:00,0.95,0.99,-0.04,-4.0,28.0,-0.034,No,Sin alerta
+P0257,Femenino,39,Hospitalización,2025-04-02 09:00:00,1.08,0.95,0.13,13.7,58.0,0.054,No,Sin alerta
+P0257,Femenino,39,Hospitalización,2025-04-04 11:00:00,1.05,1.08,-0.03,-2.8,50.0,-0.014,No,Sin alerta
+P0257,Femenino,39,Hospitalización,2025-04-06 14:00:00,1.14,1.05,0.09,8.6,51.0,0.042,No,Sin alerta
+P0258,Masculino,27,Emergencia,2025-01-19 20:00:00,0.73,,,,,,,Sin alerta
+P0258,Masculino,27,Emergencia,2025-01-20 22:00:00,0.41,0.73,-0.32,-43.8,26.0,-0.295,Sí,Posible error
+P0259,Femenino,72,Hospitalización,2025-01-25 18:00:00,1.06,,,,,,,Sin alerta
+P0259,Femenino,72,Hospitalización,2025-01-27 04:00:00,0.88,1.06,-0.18,-17.0,34.0,-0.127,No,Sin alerta
+P0259,Femenino,72,Hospitalización,2025-01-29 02:00:00,0.87,0.88,-0.01,-1.1,46.0,-0.005,No,Sin alerta
+P0259,Femenino,72,Hospitalización,2025-01-31 12:00:00,0.28,0.87,-0.59,-67.8,58.0,-0.244,Sí,Cambio extremo
+P0259,Femenino,72,Hospitalización,2025-02-01 22:00:00,0.3,0.28,0.02,7.1,34.0,0.014,No,Sin alerta
+P0260,Femenino,20,Consulta externa,2025-01-10 15:00:00,0.58,,,,,,,Sin alerta
+P0260,Femenino,20,Consulta externa,2025-02-09 10:00:00,0.56,0.58,-0.02,-3.4,715.0,-0.001,No,Sin alerta
+P0260,Femenino,20,Consulta externa,2025-02-14 08:00:00,0.51,0.56,-0.05,-8.9,118.0,-0.01,No,Sin alerta
+P0260,Femenino,20,Consulta externa,2025-03-07 18:00:00,0.39,0.51,-0.12,-23.5,514.0,-0.006,Sí,Cambio clínico
+P0260,Femenino,20,Consulta externa,2025-03-23 22:00:00,0.36,0.39,-0.03,-7.7,388.0,-0.002,No,Sin alerta
+P0260,Femenino,20,Consulta externa,2025-04-13 07:00:00,1.2,0.36,0.84,233.3,489.0,0.041,Sí,Posible error
+P0261,Femenino,26,Consulta externa,2025-02-12 19:00:00,0.55,,,,,,,Sin alerta
+P0261,Femenino,26,Consulta externa,2025-03-08 15:00:00,0.59,0.55,0.04,7.3,572.0,0.002,No,Sin alerta
+P0262,Femenino,54,Hospitalización,2025-04-17 11:00:00,0.75,,,,,,,Sin alerta
+P0262,Femenino,54,Hospitalización,2025-04-18 09:00:00,1.13,0.75,0.38,50.7,22.0,0.415,Sí,Cambio clínico
+P0262,Femenino,54,Hospitalización,2025-04-19 06:00:00,1.02,1.13,-0.11,-9.7,21.0,-0.126,No,Sin alerta
+P0262,Femenino,54,Hospitalización,2025-04-20 04:00:00,1.09,1.02,0.07,6.9,22.0,0.076,No,Sin alerta
+P0263,Femenino,55,UCI,2025-03-16 10:00:00,0.98,,,,,,,Sin alerta
+P0263,Femenino,55,UCI,2025-03-17 04:00:00,0.92,0.98,-0.06,-6.1,18.0,-0.08,No,Sin alerta
+P0263,Femenino,55,UCI,2025-03-18 00:00:00,0.95,0.92,0.03,3.3,20.0,0.036,No,Sin alerta
+P0264,Masculino,33,UCI,2025-05-28 02:00:00,1.2,,,,,,,Sin alerta
+P0264,Masculino,33,UCI,2025-05-29 01:00:00,1.29,1.2,0.09,7.5,23.0,0.094,No,Sin alerta
+P0264,Masculino,33,UCI,2025-05-30 01:00:00,1.26,1.29,-0.03,-2.3,24.0,-0.03,No,Sin alerta
+P0264,Masculino,33,UCI,2025-05-30 07:00:00,1.3,1.26,0.04,3.2,6.0,0.16,No,Sin alerta
+P0264,Masculino,33,UCI,2025-05-31 03:00:00,1.17,1.3,-0.13,-10.0,20.0,-0.156,No,Sin alerta
+P0264,Masculino,33,UCI,2025-05-31 23:00:00,1.17,1.17,0.0,0.0,20.0,0.0,No,Sin alerta
+P0265,Masculino,88,Hospitalización,2025-03-16 02:00:00,1.16,,,,,,,Sin alerta
+P0265,Masculino,88,Hospitalización,2025-03-17 23:00:00,1.12,1.16,-0.04,-3.4,45.0,-0.021,No,Sin alerta
+P0265,Masculino,88,Hospitalización,2025-03-19 16:00:00,1.08,1.12,-0.04,-3.6,41.0,-0.023,No,Sin alerta
+P0266,Femenino,22,Emergencia,2025-01-01 18:00:00,0.86,,,,,,,Sin alerta
+P0266,Femenino,22,Emergencia,2025-01-03 04:00:00,0.36,0.86,-0.5,-58.1,34.0,-0.353,Sí,Cambio extremo
+P0267,Femenino,25,Consulta externa,2025-02-15 01:00:00,0.92,,,,,,,Sin alerta
+P0267,Femenino,25,Consulta externa,2025-02-21 04:00:00,0.96,0.92,0.04,4.3,147.0,0.007,No,Sin alerta
+P0268,Masculino,37,Hospitalización,2025-05-07 17:00:00,1.05,,,,,,,Sin alerta
+P0268,Masculino,37,Hospitalización,2025-05-10 08:00:00,1.01,1.05,-0.04,-3.8,63.0,-0.015,No,Sin alerta
+P0268,Masculino,37,Hospitalización,2025-05-12 06:00:00,0.77,1.01,-0.24,-23.8,46.0,-0.125,Sí,Cambio clínico
+P0269,Masculino,75,Consulta externa,2025-03-13 11:00:00,1.07,,,,,,,Sin alerta
+P0269,Masculino,75,Consulta externa,2025-04-06 15:00:00,1.16,1.07,0.09,8.4,580.0,0.004,No,Sin alerta
+P0269,Masculino,75,Consulta externa,2025-04-20 03:00:00,1.02,1.16,-0.14,-12.1,324.0,-0.01,No,Sin alerta
+P0269,Masculino,75,Consulta externa,2025-05-15 04:00:00,1.07,1.02,0.05,4.9,601.0,0.002,No,Sin alerta
+P0270,Masculino,25,Consulta externa,2025-04-13 10:00:00,0.91,,,,,,,Sin alerta
+P0270,Masculino,25,Consulta externa,2025-04-20 23:00:00,0.88,0.91,-0.03,-3.3,181.0,-0.004,No,Sin alerta
+P0270,Masculino,25,Consulta externa,2025-05-19 09:00:00,0.86,0.88,-0.02,-2.3,682.0,-0.001,No,Sin alerta
+P0270,Masculino,25,Consulta externa,2025-05-28 22:00:00,1.31,0.86,0.45,52.3,229.0,0.047,Sí,Cambio clínico
+P0270,Masculino,25,Consulta externa,2025-06-19 16:00:00,1.27,1.31,-0.04,-3.1,522.0,-0.002,No,Sin alerta
+P0270,Masculino,25,Consulta externa,2025-07-01 16:00:00,3.22,1.27,1.95,153.5,288.0,0.163,Sí,Cambio extremo
+P0271,Femenino,85,Consulta externa,2025-04-01 10:00:00,0.66,,,,,,,Sin alerta
+P0271,Femenino,85,Consulta externa,2025-04-09 06:00:00,0.64,0.66,-0.02,-3.0,188.0,-0.003,No,Sin alerta
+P0272,Masculino,85,Hospitalización,2025-02-13 14:00:00,0.92,,,,,,,Sin alerta
+P0272,Masculino,85,Hospitalización,2025-02-15 03:00:00,0.95,0.92,0.03,3.3,37.0,0.019,No,Sin alerta
+P0273,Femenino,79,UCI,2025-06-09 20:00:00,0.94,,,,,,,Sin alerta
+P0273,Femenino,79,UCI,2025-06-10 10:00:00,2.4,0.94,1.46,155.3,14.0,2.503,Sí,Posible error
+P0273,Femenino,79,UCI,2025-06-11 07:00:00,2.36,2.4,-0.04,-1.7,21.0,-0.046,No,Sin alerta
+P0273,Femenino,79,UCI,2025-06-11 17:00:00,2.34,2.36,-0.02,-0.8,10.0,-0.048,No,Sin alerta
+P0274,Masculino,86,Consulta externa,2025-01-30 02:00:00,0.98,,,,,,,Sin alerta
+P0274,Masculino,86,Consulta externa,2025-02-14 10:00:00,0.65,0.98,-0.33,-33.7,368.0,-0.022,Sí,Cambio clínico
+P0275,Femenino,75,UCI,2025-03-11 14:00:00,2.01,,,,,,,Sin alerta
+P0275,Femenino,75,UCI,2025-03-12 13:00:00,2.26,2.01,0.25,12.4,23.0,0.261,No,Sin alerta
+P0275,Femenino,75,UCI,2025-03-13 03:00:00,2.05,2.26,-0.21,-9.3,14.0,-0.36,No,Sin alerta
+P0275,Femenino,75,UCI,2025-03-13 21:00:00,1.76,2.05,-0.29,-14.1,18.0,-0.387,No,Sin alerta
+P0276,Masculino,47,Hospitalización,2025-05-09 18:00:00,1.08,,,,,,,Sin alerta
+P0276,Masculino,47,Hospitalización,2025-05-11 23:00:00,1.01,1.08,-0.07,-6.5,53.0,-0.032,No,Sin alerta
+P0276,Masculino,47,Hospitalización,2025-05-13 17:00:00,1.55,1.01,0.54,53.5,42.0,0.309,Sí,Posible error
+P0277,Femenino,67,Hospitalización,2025-02-13 00:00:00,1.11,,,,,,,Sin alerta
+P0277,Femenino,67,Hospitalización,2025-02-15 17:00:00,1.25,1.11,0.14,12.6,65.0,0.052,No,Sin alerta
+P0277,Femenino,67,Hospitalización,2025-02-16 18:00:00,0.46,1.25,-0.79,-63.2,25.0,-0.758,Sí,Posible error
+P0277,Femenino,67,Hospitalización,2025-02-19 00:00:00,0.48,0.46,0.02,4.3,54.0,0.009,No,Sin alerta
+P0277,Femenino,67,Hospitalización,2025-02-20 05:00:00,0.45,0.48,-0.03,-6.2,29.0,-0.025,No,Sin alerta
+P0277,Femenino,67,Hospitalización,2025-02-21 07:00:00,0.28,0.45,-0.17,-37.8,26.0,-0.157,Sí,Cambio clínico
+P0278,Masculino,66,Consulta externa,2025-06-07 01:00:00,1.94,,,,,,,Sin alerta
+P0278,Masculino,66,Consulta externa,2025-06-14 14:00:00,3.07,1.94,1.13,58.2,181.0,0.15,Sí,Cambio clínico
+P0278,Masculino,66,Consulta externa,2025-07-14 04:00:00,3.89,3.07,0.82,26.7,710.0,0.028,Sí,Cambio clínico
+P0278,Masculino,66,Consulta externa,2025-07-26 01:00:00,3.74,3.89,-0.15,-3.9,285.0,-0.013,No,Sin alerta
+P0278,Masculino,66,Consulta externa,2025-08-03 02:00:00,3.44,3.74,-0.3,-8.0,193.0,-0.037,Sí,Sin alerta
+P0279,Masculino,24,Consulta externa,2025-01-25 13:00:00,1.0,,,,,,,Sin alerta
+P0279,Masculino,24,Consulta externa,2025-02-17 01:00:00,0.4,1.0,-0.6,-60.0,540.0,-0.027,Sí,Cambio extremo
+P0279,Masculino,24,Consulta externa,2025-02-28 16:00:00,0.4,0.4,0.0,0.0,279.0,0.0,No,Sin alerta
+P0279,Masculino,24,Consulta externa,2025-03-17 05:00:00,0.37,0.4,-0.03,-7.5,397.0,-0.002,No,Sin alerta
+P0280,Femenino,25,Consulta externa,2025-01-20 12:00:00,1.01,,,,,,,Sin alerta
+P0280,Femenino,25,Consulta externa,2025-01-27 23:00:00,0.95,1.01,-0.06,-5.9,179.0,-0.008,No,Sin alerta
+P0280,Femenino,25,Consulta externa,2025-02-12 03:00:00,0.96,0.95,0.01,1.1,364.0,0.001,No,Sin alerta
+P0280,Femenino,25,Consulta externa,2025-02-25 03:00:00,0.96,0.96,0.0,0.0,312.0,0.0,No,Sin alerta
+P0280,Femenino,25,Consulta externa,2025-03-23 08:00:00,0.86,0.96,-0.1,-10.4,629.0,-0.004,No,Sin alerta
+P0280,Femenino,25,Consulta externa,2025-04-13 14:00:00,0.86,0.86,0.0,0.0,510.0,0.0,No,Sin alerta
+P0281,Femenino,32,Consulta externa,2025-02-02 06:00:00,0.82,,,,,,,Sin alerta
+P0281,Femenino,32,Consulta externa,2025-02-25 12:00:00,0.82,0.82,0.0,0.0,558.0,0.0,No,Sin alerta
+P0281,Femenino,32,Consulta externa,2025-03-04 19:00:00,0.78,0.82,-0.04,-4.9,175.0,-0.005,No,Sin alerta
+P0281,Femenino,32,Consulta externa,2025-03-20 21:00:00,0.78,0.78,0.0,0.0,386.0,0.0,No,Sin alerta
+P0281,Femenino,32,Consulta externa,2025-03-30 20:00:00,0.99,0.78,0.21,26.9,239.0,0.021,Sí,Cambio clínico
+P0281,Femenino,32,Consulta externa,2025-04-24 20:00:00,1.49,0.99,0.5,50.5,600.0,0.02,Sí,Cambio clínico
+P0282,Masculino,36,Hospitalización,2025-03-28 08:00:00,2.42,,,,,,,Sin alerta
+P0282,Masculino,36,Hospitalización,2025-03-29 02:00:00,6.33,2.42,3.91,161.6,18.0,5.213,Sí,Posible error
+P0282,Masculino,36,Hospitalización,2025-03-30 22:00:00,2.42,6.33,-3.91,-61.8,44.0,-2.133,Sí,Cambio extremo
+P0282,Masculino,36,Hospitalización,2025-04-01 12:00:00,2.64,2.42,0.22,9.1,38.0,0.139,No,Sin alerta
+P0283,Femenino,72,Hospitalización,2025-06-29 07:00:00,0.86,,,,,,,Sin alerta
+P0283,Femenino,72,Hospitalización,2025-07-01 17:00:00,0.86,0.86,0.0,0.0,58.0,0.0,No,Sin alerta
+P0283,Femenino,72,Hospitalización,2025-07-04 00:00:00,0.83,0.86,-0.03,-3.5,55.0,-0.013,No,Sin alerta
+P0283,Femenino,72,Hospitalización,2025-07-05 16:00:00,1.22,0.83,0.39,47.0,40.0,0.234,Sí,Cambio clínico
+P0283,Femenino,72,Hospitalización,2025-07-07 20:00:00,1.22,1.22,0.0,0.0,52.0,0.0,No,Sin alerta
+P0283,Femenino,72,Hospitalización,2025-07-09 08:00:00,1.15,1.22,-0.07,-5.7,36.0,-0.047,No,Sin alerta
+P0284,Masculino,45,UCI,2025-04-13 11:00:00,1.18,,,,,,,Sin alerta
+P0284,Masculino,45,UCI,2025-04-14 09:00:00,3.74,1.18,2.56,216.9,22.0,2.793,Sí,Cambio extremo
+P0284,Masculino,45,UCI,2025-04-15 02:00:00,3.95,3.74,0.21,5.6,17.0,0.296,No,Sin alerta
+P0284,Masculino,45,UCI,2025-04-15 08:00:00,3.8,3.95,-0.15,-3.8,6.0,-0.6,No,Sin alerta
+P0284,Masculino,45,UCI,2025-04-16 08:00:00,3.6,3.8,-0.2,-5.3,24.0,-0.2,No,Sin alerta
+P0284,Masculino,45,UCI,2025-04-17 08:00:00,3.49,3.6,-0.11,-3.1,24.0,-0.11,No,Sin alerta
+P0285,Femenino,38,Consulta externa,2025-03-26 22:00:00,0.89,,,,,,,Sin alerta
+P0285,Femenino,38,Consulta externa,2025-04-06 18:00:00,1.34,0.89,0.45,50.6,260.0,0.042,Sí,Cambio clínico
+P0285,Femenino,38,Consulta externa,2025-05-02 11:00:00,1.49,1.34,0.15,11.2,617.0,0.006,No,Sin alerta
+P0286,Femenino,45,Consulta externa,2025-01-08 19:00:00,0.9,,,,,,,Sin alerta
+P0286,Femenino,45,Consulta externa,2025-01-27 06:00:00,0.95,0.9,0.05,5.6,443.0,0.003,No,Sin alerta
+P0286,Femenino,45,Consulta externa,2025-02-23 07:00:00,0.97,0.95,0.02,2.1,649.0,0.001,No,Sin alerta
+P0287,Masculino,83,Hospitalización,2025-04-21 22:00:00,1.34,,,,,,,Sin alerta
+P0287,Masculino,83,Hospitalización,2025-04-24 18:00:00,1.36,1.34,0.02,1.5,68.0,0.007,No,Sin alerta
+P0287,Masculino,83,Hospitalización,2025-04-25 15:00:00,1.48,1.36,0.12,8.8,21.0,0.137,No,Sin alerta
+P0287,Masculino,83,Hospitalización,2025-04-27 01:00:00,1.94,1.48,0.46,31.1,34.0,0.325,Sí,Cambio clínico
+P0288,Masculino,57,UCI,2025-05-04 00:00:00,0.86,,,,,,,Sin alerta
+P0288,Masculino,57,UCI,2025-05-04 22:00:00,0.83,0.86,-0.03,-3.5,22.0,-0.033,No,Sin alerta
+P0289,Femenino,36,Hospitalización,2025-01-15 11:00:00,0.79,,,,,,,Sin alerta
+P0289,Femenino,36,Hospitalización,2025-01-16 22:00:00,0.86,0.79,0.07,8.9,35.0,0.048,No,Sin alerta
+P0290,Femenino,65,Hospitalización,2025-06-06 04:00:00,1.83,,,,,,,Sin alerta
+P0290,Femenino,65,Hospitalización,2025-06-07 17:00:00,1.99,1.83,0.16,8.7,37.0,0.104,No,Sin alerta
+P0290,Femenino,65,Hospitalización,2025-06-10 05:00:00,2.05,1.99,0.06,3.0,60.0,0.024,No,Sin alerta
+P0290,Femenino,65,Hospitalización,2025-06-12 07:00:00,2.0,2.05,-0.05,-2.4,50.0,-0.024,No,Sin alerta
+P0290,Femenino,65,Hospitalización,2025-06-14 11:00:00,3.24,2.0,1.24,62.0,52.0,0.572,Sí,Cambio clínico
+P0290,Femenino,65,Hospitalización,2025-06-15 08:00:00,3.35,3.24,0.11,3.4,21.0,0.126,No,Sin alerta
+P0291,Masculino,89,Consulta externa,2025-01-19 20:00:00,1.12,,,,,,,Sin alerta
+P0291,Masculino,89,Consulta externa,2025-02-17 02:00:00,1.07,1.12,-0.05,-4.5,678.0,-0.002,No,Sin alerta
+P0291,Masculino,89,Consulta externa,2025-03-17 11:00:00,0.84,1.07,-0.23,-21.5,681.0,-0.008,Sí,Cambio clínico
+P0291,Masculino,89,Consulta externa,2025-03-30 05:00:00,1.16,0.84,0.32,38.1,306.0,0.025,Sí,Posible error
+P0291,Masculino,89,Consulta externa,2025-04-25 12:00:00,3.35,1.16,2.19,188.8,631.0,0.083,Sí,Cambio extremo
+P0291,Masculino,89,Consulta externa,2025-05-07 18:00:00,2.78,3.35,-0.57,-17.0,294.0,-0.047,Sí,Cambio clínico
+P0292,Masculino,21,Consulta externa,2025-05-22 02:00:00,0.75,,,,,,,Sin alerta
+P0292,Masculino,21,Consulta externa,2025-06-13 11:00:00,0.76,0.75,0.01,1.3,537.0,0.0,No,Sin alerta
+P0293,Femenino,63,Emergencia,2025-06-08 10:00:00,0.99,,,,,,,Sin alerta
+P0293,Femenino,63,Emergencia,2025-06-09 01:00:00,1.05,0.99,0.06,6.1,15.0,0.096,No,Sin alerta
+P0293,Femenino,63,Emergencia,2025-06-10 14:00:00,1.56,1.05,0.51,48.6,37.0,0.331,Sí,Cambio clínico
+P0293,Femenino,63,Emergencia,2025-06-12 07:00:00,1.25,1.56,-0.31,-19.9,41.0,-0.181,Sí,Cambio clínico
+P0293,Femenino,63,Emergencia,2025-06-12 15:00:00,1.57,1.25,0.32,25.6,8.0,0.96,Sí,Cambio clínico
+P0294,Masculino,56,UCI,2025-01-07 00:00:00,1.01,,,,,,,Sin alerta
+P0294,Masculino,56,UCI,2025-01-08 00:00:00,0.95,1.01,-0.06,-5.9,24.0,-0.06,No,Sin alerta
+P0294,Masculino,56,UCI,2025-01-08 20:00:00,0.87,0.95,-0.08,-8.4,20.0,-0.096,No,Sin alerta
+P0295,Femenino,39,Consulta externa,2025-03-27 05:00:00,0.98,,,,,,,Sin alerta
+P0295,Femenino,39,Consulta externa,2025-04-02 08:00:00,0.82,0.98,-0.16,-16.3,147.0,-0.026,No,Sin alerta
+P0296,Femenino,42,Emergencia,2025-03-31 14:00:00,1.02,,,,,,,Sin alerta
+P0296,Femenino,42,Emergencia,2025-04-02 03:00:00,0.69,1.02,-0.33,-32.4,37.0,-0.214,Sí,Posible error
+P0296,Femenino,42,Emergencia,2025-04-03 00:00:00,0.74,0.69,0.05,7.2,21.0,0.057,No,Sin alerta
+P0296,Femenino,42,Emergencia,2025-04-03 17:00:00,1.96,0.74,1.22,164.9,17.0,1.722,Sí,Posible error
+P0296,Femenino,42,Emergencia,2025-04-04 14:00:00,1.95,1.96,-0.01,-0.5,21.0,-0.011,No,Sin alerta
+P0296,Femenino,42,Emergencia,2025-04-05 11:00:00,2.16,1.95,0.21,10.8,21.0,0.24,No,Sin alerta
+P0297,Femenino,59,Hospitalización,2025-05-26 10:00:00,2.79,,,,,,,Sin alerta
+P0297,Femenino,59,Hospitalización,2025-05-29 10:00:00,2.8,2.79,0.01,0.4,72.0,0.003,No,Sin alerta
+P0297,Femenino,59,Hospitalización,2025-05-30 17:00:00,2.75,2.8,-0.05,-1.8,31.0,-0.039,No,Sin alerta
+P0297,Femenino,59,Hospitalización,2025-06-01 00:00:00,2.79,2.75,0.04,1.5,31.0,0.031,No,Sin alerta
+P0297,Femenino,59,Hospitalización,2025-06-04 00:00:00,2.94,2.79,0.15,5.4,72.0,0.05,No,Sin alerta
+P0297,Femenino,59,Hospitalización,2025-06-05 02:00:00,2.73,2.94,-0.21,-7.1,26.0,-0.194,No,Sin alerta
+P0298,Femenino,41,UCI,2025-01-27 04:00:00,1.0,,,,,,,Sin alerta
+P0298,Femenino,41,UCI,2025-01-27 13:00:00,0.95,1.0,-0.05,-5.0,9.0,-0.133,No,Sin alerta
+P0299,Masculino,85,Consulta externa,2025-06-20 03:00:00,1.12,,,,,,,Sin alerta
+P0299,Masculino,85,Consulta externa,2025-07-03 05:00:00,1.09,1.12,-0.03,-2.7,314.0,-0.002,No,Sin alerta
+P0299,Masculino,85,Consulta externa,2025-07-17 22:00:00,1.05,1.09,-0.04,-3.7,353.0,-0.003,No,Sin alerta
+P0299,Masculino,85,Consulta externa,2025-08-01 07:00:00,1.03,1.05,-0.02,-1.9,345.0,-0.001,No,Sin alerta
+P0299,Masculino,85,Consulta externa,2025-08-09 08:00:00,1.01,1.03,-0.02,-1.9,193.0,-0.002,No,Sin alerta
+P0299,Masculino,85,Consulta externa,2025-08-27 07:00:00,0.33,1.01,-0.68,-67.3,431.0,-0.038,Sí,Cambio extremo
+P0300,Masculino,60,Hospitalización,2025-06-22 05:00:00,1.29,,,,,,,Sin alerta
+P0300,Masculino,60,Hospitalización,2025-06-24 02:00:00,0.87,1.29,-0.42,-32.6,45.0,-0.224,Sí,Cambio clínico
+P0300,Masculino,60,Hospitalización,2025-06-26 13:00:00,0.98,0.87,0.11,12.6,59.0,0.045,No,Sin alerta
+P0300,Masculino,60,Hospitalización,2025-06-27 22:00:00,0.97,0.98,-0.01,-1.0,33.0,-0.007,No,Sin alerta
+P0300,Masculino,60,Hospitalización,2025-06-30 17:00:00,0.91,0.97,-0.06,-6.2,67.0,-0.021,No,Sin alerta
+P0300,Masculino,60,Hospitalización,2025-07-03 02:00:00,0.96,0.91,0.05,5.5,57.0,0.021,No,Sin alerta
+P0301,Masculino,25,Consulta externa,2025-03-29 09:00:00,0.72,,,,,,,Sin alerta
+P0301,Masculino,25,Consulta externa,2025-04-20 11:00:00,0.65,0.72,-0.07,-9.7,530.0,-0.003,No,Sin alerta
+P0301,Masculino,25,Consulta externa,2025-05-02 14:00:00,0.77,0.65,0.12,18.5,291.0,0.01,No,Sin alerta
+P0302,Masculino,33,Hospitalización,2025-04-26 02:00:00,1.08,,,,,,,Sin alerta
+P0302,Masculino,33,Hospitalización,2025-04-28 12:00:00,0.73,1.08,-0.35,-32.4,58.0,-0.145,Sí,Cambio clínico
+P0302,Masculino,33,Hospitalización,2025-04-30 05:00:00,0.76,0.73,0.03,4.1,41.0,0.018,No,Sin alerta
+P0302,Masculino,33,Hospitalización,2025-05-01 15:00:00,0.7,0.76,-0.06,-7.9,34.0,-0.042,No,Sin alerta
+P0303,Masculino,25,Emergencia,2025-06-05 12:00:00,0.98,,,,,,,Sin alerta
+P0303,Masculino,25,Emergencia,2025-06-05 19:00:00,1.06,0.98,0.08,8.2,7.0,0.274,No,Sin alerta
+P0303,Masculino,25,Emergencia,2025-06-06 09:00:00,0.98,1.06,-0.08,-7.5,14.0,-0.137,No,Sin alerta
+P0303,Masculino,25,Emergencia,2025-06-07 07:00:00,1.1,0.98,0.12,12.2,22.0,0.131,No,Sin alerta
+P0303,Masculino,25,Emergencia,2025-06-07 14:00:00,1.55,1.1,0.45,40.9,7.0,1.543,Sí,Cambio clínico
+P0304,Masculino,49,Consulta externa,2025-02-15 03:00:00,0.98,,,,,,,Sin alerta
+P0304,Masculino,49,Consulta externa,2025-03-14 09:00:00,0.86,0.98,-0.12,-12.2,654.0,-0.004,No,Sin alerta
+P0305,Femenino,75,Hospitalización,2025-03-06 01:00:00,0.92,,,,,,,Sin alerta
+P0305,Femenino,75,Hospitalización,2025-03-08 05:00:00,0.66,0.92,-0.26,-28.3,52.0,-0.12,Sí,Cambio clínico
+P0305,Femenino,75,Hospitalización,2025-03-10 17:00:00,0.47,0.66,-0.19,-28.8,60.0,-0.076,Sí,Cambio clínico
+P0305,Femenino,75,Hospitalización,2025-03-13 08:00:00,0.53,0.47,0.06,12.8,63.0,0.023,No,Sin alerta
+P0306,Masculino,30,Hospitalización,2025-05-15 09:00:00,0.86,,,,,,,Sin alerta
+P0306,Masculino,30,Hospitalización,2025-05-17 18:00:00,0.84,0.86,-0.02,-2.3,57.0,-0.008,No,Sin alerta
+P0306,Masculino,30,Hospitalización,2025-05-18 20:00:00,0.82,0.84,-0.02,-2.4,26.0,-0.018,No,Sin alerta
+P0306,Masculino,30,Hospitalización,2025-05-21 15:00:00,0.8,0.82,-0.02,-2.4,67.0,-0.007,No,Sin alerta
+P0306,Masculino,30,Hospitalización,2025-05-23 14:00:00,0.79,0.8,-0.01,-1.3,47.0,-0.005,No,Sin alerta
+P0307,Femenino,26,Emergencia,2025-04-22 06:00:00,0.82,,,,,,,Sin alerta
+P0307,Femenino,26,Emergencia,2025-04-23 17:00:00,1.24,0.82,0.42,51.2,35.0,0.288,Sí,Cambio clínico
+P0307,Femenino,26,Emergencia,2025-04-24 01:00:00,4.47,1.24,3.23,260.5,8.0,9.69,Sí,Cambio extremo
+P0308,Femenino,57,Hospitalización,2025-06-17 00:00:00,1.0,,,,,,,Sin alerta
+P0308,Femenino,57,Hospitalización,2025-06-18 00:00:00,1.15,1.0,0.15,15.0,24.0,0.15,No,Sin alerta
+P0308,Femenino,57,Hospitalización,2025-06-20 16:00:00,0.83,1.15,-0.32,-27.8,64.0,-0.12,Sí,Posible error
+P0308,Femenino,57,Hospitalización,2025-06-23 08:00:00,0.85,0.83,0.02,2.4,64.0,0.008,No,Sin alerta
+P0308,Femenino,57,Hospitalización,2025-06-26 06:00:00,0.91,0.85,0.06,7.1,70.0,0.021,No,Sin alerta
+P0308,Femenino,57,Hospitalización,2025-06-27 15:00:00,0.93,0.91,0.02,2.2,33.0,0.015,No,Sin alerta
+P0309,Femenino,68,UCI,2025-03-26 12:00:00,1.21,,,,,,,Sin alerta
+P0309,Femenino,68,UCI,2025-03-27 10:00:00,1.3,1.21,0.09,7.4,22.0,0.098,No,Sin alerta
+P0309,Femenino,68,UCI,2025-03-27 19:00:00,1.85,1.3,0.55,42.3,9.0,1.467,Sí,Cambio clínico
+P0309,Femenino,68,UCI,2025-03-28 17:00:00,1.64,1.85,-0.21,-11.4,22.0,-0.229,No,Sin alerta
+P0309,Femenino,68,UCI,2025-03-29 09:00:00,1.65,1.64,0.01,0.6,16.0,0.015,No,Sin alerta
+P0310,Femenino,56,Emergencia,2025-04-21 20:00:00,0.86,,,,,,,Sin alerta
+P0310,Femenino,56,Emergencia,2025-04-22 08:00:00,0.56,0.86,-0.3,-34.9,12.0,-0.6,Sí,Cambio clínico
+P0311,Masculino,26,Hospitalización,2025-03-17 08:00:00,1.08,,,,,,,Sin alerta
+P0311,Masculino,26,Hospitalización,2025-03-19 05:00:00,1.24,1.08,0.16,14.8,45.0,0.085,No,Sin alerta
+P0311,Masculino,26,Hospitalización,2025-03-22 04:00:00,1.21,1.24,-0.03,-2.4,71.0,-0.01,No,Sin alerta
+P0311,Masculino,26,Hospitalización,2025-03-23 07:00:00,1.26,1.21,0.05,4.1,27.0,0.044,No,Sin alerta
+P0311,Masculino,26,Hospitalización,2025-03-24 17:00:00,1.79,1.26,0.53,42.1,34.0,0.374,Sí,Posible error
+P0312,Masculino,74,Hospitalización,2025-05-11 07:00:00,1.04,,,,,,,Sin alerta
+P0312,Masculino,74,Hospitalización,2025-05-13 16:00:00,1.02,1.04,-0.02,-1.9,57.0,-0.008,No,Sin alerta
+P0312,Masculino,74,Hospitalización,2025-05-14 17:00:00,1.04,1.02,0.02,2.0,25.0,0.019,No,Sin alerta
+P0312,Masculino,74,Hospitalización,2025-05-16 12:00:00,1.4,1.04,0.36,34.6,43.0,0.201,Sí,Cambio clínico
+P0312,Masculino,74,Hospitalización,2025-05-17 20:00:00,1.31,1.4,-0.09,-6.4,32.0,-0.067,No,Sin alerta
+P0313,Masculino,41,Hospitalización,2025-06-15 11:00:00,1.35,,,,,,,Sin alerta
+P0313,Masculino,41,Hospitalización,2025-06-17 05:00:00,1.55,1.35,0.2,14.8,42.0,0.114,No,Sin alerta
+P0313,Masculino,41,Hospitalización,2025-06-18 04:00:00,1.61,1.55,0.06,3.9,23.0,0.063,No,Sin alerta
+P0313,Masculino,41,Hospitalización,2025-06-19 06:00:00,1.49,1.61,-0.12,-7.5,26.0,-0.111,No,Sin alerta
+P0313,Masculino,41,Hospitalización,2025-06-20 13:00:00,1.49,1.49,0.0,0.0,31.0,0.0,No,Sin alerta
+P0313,Masculino,41,Hospitalización,2025-06-22 23:00:00,1.46,1.49,-0.03,-2.0,58.0,-0.012,No,Sin alerta
+P0314,Masculino,43,UCI,2025-01-03 13:00:00,0.8,,,,,,,Sin alerta
+P0314,Masculino,43,UCI,2025-01-04 05:00:00,0.57,0.8,-0.23,-28.8,16.0,-0.345,Sí,Posible error
+P0314,Masculino,43,UCI,2025-01-04 14:00:00,0.52,0.57,-0.05,-8.8,9.0,-0.133,No,Sin alerta
+P0314,Masculino,43,UCI,2025-01-05 05:00:00,1.15,0.52,0.63,121.2,15.0,1.008,Sí,Posible error
+P0314,Masculino,43,UCI,2025-01-05 13:00:00,1.16,1.15,0.01,0.9,8.0,0.03,No,Sin alerta
+P0315,Masculino,62,Hospitalización,2025-03-31 03:00:00,0.89,,,,,,,Sin alerta
+P0315,Masculino,62,Hospitalización,2025-04-02 22:00:00,0.92,0.89,0.03,3.4,67.0,0.011,No,Sin alerta
+P0315,Masculino,62,Hospitalización,2025-04-04 11:00:00,0.92,0.92,0.0,0.0,37.0,0.0,No,Sin alerta
+P0315,Masculino,62,Hospitalización,2025-04-07 06:00:00,0.86,0.92,-0.06,-6.5,67.0,-0.021,No,Sin alerta
+P0315,Masculino,62,Hospitalización,2025-04-09 10:00:00,0.9,0.86,0.04,4.7,52.0,0.018,No,Sin alerta
+P0316,Masculino,24,UCI,2025-01-28 19:00:00,0.84,,,,,,,Sin alerta
+P0316,Masculino,24,UCI,2025-01-29 09:00:00,0.79,0.84,-0.05,-6.0,14.0,-0.086,No,Sin alerta
+P0316,Masculino,24,UCI,2025-01-30 00:00:00,0.9,0.79,0.11,13.9,15.0,0.176,No,Sin alerta
+P0316,Masculino,24,UCI,2025-01-30 21:00:00,0.73,0.9,-0.17,-18.9,21.0,-0.194,No,Sin alerta
+P0316,Masculino,24,UCI,2025-01-31 06:00:00,2.73,0.73,2.0,274.0,9.0,5.333,Sí,Cambio extremo
+P0316,Masculino,24,UCI,2025-01-31 20:00:00,2.47,2.73,-0.26,-9.5,14.0,-0.446,No,Sin alerta
+P0317,Masculino,70,Emergencia,2025-02-06 12:00:00,1.16,,,,,,,Sin alerta
+P0317,Masculino,70,Emergencia,2025-02-07 18:00:00,1.13,1.16,-0.03,-2.6,30.0,-0.024,No,Sin alerta
+P0317,Masculino,70,Emergencia,2025-02-08 18:00:00,1.16,1.13,0.03,2.7,24.0,0.03,No,Sin alerta
+P0318,Femenino,43,Consulta externa,2025-01-03 03:00:00,2.55,,,,,,,Sin alerta
+P0318,Femenino,43,Consulta externa,2025-01-31 13:00:00,2.35,2.55,-0.2,-7.8,682.0,-0.007,No,Sin alerta
+P0318,Femenino,43,Consulta externa,2025-02-07 13:00:00,2.13,2.35,-0.22,-9.4,168.0,-0.031,No,Sin alerta
+P0318,Femenino,43,Consulta externa,2025-02-14 05:00:00,2.06,2.13,-0.07,-3.3,160.0,-0.01,No,Sin alerta
+P0319,Masculino,66,Consulta externa,2025-03-03 04:00:00,1.27,,,,,,,Sin alerta
+P0319,Masculino,66,Consulta externa,2025-03-12 19:00:00,1.18,1.27,-0.09,-7.1,231.0,-0.009,No,Sin alerta
+P0319,Masculino,66,Consulta externa,2025-03-17 17:00:00,1.32,1.18,0.14,11.9,118.0,0.028,No,Sin alerta
+P0320,Masculino,68,Emergencia,2025-04-05 14:00:00,0.61,,,,,,,Sin alerta
+P0320,Masculino,68,Emergencia,2025-04-06 00:00:00,0.6,0.61,-0.01,-1.6,10.0,-0.024,No,Sin alerta
+P0320,Masculino,68,Emergencia,2025-04-06 17:00:00,0.27,0.6,-0.33,-55.0,17.0,-0.466,Sí,Cambio extremo
+P0320,Masculino,68,Emergencia,2025-04-08 14:00:00,0.28,0.27,0.01,3.7,45.0,0.005,No,Sin alerta
+P0320,Masculino,68,Emergencia,2025-04-10 04:00:00,0.28,0.28,0.0,0.0,38.0,0.0,No,Sin alerta
+P0320,Masculino,68,Emergencia,2025-04-10 21:00:00,1.67,0.28,1.39,496.4,17.0,1.962,Sí,Posible error
+P0321,Femenino,43,Consulta externa,2025-04-12 08:00:00,2.13,,,,,,,Sin alerta
+P0321,Femenino,43,Consulta externa,2025-05-10 17:00:00,2.03,2.13,-0.1,-4.7,681.0,-0.004,No,Sin alerta
+P0321,Femenino,43,Consulta externa,2025-05-16 00:00:00,1.95,2.03,-0.08,-3.9,127.0,-0.015,No,Sin alerta
+P0322,Femenino,61,Emergencia,2025-03-16 10:00:00,1.06,,,,,,,Sin alerta
+P0322,Femenino,61,Emergencia,2025-03-16 20:00:00,0.66,1.06,-0.4,-37.7,10.0,-0.96,Sí,Cambio clínico
+P0322,Femenino,61,Emergencia,2025-03-18 20:00:00,0.71,0.66,0.05,7.6,48.0,0.025,No,Sin alerta
+P0323,Femenino,46,UCI,2025-05-16 05:00:00,0.79,,,,,,,Sin alerta
+P0323,Femenino,46,UCI,2025-05-17 00:00:00,0.8,0.79,0.01,1.3,19.0,0.013,No,Sin alerta
+P0323,Femenino,46,UCI,2025-05-17 15:00:00,0.76,0.8,-0.04,-5.0,15.0,-0.064,No,Sin alerta
+P0323,Femenino,46,UCI,2025-05-18 09:00:00,0.82,0.76,0.06,7.9,18.0,0.08,No,Sin alerta
+P0323,Femenino,46,UCI,2025-05-19 00:00:00,0.82,0.82,0.0,0.0,15.0,0.0,No,Sin alerta
+P0324,Femenino,47,Hospitalización,2025-01-27 22:00:00,0.74,,,,,,,Sin alerta
+P0324,Femenino,47,Hospitalización,2025-01-29 20:00:00,0.79,0.74,0.05,6.8,46.0,0.026,No,Sin alerta
+P0324,Femenino,47,Hospitalización,2025-02-01 19:00:00,0.76,0.79,-0.03,-3.8,71.0,-0.01,No,Sin alerta
+P0325,Masculino,68,Hospitalización,2025-01-27 12:00:00,1.08,,,,,,,Sin alerta
+P0325,Masculino,68,Hospitalización,2025-01-30 12:00:00,1.05,1.08,-0.03,-2.8,72.0,-0.01,No,Sin alerta
+P0326,Masculino,73,Hospitalización,2025-02-23 22:00:00,0.91,,,,,,,Sin alerta
+P0326,Masculino,73,Hospitalización,2025-02-26 13:00:00,0.94,0.91,0.03,3.3,63.0,0.011,No,Sin alerta
+P0326,Masculino,73,Hospitalización,2025-03-01 01:00:00,0.98,0.94,0.04,4.3,60.0,0.016,No,Sin alerta
+P0326,Masculino,73,Hospitalización,2025-03-02 03:00:00,0.87,0.98,-0.11,-11.2,26.0,-0.102,No,Sin alerta
+P0327,Femenino,57,Hospitalización,2025-03-06 00:00:00,1.59,,,,,,,Sin alerta
+P0327,Femenino,57,Hospitalización,2025-03-07 09:00:00,1.74,1.59,0.15,9.4,33.0,0.109,No,Sin alerta
+P0327,Femenino,57,Hospitalización,2025-03-08 03:00:00,1.94,1.74,0.2,11.5,18.0,0.267,No,Sin alerta
+P0327,Femenino,57,Hospitalización,2025-03-10 20:00:00,1.76,1.94,-0.18,-9.3,65.0,-0.066,No,Sin alerta
+P0327,Femenino,57,Hospitalización,2025-03-11 16:00:00,1.15,1.76,-0.61,-34.7,20.0,-0.732,Sí,Cambio clínico
+P0328,Femenino,89,Emergencia,2025-04-11 01:00:00,0.85,,,,,,,Sin alerta
+P0328,Femenino,89,Emergencia,2025-04-11 07:00:00,0.82,0.85,-0.03,-3.5,6.0,-0.12,No,Sin alerta
+P0329,Masculino,27,Hospitalización,2025-05-02 05:00:00,0.85,,,,,,,Sin alerta
+P0329,Masculino,27,Hospitalización,2025-05-03 09:00:00,0.94,0.85,0.09,10.6,28.0,0.077,No,Sin alerta
+P0330,Femenino,62,UCI,2025-05-20 06:00:00,0.92,,,,,,,Sin alerta
+P0330,Femenino,62,UCI,2025-05-20 16:00:00,1.07,0.92,0.15,16.3,10.0,0.36,No,Sin alerta
+P0330,Femenino,62,UCI,2025-05-21 10:00:00,1.09,1.07,0.02,1.9,18.0,0.027,No,Sin alerta
+P0330,Femenino,62,UCI,2025-05-22 03:00:00,1.06,1.09,-0.03,-2.8,17.0,-0.042,No,Sin alerta
+P0331,Masculino,79,Emergencia,2025-05-16 04:00:00,1.33,,,,,,,Sin alerta
+P0331,Masculino,79,Emergencia,2025-05-17 12:00:00,1.43,1.33,0.1,7.5,32.0,0.075,No,Sin alerta
+P0332,Femenino,67,Consulta externa,2025-06-07 06:00:00,1.22,,,,,,,Sin alerta
+P0332,Femenino,67,Consulta externa,2025-06-19 20:00:00,1.12,1.22,-0.1,-8.2,302.0,-0.008,No,Sin alerta
+P0333,Masculino,67,Hospitalización,2025-06-21 02:00:00,1.08,,,,,,,Sin alerta
+P0333,Masculino,67,Hospitalización,2025-06-22 19:00:00,0.41,1.08,-0.67,-62.0,41.0,-0.392,Sí,Cambio extremo
+P0333,Masculino,67,Hospitalización,2025-06-25 11:00:00,0.45,0.41,0.04,9.8,64.0,0.015,No,Sin alerta
+P0334,Femenino,48,Consulta externa,2025-03-19 19:00:00,0.76,,,,,,,Sin alerta
+P0334,Femenino,48,Consulta externa,2025-03-28 18:00:00,0.75,0.76,-0.01,-1.3,215.0,-0.001,No,Sin alerta
+P0334,Femenino,48,Consulta externa,2025-04-09 19:00:00,0.57,0.75,-0.18,-24.0,289.0,-0.015,Sí,Posible error
+P0334,Femenino,48,Consulta externa,2025-04-21 09:00:00,0.54,0.57,-0.03,-5.3,278.0,-0.003,No,Sin alerta
+P0334,Femenino,48,Consulta externa,2025-05-11 17:00:00,0.52,0.54,-0.02,-3.7,488.0,-0.001,No,Sin alerta
+P0334,Femenino,48,Consulta externa,2025-05-20 15:00:00,1.37,0.52,0.85,163.5,214.0,0.095,Sí,Posible error
+P0335,Femenino,22,Hospitalización,2025-04-18 12:00:00,1.43,,,,,,,Sin alerta
+P0335,Femenino,22,Hospitalización,2025-04-20 00:00:00,1.53,1.43,0.1,7.0,36.0,0.067,No,Sin alerta
+P0335,Femenino,22,Hospitalización,2025-04-21 18:00:00,1.51,1.53,-0.02,-1.3,42.0,-0.011,No,Sin alerta
+P0335,Femenino,22,Hospitalización,2025-04-23 15:00:00,1.68,1.51,0.17,11.3,45.0,0.091,No,Sin alerta
+P0335,Femenino,22,Hospitalización,2025-04-25 02:00:00,1.64,1.68,-0.04,-2.4,35.0,-0.027,No,Sin alerta
+P0335,Femenino,22,Hospitalización,2025-04-25 23:00:00,1.83,1.64,0.19,11.6,21.0,0.217,No,Sin alerta
+P0336,Masculino,28,Consulta externa,2025-06-04 08:00:00,0.9,,,,,,,Sin alerta
+P0336,Masculino,28,Consulta externa,2025-07-04 00:00:00,0.9,0.9,0.0,0.0,712.0,0.0,No,Sin alerta
+P0336,Masculino,28,Consulta externa,2025-07-13 21:00:00,0.92,0.9,0.02,2.2,237.0,0.002,No,Sin alerta
+P0336,Masculino,28,Consulta externa,2025-08-10 20:00:00,1.04,0.92,0.12,13.0,671.0,0.004,No,Sin alerta
+P0337,Masculino,19,Emergencia,2025-03-14 09:00:00,0.78,,,,,,,Sin alerta
+P0337,Masculino,19,Emergencia,2025-03-16 03:00:00,0.69,0.78,-0.09,-11.5,42.0,-0.051,No,Sin alerta
+P0338,Masculino,28,Emergencia,2025-01-20 07:00:00,0.51,,,,,,,Sin alerta
+P0338,Masculino,28,Emergencia,2025-01-22 00:00:00,0.56,0.51,0.05,9.8,41.0,0.029,No,Sin alerta
+P0338,Masculino,28,Emergencia,2025-01-22 18:00:00,1.08,0.56,0.52,92.9,18.0,0.693,Sí,Posible error
+P0338,Masculino,28,Emergencia,2025-01-23 08:00:00,1.01,1.08,-0.07,-6.5,14.0,-0.12,No,Sin alerta
+P0338,Masculino,28,Emergencia,2025-01-24 01:00:00,0.96,1.01,-0.05,-5.0,17.0,-0.071,No,Sin alerta
+P0338,Masculino,28,Emergencia,2025-01-24 13:00:00,1.13,0.96,0.17,17.7,12.0,0.34,No,Sin alerta
+P0339,Masculino,78,Emergencia,2025-04-28 18:00:00,1.36,,,,,,,Sin alerta
+P0339,Masculino,78,Emergencia,2025-04-30 00:00:00,1.36,1.36,0.0,0.0,30.0,0.0,No,Sin alerta
+P0339,Masculino,78,Emergencia,2025-05-01 02:00:00,1.35,1.36,-0.01,-0.7,26.0,-0.009,No,Sin alerta
+P0339,Masculino,78,Emergencia,2025-05-02 15:00:00,1.38,1.35,0.03,2.2,37.0,0.019,No,Sin alerta
+P0339,Masculino,78,Emergencia,2025-05-04 10:00:00,1.26,1.38,-0.12,-8.7,43.0,-0.067,No,Sin alerta
+P0339,Masculino,78,Emergencia,2025-05-05 15:00:00,1.19,1.26,-0.07,-5.6,29.0,-0.058,No,Sin alerta
+P0340,Masculino,63,Hospitalización,2025-01-07 01:00:00,0.85,,,,,,,Sin alerta
+P0340,Masculino,63,Hospitalización,2025-01-09 15:00:00,0.83,0.85,-0.02,-2.4,62.0,-0.008,No,Sin alerta
+P0340,Masculino,63,Hospitalización,2025-01-10 11:00:00,0.89,0.83,0.06,7.2,20.0,0.072,No,Sin alerta
+P0340,Masculino,63,Hospitalización,2025-01-11 20:00:00,0.29,0.89,-0.6,-67.4,33.0,-0.436,Sí,Cambio extremo
+P0340,Masculino,63,Hospitalización,2025-01-14 16:00:00,0.33,0.29,0.04,13.8,68.0,0.014,No,Sin alerta
+P0341,Masculino,54,Hospitalización,2025-04-15 06:00:00,1.08,,,,,,,Sin alerta
+P0341,Masculino,54,Hospitalización,2025-04-17 03:00:00,1.07,1.08,-0.01,-0.9,45.0,-0.005,No,Sin alerta
+P0341,Masculino,54,Hospitalización,2025-04-17 22:00:00,0.48,1.07,-0.59,-55.1,19.0,-0.745,Sí,Cambio extremo
+P0341,Masculino,54,Hospitalización,2025-04-19 21:00:00,0.55,0.48,0.07,14.6,47.0,0.036,No,Sin alerta
+P0341,Masculino,54,Hospitalización,2025-04-22 20:00:00,0.53,0.55,-0.02,-3.6,71.0,-0.007,No,Sin alerta
+P0342,Femenino,70,Hospitalización,2025-04-17 01:00:00,0.8,,,,,,,Sin alerta
+P0342,Femenino,70,Hospitalización,2025-04-19 20:00:00,0.88,0.8,0.08,10.0,67.0,0.029,No,Sin alerta
+P0342,Femenino,70,Hospitalización,2025-04-20 15:00:00,0.9,0.88,0.02,2.3,19.0,0.025,No,Sin alerta
+P0342,Femenino,70,Hospitalización,2025-04-23 10:00:00,0.87,0.9,-0.03,-3.3,67.0,-0.011,No,Sin alerta
+P0342,Femenino,70,Hospitalización,2025-04-26 02:00:00,1.2,0.87,0.33,37.9,64.0,0.124,Sí,Cambio clínico
+P0342,Femenino,70,Hospitalización,2025-04-27 14:00:00,1.28,1.2,0.08,6.7,36.0,0.053,No,Sin alerta
+P0343,Masculino,35,Consulta externa,2025-04-15 21:00:00,0.91,,,,,,,Sin alerta
+P0343,Masculino,35,Consulta externa,2025-05-13 18:00:00,0.94,0.91,0.03,3.3,669.0,0.001,No,Sin alerta
+P0344,Femenino,53,Hospitalización,2025-01-16 13:00:00,0.66,,,,,,,Sin alerta
+P0344,Femenino,53,Hospitalización,2025-01-19 13:00:00,0.74,0.66,0.08,12.1,72.0,0.027,No,Sin alerta
+P0344,Femenino,53,Hospitalización,2025-01-20 23:00:00,1.14,0.74,0.4,54.1,34.0,0.282,Sí,Cambio clínico
+P0344,Femenino,53,Hospitalización,2025-01-23 05:00:00,0.48,1.14,-0.66,-57.9,54.0,-0.293,Sí,Posible error
+P0344,Femenino,53,Hospitalización,2025-01-25 21:00:00,0.48,0.48,0.0,0.0,64.0,0.0,No,Sin alerta
+P0345,Femenino,72,Consulta externa,2025-02-28 07:00:00,0.76,,,,,,,Sin alerta
+P0345,Femenino,72,Consulta externa,2025-03-28 12:00:00,0.82,0.76,0.06,7.9,677.0,0.002,No,Sin alerta
+P0345,Femenino,72,Consulta externa,2025-04-07 00:00:00,0.74,0.82,-0.08,-9.8,228.0,-0.008,No,Sin alerta
+P0346,Femenino,28,UCI,2025-05-10 15:00:00,0.83,,,,,,,Sin alerta
+P0346,Femenino,28,UCI,2025-05-11 12:00:00,0.94,0.83,0.11,13.3,21.0,0.126,No,Sin alerta
+P0346,Femenino,28,UCI,2025-05-12 01:00:00,0.86,0.94,-0.08,-8.5,13.0,-0.148,No,Sin alerta
+P0347,Masculino,78,Consulta externa,2025-04-01 01:00:00,1.49,,,,,,,Sin alerta
+P0347,Masculino,78,Consulta externa,2025-04-10 08:00:00,1.46,1.49,-0.03,-2.0,223.0,-0.003,No,Sin alerta
+P0347,Masculino,78,Consulta externa,2025-05-02 19:00:00,1.42,1.46,-0.04,-2.7,539.0,-0.002,No,Sin alerta
+P0347,Masculino,78,Consulta externa,2025-05-11 00:00:00,2.08,1.42,0.66,46.5,197.0,0.08,Sí,Cambio clínico
+P0347,Masculino,78,Consulta externa,2025-06-09 08:00:00,1.85,2.08,-0.23,-11.1,704.0,-0.008,No,Sin alerta
+P0348,Femenino,32,Emergencia,2025-01-13 04:00:00,0.62,,,,,,,Sin alerta
+P0348,Femenino,32,Emergencia,2025-01-13 12:00:00,0.54,0.62,-0.08,-12.9,8.0,-0.24,No,Sin alerta
+P0348,Femenino,32,Emergencia,2025-01-15 07:00:00,0.48,0.54,-0.06,-11.1,43.0,-0.033,No,Sin alerta
+P0348,Femenino,32,Emergencia,2025-01-16 11:00:00,0.53,0.48,0.05,10.4,28.0,0.043,No,Sin alerta
+P0349,Femenino,31,UCI,2025-05-25 01:00:00,2.03,,,,,,,Sin alerta
+P0349,Femenino,31,UCI,2025-05-25 20:00:00,2.02,2.03,-0.01,-0.5,19.0,-0.013,No,Sin alerta
+P0349,Femenino,31,UCI,2025-05-26 09:00:00,2.07,2.02,0.05,2.5,13.0,0.092,No,Sin alerta
+P0349,Femenino,31,UCI,2025-05-27 00:00:00,2.46,2.07,0.39,18.8,15.0,0.624,Sí,Sin alerta
+P0350,Masculino,65,Consulta externa,2025-04-21 10:00:00,0.92,,,,,,,Sin alerta
+P0350,Masculino,65,Consulta externa,2025-05-21 10:00:00,0.95,0.92,0.03,3.3,720.0,0.001,No,Sin alerta
+P0350,Masculino,65,Consulta externa,2025-05-26 19:00:00,1.0,0.95,0.05,5.3,129.0,0.009,No,Sin alerta
+P0350,Masculino,65,Consulta externa,2025-06-06 15:00:00,0.91,1.0,-0.09,-9.0,260.0,-0.008,No,Sin alerta
+P0350,Masculino,65,Consulta externa,2025-06-10 06:00:00,0.54,0.91,-0.37,-40.7,87.0,-0.102,Sí,Posible error
+P0351,Femenino,71,UCI,2025-04-29 09:00:00,0.8,,,,,,,Sin alerta
+P0351,Femenino,71,UCI,2025-04-30 02:00:00,0.47,0.8,-0.33,-41.3,17.0,-0.466,Sí,Cambio clínico
+P0351,Femenino,71,UCI,2025-04-30 13:00:00,0.59,0.47,0.12,25.5,11.0,0.262,Sí,Cambio clínico
+P0352,Femenino,29,Consulta externa,2025-02-03 22:00:00,2.26,,,,,,,Sin alerta
+P0352,Femenino,29,Consulta externa,2025-02-15 07:00:00,2.4,2.26,0.14,6.2,273.0,0.012,No,Sin alerta
+P0352,Femenino,29,Consulta externa,2025-03-08 13:00:00,0.83,2.4,-1.57,-65.4,510.0,-0.074,Sí,Cambio extremo
+P0352,Femenino,29,Consulta externa,2025-03-18 02:00:00,0.9,0.83,0.07,8.4,229.0,0.007,No,Sin alerta
+P0352,Femenino,29,Consulta externa,2025-04-02 03:00:00,2.4,0.9,1.5,166.7,361.0,0.1,Sí,Cambio extremo
+P0352,Femenino,29,Consulta externa,2025-04-17 23:00:00,2.41,2.4,0.01,0.4,380.0,0.001,No,Sin alerta
+P0353,Masculino,64,UCI,2025-02-01 07:00:00,1.27,,,,,,,Sin alerta
+P0353,Masculino,64,UCI,2025-02-01 23:00:00,1.26,1.27,-0.01,-0.8,16.0,-0.015,No,Sin alerta
+P0353,Masculino,64,UCI,2025-02-02 14:00:00,1.27,1.26,0.01,0.8,15.0,0.016,No,Sin alerta
+P0353,Masculino,64,UCI,2025-02-03 06:00:00,1.61,1.27,0.34,26.8,16.0,0.51,Sí,Cambio clínico
+P0353,Masculino,64,UCI,2025-02-03 12:00:00,1.59,1.61,-0.02,-1.2,6.0,-0.08,No,Sin alerta
+P0353,Masculino,64,UCI,2025-02-04 01:00:00,1.58,1.59,-0.01,-0.6,13.0,-0.018,No,Sin alerta
+P0354,Femenino,40,Emergencia,2025-02-06 14:00:00,0.58,,,,,,,Sin alerta
+P0354,Femenino,40,Emergencia,2025-02-06 22:00:00,0.59,0.58,0.01,1.7,8.0,0.03,No,Sin alerta
+P0354,Femenino,40,Emergencia,2025-02-08 14:00:00,0.62,0.59,0.03,5.1,40.0,0.018,No,Sin alerta
+P0354,Femenino,40,Emergencia,2025-02-09 20:00:00,2.12,0.62,1.5,241.9,30.0,1.2,Sí,Cambio extremo
+P0354,Femenino,40,Emergencia,2025-02-11 04:00:00,3.65,2.12,1.53,72.2,32.0,1.147,Sí,Cambio clínico
+P0355,Femenino,31,Consulta externa,2025-04-21 23:00:00,0.75,,,,,,,Sin alerta
+P0355,Femenino,31,Consulta externa,2025-05-21 05:00:00,0.75,0.75,0.0,0.0,702.0,0.0,No,Sin alerta
+P0355,Femenino,31,Consulta externa,2025-06-13 11:00:00,0.72,0.75,-0.03,-4.0,558.0,-0.001,No,Sin alerta
+P0355,Femenino,31,Consulta externa,2025-07-10 09:00:00,0.67,0.72,-0.05,-6.9,646.0,-0.002,No,Sin alerta
+P0355,Femenino,31,Consulta externa,2025-07-13 19:00:00,0.81,0.67,0.14,20.9,82.0,0.041,Sí,Sin alerta
+P0356,Masculino,49,Emergencia,2025-03-23 12:00:00,0.72,,,,,,,Sin alerta
+P0356,Masculino,49,Emergencia,2025-03-25 12:00:00,0.7,0.72,-0.02,-2.8,48.0,-0.01,No,Sin alerta
+P0357,Femenino,78,Consulta externa,2025-06-18 11:00:00,1.84,,,,,,,Sin alerta
+P0357,Femenino,78,Consulta externa,2025-06-23 06:00:00,1.87,1.84,0.03,1.6,115.0,0.006,No,Sin alerta
+P0357,Femenino,78,Consulta externa,2025-07-09 21:00:00,1.93,1.87,0.06,3.2,399.0,0.004,No,Sin alerta
+P0357,Femenino,78,Consulta externa,2025-07-28 23:00:00,1.92,1.93,-0.01,-0.5,458.0,-0.001,No,Sin alerta
+P0358,Femenino,42,Emergencia,2025-05-06 04:00:00,0.74,,,,,,,Sin alerta
+P0358,Femenino,42,Emergencia,2025-05-07 16:00:00,2.0,0.74,1.26,170.3,36.0,0.84,Sí,Cambio extremo
+P0358,Femenino,42,Emergencia,2025-05-08 06:00:00,1.88,2.0,-0.12,-6.0,14.0,-0.206,No,Sin alerta
+P0358,Femenino,42,Emergencia,2025-05-09 23:00:00,1.98,1.88,0.1,5.3,41.0,0.059,No,Sin alerta
+P0358,Femenino,42,Emergencia,2025-05-11 13:00:00,2.09,1.98,0.11,5.6,38.0,0.069,No,Sin alerta
+P0359,Femenino,38,Consulta externa,2025-01-22 08:00:00,0.67,,,,,,,Sin alerta
+P0359,Femenino,38,Consulta externa,2025-02-02 10:00:00,0.65,0.67,-0.02,-3.0,266.0,-0.002,No,Sin alerta
+P0359,Femenino,38,Consulta externa,2025-02-11 12:00:00,0.68,0.65,0.03,4.6,218.0,0.003,No,Sin alerta
+P0359,Femenino,38,Consulta externa,2025-03-09 08:00:00,0.63,0.68,-0.05,-7.4,620.0,-0.002,No,Sin alerta
+P0360,Masculino,42,Emergencia,2025-05-24 11:00:00,0.95,,,,,,,Sin alerta
+P0360,Masculino,42,Emergencia,2025-05-26 08:00:00,1.0,0.95,0.05,5.3,45.0,0.027,No,Sin alerta
+P0360,Masculino,42,Emergencia,2025-05-27 06:00:00,0.4,1.0,-0.6,-60.0,22.0,-0.655,Sí,Posible error
+P0360,Masculino,42,Emergencia,2025-05-27 21:00:00,0.37,0.4,-0.03,-7.5,15.0,-0.048,No,Sin alerta
+P0361,Masculino,78,Emergencia,2025-01-19 16:00:00,0.93,,,,,,,Sin alerta
+P0361,Masculino,78,Emergencia,2025-01-20 13:00:00,0.87,0.93,-0.06,-6.5,21.0,-0.069,No,Sin alerta
+P0361,Masculino,78,Emergencia,2025-01-21 08:00:00,0.82,0.87,-0.05,-5.7,19.0,-0.063,No,Sin alerta
+P0362,Femenino,80,UCI,2025-03-31 09:00:00,1.18,,,,,,,Sin alerta
+P0362,Femenino,80,UCI,2025-03-31 19:00:00,1.08,1.18,-0.1,-8.5,10.0,-0.24,No,Sin alerta
+P0362,Femenino,80,UCI,2025-04-01 09:00:00,1.13,1.08,0.05,4.6,14.0,0.086,No,Sin alerta
+P0362,Femenino,80,UCI,2025-04-01 15:00:00,1.12,1.13,-0.01,-0.9,6.0,-0.04,No,Sin alerta
+P0363,Masculino,81,Emergencia,2025-06-01 11:00:00,1.0,,,,,,,Sin alerta
+P0363,Masculino,81,Emergencia,2025-06-03 07:00:00,0.58,1.0,-0.42,-42.0,44.0,-0.229,Sí,Cambio clínico
+P0364,Femenino,22,Hospitalización,2025-06-06 05:00:00,1.83,,,,,,,Sin alerta
+P0364,Femenino,22,Hospitalización,2025-06-07 05:00:00,1.51,1.83,-0.32,-17.5,24.0,-0.32,Sí,Sin alerta
+P0364,Femenino,22,Hospitalización,2025-06-09 12:00:00,1.65,1.51,0.14,9.3,55.0,0.061,No,Sin alerta
+P0364,Femenino,22,Hospitalización,2025-06-11 16:00:00,1.74,1.65,0.09,5.5,52.0,0.042,No,Sin alerta
+P0364,Femenino,22,Hospitalización,2025-06-14 08:00:00,1.95,1.74,0.21,12.1,64.0,0.079,No,Sin alerta
+P0365,Masculino,75,Consulta externa,2025-05-06 20:00:00,0.87,,,,,,,Sin alerta
+P0365,Masculino,75,Consulta externa,2025-05-29 02:00:00,0.89,0.87,0.02,2.3,534.0,0.001,No,Sin alerta
+P0365,Masculino,75,Consulta externa,2025-06-15 00:00:00,0.93,0.89,0.04,4.5,406.0,0.002,No,Sin alerta
+P0365,Masculino,75,Consulta externa,2025-07-05 02:00:00,0.86,0.93,-0.07,-7.5,482.0,-0.003,No,Sin alerta
+P0366,Masculino,75,Hospitalización,2025-03-08 19:00:00,1.28,,,,,,,Sin alerta
+P0366,Masculino,75,Hospitalización,2025-03-10 06:00:00,1.3,1.28,0.02,1.6,35.0,0.014,No,Sin alerta
+P0366,Masculino,75,Hospitalización,2025-03-11 00:00:00,1.27,1.3,-0.03,-2.3,18.0,-0.04,No,Sin alerta
+P0366,Masculino,75,Hospitalización,2025-03-12 05:00:00,1.26,1.27,-0.01,-0.8,29.0,-0.008,No,Sin alerta
+P0366,Masculino,75,Hospitalización,2025-03-14 23:00:00,1.95,1.26,0.69,54.8,66.0,0.251,Sí,Cambio clínico
+P0366,Masculino,75,Hospitalización,2025-03-16 03:00:00,1.67,1.95,-0.28,-14.4,28.0,-0.24,No,Sin alerta
+P0367,Masculino,55,Consulta externa,2025-01-29 08:00:00,1.29,,,,,,,Sin alerta
+P0367,Masculino,55,Consulta externa,2025-02-14 07:00:00,1.21,1.29,-0.08,-6.2,383.0,-0.005,No,Sin alerta
+P0367,Masculino,55,Consulta externa,2025-03-02 20:00:00,1.22,1.21,0.01,0.8,397.0,0.001,No,Sin alerta
+P0367,Masculino,55,Consulta externa,2025-03-29 10:00:00,1.26,1.22,0.04,3.3,638.0,0.002,No,Sin alerta
+P0367,Masculino,55,Consulta externa,2025-04-18 16:00:00,1.31,1.26,0.05,4.0,486.0,0.002,No,Sin alerta
+P0368,Femenino,85,Consulta externa,2025-02-05 11:00:00,1.19,,,,,,,Sin alerta
+P0368,Femenino,85,Consulta externa,2025-02-11 06:00:00,0.88,1.19,-0.31,-26.1,139.0,-0.054,Sí,Cambio clínico
+P0368,Femenino,85,Consulta externa,2025-02-15 14:00:00,0.84,0.88,-0.04,-4.5,104.0,-0.009,No,Sin alerta
+P0369,Masculino,69,Consulta externa,2025-06-20 06:00:00,0.8,,,,,,,Sin alerta
+P0369,Masculino,69,Consulta externa,2025-07-09 19:00:00,0.93,0.8,0.13,16.2,469.0,0.007,No,Sin alerta
+P0369,Masculino,69,Consulta externa,2025-07-14 11:00:00,1.0,0.93,0.07,7.5,112.0,0.015,No,Sin alerta
+P0370,Femenino,53,Hospitalización,2025-01-20 01:00:00,1.0,,,,,,,Sin alerta
+P0370,Femenino,53,Hospitalización,2025-01-20 19:00:00,0.93,1.0,-0.07,-7.0,18.0,-0.093,No,Sin alerta
+P0370,Femenino,53,Hospitalización,2025-01-21 18:00:00,0.7,0.93,-0.23,-24.7,23.0,-0.24,Sí,Cambio clínico
+P0370,Femenino,53,Hospitalización,2025-01-24 01:00:00,0.69,0.7,-0.01,-1.4,55.0,-0.004,No,Sin alerta
+P0370,Femenino,53,Hospitalización,2025-01-24 19:00:00,0.76,0.69,0.07,10.1,18.0,0.093,No,Sin alerta
+P0371,Masculino,45,Emergencia,2025-02-20 10:00:00,0.98,,,,,,,Sin alerta
+P0371,Masculino,45,Emergencia,2025-02-21 03:00:00,0.85,0.98,-0.13,-13.3,17.0,-0.184,No,Sin alerta
+P0371,Masculino,45,Emergencia,2025-02-22 03:00:00,1.31,0.85,0.46,54.1,24.0,0.46,Sí,Cambio clínico
+P0372,Femenino,52,Hospitalización,2025-02-24 01:00:00,0.82,,,,,,,Sin alerta
+P0372,Femenino,52,Hospitalización,2025-02-26 09:00:00,0.88,0.82,0.06,7.3,56.0,0.026,No,Sin alerta
+P0373,Femenino,43,Hospitalización,2025-06-03 07:00:00,2.41,,,,,,,Sin alerta
+P0373,Femenino,43,Hospitalización,2025-06-04 15:00:00,2.26,2.41,-0.15,-6.2,32.0,-0.113,No,Sin alerta
+P0373,Femenino,43,Hospitalización,2025-06-06 11:00:00,2.31,2.26,0.05,2.2,44.0,0.027,No,Sin alerta
+P0373,Femenino,43,Hospitalización,2025-06-07 22:00:00,1.94,2.31,-0.37,-16.0,35.0,-0.254,Sí,Sin alerta
+P0373,Femenino,43,Hospitalización,2025-06-08 22:00:00,2.1,1.94,0.16,8.2,24.0,0.16,No,Sin alerta
+P0374,Femenino,74,Hospitalización,2025-01-30 07:00:00,1.56,,,,,,,Sin alerta
+P0374,Femenino,74,Hospitalización,2025-01-31 16:00:00,3.44,1.56,1.88,120.5,33.0,1.367,Sí,Cambio extremo
+P0374,Femenino,74,Hospitalización,2025-02-02 18:00:00,3.12,3.44,-0.32,-9.3,50.0,-0.154,Sí,Sin alerta
+P0374,Femenino,74,Hospitalización,2025-02-03 21:00:00,4.58,3.12,1.46,46.8,27.0,1.298,Sí,Cambio clínico
+P0374,Femenino,74,Hospitalización,2025-02-06 10:00:00,4.59,4.58,0.01,0.2,61.0,0.004,No,Sin alerta
+P0375,Femenino,86,Emergencia,2025-01-08 21:00:00,0.81,,,,,,,Sin alerta
+P0375,Femenino,86,Emergencia,2025-01-09 20:00:00,0.45,0.81,-0.36,-44.4,23.0,-0.376,Sí,Posible error
+P0375,Femenino,86,Emergencia,2025-01-11 07:00:00,0.25,0.45,-0.2,-44.4,35.0,-0.137,Sí,Cambio extremo
+P0375,Femenino,86,Emergencia,2025-01-11 17:00:00,0.25,0.25,0.0,0.0,10.0,0.0,No,Sin alerta
+P0375,Femenino,86,Emergencia,2025-01-12 18:00:00,0.25,0.25,0.0,0.0,25.0,0.0,No,Sin alerta
+P0375,Femenino,86,Emergencia,2025-01-13 08:00:00,0.26,0.25,0.01,4.0,14.0,0.017,No,Sin alerta
+P0376,Femenino,72,Consulta externa,2025-05-07 22:00:00,0.95,,,,,,,Sin alerta
+P0376,Femenino,72,Consulta externa,2025-05-11 11:00:00,0.95,0.95,0.0,0.0,85.0,0.0,No,Sin alerta
+P0377,Masculino,49,Emergencia,2025-06-09 07:00:00,1.19,,,,,,,Sin alerta
+P0377,Masculino,49,Emergencia,2025-06-10 06:00:00,1.22,1.19,0.03,2.5,23.0,0.031,No,Sin alerta
+P0377,Masculino,49,Emergencia,2025-06-11 10:00:00,1.37,1.22,0.15,12.3,28.0,0.129,No,Sin alerta
+P0377,Masculino,49,Emergencia,2025-06-12 19:00:00,1.24,1.37,-0.13,-9.5,33.0,-0.095,No,Sin alerta
+P0377,Masculino,49,Emergencia,2025-06-13 12:00:00,1.36,1.24,0.12,9.7,17.0,0.169,No,Sin alerta
+P0378,Masculino,49,UCI,2025-02-12 22:00:00,0.64,,,,,,,Sin alerta
+P0378,Masculino,49,UCI,2025-02-13 20:00:00,0.64,0.64,0.0,0.0,22.0,0.0,No,Sin alerta
+P0378,Masculino,49,UCI,2025-02-14 18:00:00,1.71,0.64,1.07,167.2,22.0,1.167,Sí,Cambio extremo
+P0378,Masculino,49,UCI,2025-02-15 07:00:00,1.58,1.71,-0.13,-7.6,13.0,-0.24,No,Sin alerta
+P0379,Masculino,56,Hospitalización,2025-04-07 15:00:00,1.17,,,,,,,Sin alerta
+P0379,Masculino,56,Hospitalización,2025-04-10 06:00:00,1.26,1.17,0.09,7.7,63.0,0.034,No,Sin alerta
+P0379,Masculino,56,Hospitalización,2025-04-11 23:00:00,1.25,1.26,-0.01,-0.8,41.0,-0.006,No,Sin alerta
+P0379,Masculino,56,Hospitalización,2025-04-12 21:00:00,3.53,1.25,2.28,182.4,22.0,2.487,Sí,Cambio extremo
+P0380,Masculino,55,Consulta externa,2025-03-02 21:00:00,0.8,,,,,,,Sin alerta
+P0380,Masculino,55,Consulta externa,2025-03-08 08:00:00,0.81,0.8,0.01,1.3,131.0,0.002,No,Sin alerta
+P0380,Masculino,55,Consulta externa,2025-03-23 17:00:00,1.94,0.81,1.13,139.5,369.0,0.073,Sí,Posible error
+P0381,Masculino,33,Hospitalización,2025-01-23 03:00:00,1.02,,,,,,,Sin alerta
+P0381,Masculino,33,Hospitalización,2025-01-24 21:00:00,1.33,1.02,0.31,30.4,42.0,0.177,Sí,Cambio clínico
+P0381,Masculino,33,Hospitalización,2025-01-26 23:00:00,1.27,1.33,-0.06,-4.5,50.0,-0.029,No,Sin alerta
+P0382,Femenino,82,UCI,2025-01-30 17:00:00,1.17,,,,,,,Sin alerta
+P0382,Femenino,82,UCI,2025-01-31 11:00:00,1.21,1.17,0.04,3.4,18.0,0.053,No,Sin alerta
+P0382,Femenino,82,UCI,2025-02-01 08:00:00,1.92,1.21,0.71,58.7,21.0,0.811,Sí,Cambio clínico
+P0382,Femenino,82,UCI,2025-02-01 17:00:00,2.04,1.92,0.12,6.3,9.0,0.32,No,Sin alerta
+P0382,Femenino,82,UCI,2025-02-02 16:00:00,3.91,2.04,1.87,91.7,23.0,1.951,Sí,Cambio extremo
+P0383,Femenino,58,Hospitalización,2025-05-25 13:00:00,0.87,,,,,,,Sin alerta
+P0383,Femenino,58,Hospitalización,2025-05-28 04:00:00,0.81,0.87,-0.06,-6.9,63.0,-0.023,No,Sin alerta
+P0383,Femenino,58,Hospitalización,2025-05-29 13:00:00,0.93,0.81,0.12,14.8,33.0,0.087,No,Sin alerta
+P0383,Femenino,58,Hospitalización,2025-05-31 22:00:00,0.84,0.93,-0.09,-9.7,57.0,-0.038,No,Sin alerta
+P0383,Femenino,58,Hospitalización,2025-06-01 23:00:00,0.9,0.84,0.06,7.1,25.0,0.058,No,Sin alerta
+P0383,Femenino,58,Hospitalización,2025-06-02 17:00:00,0.85,0.9,-0.05,-5.6,18.0,-0.067,No,Sin alerta
+P0384,Femenino,86,Hospitalización,2025-06-17 22:00:00,0.79,,,,,,,Sin alerta
+P0384,Femenino,86,Hospitalización,2025-06-18 23:00:00,0.88,0.79,0.09,11.4,25.0,0.086,No,Sin alerta
+P0384,Femenino,86,Hospitalización,2025-06-21 23:00:00,0.84,0.88,-0.04,-4.5,72.0,-0.013,No,Sin alerta
+P0384,Femenino,86,Hospitalización,2025-06-22 18:00:00,1.21,0.84,0.37,44.0,19.0,0.467,Sí,Posible error
+P0385,Masculino,24,Consulta externa,2025-03-06 05:00:00,0.94,,,,,,,Sin alerta
+P0385,Masculino,24,Consulta externa,2025-03-10 09:00:00,1.31,0.94,0.37,39.4,100.0,0.089,Sí,Cambio clínico
+P0385,Masculino,24,Consulta externa,2025-04-02 01:00:00,1.48,1.31,0.17,13.0,544.0,0.007,No,Sin alerta
+P0385,Masculino,24,Consulta externa,2025-04-09 16:00:00,1.43,1.48,-0.05,-3.4,183.0,-0.007,No,Sin alerta
+P0385,Masculino,24,Consulta externa,2025-05-01 04:00:00,1.43,1.43,0.0,0.0,516.0,0.0,No,Sin alerta
+P0385,Masculino,24,Consulta externa,2025-05-14 12:00:00,1.58,1.43,0.15,10.5,320.0,0.011,No,Sin alerta
+P0386,Femenino,49,Emergencia,2025-02-23 07:00:00,0.83,,,,,,,Sin alerta
+P0386,Femenino,49,Emergencia,2025-02-24 16:00:00,1.18,0.83,0.35,42.2,33.0,0.255,Sí,Cambio clínico
+P0386,Femenino,49,Emergencia,2025-02-26 03:00:00,1.22,1.18,0.04,3.4,35.0,0.027,No,Sin alerta
+P0386,Femenino,49,Emergencia,2025-02-27 21:00:00,1.93,1.22,0.71,58.2,42.0,0.406,Sí,Cambio clínico
+P0387,Masculino,80,Consulta externa,2025-01-27 06:00:00,1.04,,,,,,,Sin alerta
+P0387,Masculino,80,Consulta externa,2025-02-25 13:00:00,1.0,1.04,-0.04,-3.8,703.0,-0.001,No,Sin alerta
+P0387,Masculino,80,Consulta externa,2025-03-16 01:00:00,0.7,1.0,-0.3,-30.0,444.0,-0.016,Sí,Cambio clínico
+P0388,Masculino,49,Consulta externa,2025-02-14 22:00:00,0.5,,,,,,,Sin alerta
+P0388,Masculino,49,Consulta externa,2025-03-08 15:00:00,0.54,0.5,0.04,8.0,521.0,0.002,No,Sin alerta
+P0388,Masculino,49,Consulta externa,2025-03-14 11:00:00,0.55,0.54,0.01,1.9,140.0,0.002,No,Sin alerta
+P0388,Masculino,49,Consulta externa,2025-03-30 10:00:00,0.53,0.55,-0.02,-3.6,383.0,-0.001,No,Sin alerta
+P0389,Femenino,26,Hospitalización,2025-01-13 02:00:00,0.68,,,,,,,Sin alerta
+P0389,Femenino,26,Hospitalización,2025-01-15 17:00:00,0.68,0.68,0.0,0.0,63.0,0.0,No,Sin alerta
+P0389,Femenino,26,Hospitalización,2025-01-16 11:00:00,0.7,0.68,0.02,2.9,18.0,0.027,No,Sin alerta
+P0389,Femenino,26,Hospitalización,2025-01-18 09:00:00,0.68,0.7,-0.02,-2.9,46.0,-0.01,No,Sin alerta
+P0390,Femenino,25,Consulta externa,2025-02-03 15:00:00,0.42,,,,,,,Sin alerta
+P0390,Femenino,25,Consulta externa,2025-02-21 01:00:00,0.44,0.42,0.02,4.8,418.0,0.001,No,Sin alerta
+P0390,Femenino,25,Consulta externa,2025-03-06 00:00:00,0.35,0.44,-0.09,-20.5,311.0,-0.007,Sí,Posible error
+P0390,Femenino,25,Consulta externa,2025-03-19 14:00:00,0.3,0.35,-0.05,-14.3,326.0,-0.004,No,Sin alerta
+P0390,Femenino,25,Consulta externa,2025-04-11 19:00:00,0.3,0.3,0.0,0.0,557.0,0.0,No,Sin alerta
+P0390,Femenino,25,Consulta externa,2025-05-02 06:00:00,0.29,0.3,-0.01,-3.3,491.0,-0.0,No,Sin alerta
+P0391,Femenino,50,Consulta externa,2025-03-05 20:00:00,1.05,,,,,,,Sin alerta
+P0391,Femenino,50,Consulta externa,2025-03-18 00:00:00,1.09,1.05,0.04,3.8,292.0,0.003,No,Sin alerta
+P0392,Masculino,46,Consulta externa,2025-02-13 13:00:00,0.92,,,,,,,Sin alerta
+P0392,Masculino,46,Consulta externa,2025-02-24 01:00:00,2.45,0.92,1.53,166.3,252.0,0.146,Sí,Posible error
+P0392,Masculino,46,Consulta externa,2025-03-10 17:00:00,2.52,2.45,0.07,2.9,352.0,0.005,No,Sin alerta
+P0392,Masculino,46,Consulta externa,2025-03-21 17:00:00,2.41,2.52,-0.11,-4.4,264.0,-0.01,No,Sin alerta
+P0392,Masculino,46,Consulta externa,2025-04-20 14:00:00,2.26,2.41,-0.15,-6.2,717.0,-0.005,No,Sin alerta
+P0393,Femenino,30,Consulta externa,2025-06-07 17:00:00,0.45,,,,,,,Sin alerta
+P0393,Femenino,30,Consulta externa,2025-06-22 08:00:00,0.41,0.45,-0.04,-8.9,351.0,-0.003,No,Sin alerta
+P0393,Femenino,30,Consulta externa,2025-07-19 01:00:00,0.4,0.41,-0.01,-2.4,641.0,-0.0,No,Sin alerta
+P0393,Femenino,30,Consulta externa,2025-08-10 03:00:00,0.5,0.4,0.1,25.0,530.0,0.005,Sí,Posible error
+P0393,Femenino,30,Consulta externa,2025-09-05 15:00:00,0.49,0.5,-0.01,-2.0,636.0,-0.0,No,Sin alerta
+P0393,Femenino,30,Consulta externa,2025-09-11 15:00:00,0.53,0.49,0.04,8.2,144.0,0.007,No,Sin alerta
+P0394,Masculino,31,Consulta externa,2025-01-30 08:00:00,0.9,,,,,,,Sin alerta
+P0394,Masculino,31,Consulta externa,2025-02-16 14:00:00,0.99,0.9,0.09,10.0,414.0,0.005,No,Sin alerta
+P0394,Masculino,31,Consulta externa,2025-03-08 10:00:00,0.99,0.99,0.0,0.0,476.0,0.0,No,Sin alerta
+P0395,Femenino,46,Emergencia,2025-02-02 18:00:00,0.68,,,,,,,Sin alerta
+P0395,Femenino,46,Emergencia,2025-02-03 14:00:00,0.59,0.68,-0.09,-13.2,20.0,-0.108,No,Sin alerta
+P0395,Femenino,46,Emergencia,2025-02-05 08:00:00,0.56,0.59,-0.03,-5.1,42.0,-0.017,No,Sin alerta
+P0395,Femenino,46,Emergencia,2025-02-06 12:00:00,0.58,0.56,0.02,3.6,28.0,0.017,No,Sin alerta
+P0395,Femenino,46,Emergencia,2025-02-07 04:00:00,0.54,0.58,-0.04,-6.9,16.0,-0.06,No,Sin alerta
+P0395,Femenino,46,Emergencia,2025-02-07 12:00:00,0.53,0.54,-0.01,-1.9,8.0,-0.03,No,Sin alerta
+P0396,Masculino,57,Consulta externa,2025-04-04 05:00:00,0.75,,,,,,,Sin alerta
+P0396,Masculino,57,Consulta externa,2025-04-23 05:00:00,0.67,0.75,-0.08,-10.7,456.0,-0.004,No,Sin alerta
+P0396,Masculino,57,Consulta externa,2025-04-28 02:00:00,0.7,0.67,0.03,4.5,117.0,0.006,No,Sin alerta
+P0397,Femenino,69,Hospitalización,2025-04-01 08:00:00,0.69,,,,,,,Sin alerta
+P0397,Femenino,69,Hospitalización,2025-04-02 21:00:00,0.65,0.69,-0.04,-5.8,37.0,-0.026,No,Sin alerta
+P0397,Femenino,69,Hospitalización,2025-04-04 18:00:00,0.68,0.65,0.03,4.6,45.0,0.016,No,Sin alerta
+P0398,Masculino,37,Emergencia,2025-01-30 19:00:00,0.86,,,,,,,Sin alerta
+P0398,Masculino,37,Emergencia,2025-01-31 13:00:00,0.82,0.86,-0.04,-4.7,18.0,-0.053,No,Sin alerta
+P0398,Masculino,37,Emergencia,2025-02-02 04:00:00,0.89,0.82,0.07,8.5,39.0,0.043,No,Sin alerta
+P0399,Femenino,57,Emergencia,2025-05-12 15:00:00,0.6,,,,,,,Sin alerta
+P0399,Femenino,57,Emergencia,2025-05-13 02:00:00,0.25,0.6,-0.35,-58.3,11.0,-0.764,Sí,Posible error
+P0400,Femenino,57,Hospitalización,2025-04-11 01:00:00,0.84,,,,,,,Sin alerta
+P0400,Femenino,57,Hospitalización,2025-04-13 03:00:00,0.84,0.84,0.0,0.0,50.0,0.0,No,Sin alerta
+P0400,Femenino,57,Hospitalización,2025-04-13 23:00:00,0.62,0.84,-0.22,-26.2,20.0,-0.264,Sí,Cambio clínico
+P0400,Femenino,57,Hospitalización,2025-04-16 17:00:00,0.64,0.62,0.02,3.2,66.0,0.007,No,Sin alerta
+P0400,Femenino,57,Hospitalización,2025-04-19 01:00:00,0.66,0.64,0.02,3.1,56.0,0.009,No,Sin alerta
+P0401,Femenino,78,Emergencia,2025-05-04 18:00:00,0.66,,,,,,,Sin alerta
+P0401,Femenino,78,Emergencia,2025-05-05 10:00:00,0.76,0.66,0.1,15.2,16.0,0.15,No,Sin alerta
+P0401,Femenino,78,Emergencia,2025-05-06 19:00:00,0.81,0.76,0.05,6.6,33.0,0.036,No,Sin alerta
+P0401,Femenino,78,Emergencia,2025-05-08 09:00:00,0.84,0.81,0.03,3.7,38.0,0.019,No,Sin alerta
+P0401,Femenino,78,Emergencia,2025-05-10 04:00:00,1.22,0.84,0.38,45.2,43.0,0.212,Sí,Cambio clínico
+P0402,Masculino,31,UCI,2025-05-12 00:00:00,1.02,,,,,,,Sin alerta
+P0402,Masculino,31,UCI,2025-05-12 23:00:00,2.05,1.02,1.03,101.0,23.0,1.075,Sí,Posible error
+P0403,Masculino,74,Hospitalización,2025-06-27 05:00:00,1.34,,,,,,,Sin alerta
+P0403,Masculino,74,Hospitalización,2025-06-29 23:00:00,1.15,1.34,-0.19,-14.2,66.0,-0.069,No,Sin alerta
+P0403,Masculino,74,Hospitalización,2025-07-02 07:00:00,1.19,1.15,0.04,3.5,56.0,0.017,No,Sin alerta
+P0403,Masculino,74,Hospitalización,2025-07-03 16:00:00,1.18,1.19,-0.01,-0.8,33.0,-0.007,No,Sin alerta
+P0404,Femenino,39,Hospitalización,2025-05-25 15:00:00,0.86,,,,,,,Sin alerta
+P0404,Femenino,39,Hospitalización,2025-05-26 22:00:00,0.81,0.86,-0.05,-5.8,31.0,-0.039,No,Sin alerta
+P0404,Femenino,39,Hospitalización,2025-05-27 21:00:00,1.04,0.81,0.23,28.4,23.0,0.24,Sí,Cambio clínico
+P0404,Femenino,39,Hospitalización,2025-05-28 22:00:00,0.97,1.04,-0.07,-6.7,25.0,-0.067,No,Sin alerta
+P0405,Masculino,58,Hospitalización,2025-01-11 08:00:00,1.08,,,,,,,Sin alerta
+P0405,Masculino,58,Hospitalización,2025-01-12 12:00:00,0.98,1.08,-0.1,-9.3,28.0,-0.086,No,Sin alerta
+P0405,Masculino,58,Hospitalización,2025-01-15 07:00:00,1.28,0.98,0.3,30.6,67.0,0.107,Sí,Cambio clínico
+P0406,Masculino,42,Hospitalización,2025-06-29 15:00:00,1.1,,,,,,,Sin alerta
+P0406,Masculino,42,Hospitalización,2025-07-02 12:00:00,1.05,1.1,-0.05,-4.5,69.0,-0.017,No,Sin alerta
+P0406,Masculino,42,Hospitalización,2025-07-05 12:00:00,1.14,1.05,0.09,8.6,72.0,0.03,No,Sin alerta
+P0406,Masculino,42,Hospitalización,2025-07-06 13:00:00,1.19,1.14,0.05,4.4,25.0,0.048,No,Sin alerta
+P0407,Masculino,33,Emergencia,2025-02-17 05:00:00,0.83,,,,,,,Sin alerta
+P0407,Masculino,33,Emergencia,2025-02-17 16:00:00,0.74,0.83,-0.09,-10.8,11.0,-0.196,No,Sin alerta
+P0408,Masculino,38,Hospitalización,2025-03-13 07:00:00,1.17,,,,,,,Sin alerta
+P0408,Masculino,38,Hospitalización,2025-03-14 07:00:00,1.1,1.17,-0.07,-6.0,24.0,-0.07,No,Sin alerta
+P0408,Masculino,38,Hospitalización,2025-03-17 06:00:00,3.06,1.1,1.96,178.2,71.0,0.663,Sí,Posible error
+P0408,Masculino,38,Hospitalización,2025-03-18 14:00:00,2.94,3.06,-0.12,-3.9,32.0,-0.09,No,Sin alerta
+P0408,Masculino,38,Hospitalización,2025-03-19 12:00:00,2.87,2.94,-0.07,-2.4,22.0,-0.076,No,Sin alerta
+P0408,Masculino,38,Hospitalización,2025-03-21 09:00:00,3.29,2.87,0.42,14.6,45.0,0.224,Sí,Sin alerta
+P0409,Femenino,18,Consulta externa,2025-05-23 10:00:00,0.59,,,,,,,Sin alerta
+P0409,Femenino,18,Consulta externa,2025-06-10 16:00:00,0.6,0.59,0.01,1.7,438.0,0.001,No,Sin alerta
+P0410,Femenino,54,UCI,2025-01-20 12:00:00,1.15,,,,,,,Sin alerta
+P0410,Femenino,54,UCI,2025-01-21 01:00:00,1.04,1.15,-0.11,-9.6,13.0,-0.203,No,Sin alerta
+P0410,Femenino,54,UCI,2025-01-21 21:00:00,0.99,1.04,-0.05,-4.8,20.0,-0.06,No,Sin alerta
+P0411,Masculino,46,Hospitalización,2025-02-01 13:00:00,0.82,,,,,,,Sin alerta
+P0411,Masculino,46,Hospitalización,2025-02-04 10:00:00,1.56,0.82,0.74,90.2,69.0,0.257,Sí,Posible error
+P0411,Masculino,46,Hospitalización,2025-02-06 23:00:00,3.28,1.56,1.72,110.3,61.0,0.677,Sí,Cambio extremo
+P0411,Masculino,46,Hospitalización,2025-02-08 19:00:00,3.29,3.28,0.01,0.3,44.0,0.005,No,Sin alerta
+P0412,Masculino,26,UCI,2025-02-12 15:00:00,1.36,,,,,,,Sin alerta
+P0412,Masculino,26,UCI,2025-02-13 13:00:00,1.46,1.36,0.1,7.4,22.0,0.109,No,Sin alerta
+P0412,Masculino,26,UCI,2025-02-13 22:00:00,1.65,1.46,0.19,13.0,9.0,0.507,No,Sin alerta
+P0412,Masculino,26,UCI,2025-02-14 13:00:00,1.1,1.65,-0.55,-33.3,15.0,-0.88,Sí,Cambio clínico
+P0412,Masculino,26,UCI,2025-02-15 06:00:00,1.06,1.1,-0.04,-3.6,17.0,-0.056,No,Sin alerta
+P0412,Masculino,26,UCI,2025-02-16 03:00:00,1.03,1.06,-0.03,-2.8,21.0,-0.034,No,Sin alerta
+P0413,Femenino,84,Hospitalización,2025-06-13 20:00:00,0.97,,,,,,,Sin alerta
+P0413,Femenino,84,Hospitalización,2025-06-16 01:00:00,0.98,0.97,0.01,1.0,53.0,0.005,No,Sin alerta
+P0414,Masculino,54,UCI,2025-01-20 13:00:00,0.84,,,,,,,Sin alerta
+P0414,Masculino,54,UCI,2025-01-21 05:00:00,0.92,0.84,0.08,9.5,16.0,0.12,No,Sin alerta
+P0415,Femenino,85,Hospitalización,2025-04-07 11:00:00,2.23,,,,,,,Sin alerta
+P0415,Femenino,85,Hospitalización,2025-04-10 11:00:00,1.38,2.23,-0.85,-38.1,72.0,-0.283,Sí,Cambio clínico
+P0416,Femenino,72,Hospitalización,2025-03-19 17:00:00,1.05,,,,,,,Sin alerta
+P0416,Femenino,72,Hospitalización,2025-03-21 15:00:00,1.11,1.05,0.06,5.7,46.0,0.031,No,Sin alerta
+P0416,Femenino,72,Hospitalización,2025-03-22 14:00:00,1.12,1.11,0.01,0.9,23.0,0.01,No,Sin alerta
+P0417,Femenino,81,Hospitalización,2025-04-25 08:00:00,0.86,,,,,,,Sin alerta
+P0417,Femenino,81,Hospitalización,2025-04-27 22:00:00,0.91,0.86,0.05,5.8,62.0,0.019,No,Sin alerta
+P0417,Femenino,81,Hospitalización,2025-04-29 08:00:00,0.77,0.91,-0.14,-15.4,34.0,-0.099,No,Sin alerta
+P0417,Femenino,81,Hospitalización,2025-04-30 20:00:00,0.83,0.77,0.06,7.8,36.0,0.04,No,Sin alerta
+P0418,Femenino,21,Consulta externa,2025-04-01 15:00:00,0.81,,,,,,,Sin alerta
+P0418,Femenino,21,Consulta externa,2025-04-22 22:00:00,0.8,0.81,-0.01,-1.2,511.0,-0.0,No,Sin alerta
+P0418,Femenino,21,Consulta externa,2025-05-02 10:00:00,1.56,0.8,0.76,95.0,228.0,0.08,Sí,Posible error
+P0418,Femenino,21,Consulta externa,2025-05-19 20:00:00,1.4,1.56,-0.16,-10.3,418.0,-0.009,No,Sin alerta
+P0418,Femenino,21,Consulta externa,2025-06-13 10:00:00,1.51,1.4,0.11,7.9,590.0,0.004,No,Sin alerta
+P0419,Masculino,81,Consulta externa,2025-06-15 03:00:00,1.68,,,,,,,Sin alerta
+P0419,Masculino,81,Consulta externa,2025-06-22 05:00:00,1.6,1.68,-0.08,-4.8,170.0,-0.011,No,Sin alerta
+P0419,Masculino,81,Consulta externa,2025-07-15 13:00:00,1.29,1.6,-0.31,-19.4,560.0,-0.013,Sí,Sin alerta
+P0420,Masculino,20,Emergencia,2025-05-15 19:00:00,0.67,,,,,,,Sin alerta
+P0420,Masculino,20,Emergencia,2025-05-16 04:00:00,0.69,0.67,0.02,3.0,9.0,0.053,No,Sin alerta
+P0420,Masculino,20,Emergencia,2025-05-17 22:00:00,0.68,0.69,-0.01,-1.4,42.0,-0.006,No,Sin alerta
+P0421,Femenino,42,Hospitalización,2025-01-06 23:00:00,0.92,,,,,,,Sin alerta
+P0421,Femenino,42,Hospitalización,2025-01-09 03:00:00,0.9,0.92,-0.02,-2.2,52.0,-0.009,No,Sin alerta
+P0421,Femenino,42,Hospitalización,2025-01-10 20:00:00,0.92,0.9,0.02,2.2,41.0,0.012,No,Sin alerta
+P0421,Femenino,42,Hospitalización,2025-01-13 09:00:00,1.02,0.92,0.1,10.9,61.0,0.039,No,Sin alerta
+P0421,Femenino,42,Hospitalización,2025-01-15 10:00:00,0.93,1.02,-0.09,-8.8,49.0,-0.044,No,Sin alerta
+P0421,Femenino,42,Hospitalización,2025-01-16 23:00:00,1.03,0.93,0.1,10.8,37.0,0.065,No,Sin alerta
+P0422,Masculino,68,Consulta externa,2025-03-12 14:00:00,0.96,,,,,,,Sin alerta
+P0422,Masculino,68,Consulta externa,2025-04-01 16:00:00,0.93,0.96,-0.03,-3.1,482.0,-0.001,No,Sin alerta
+P0422,Masculino,68,Consulta externa,2025-04-26 10:00:00,1.34,0.93,0.41,44.1,594.0,0.017,Sí,Cambio clínico
+P0422,Masculino,68,Consulta externa,2025-05-21 09:00:00,1.36,1.34,0.02,1.5,599.0,0.001,No,Sin alerta
+P0422,Masculino,68,Consulta externa,2025-05-27 11:00:00,0.78,1.36,-0.58,-42.6,146.0,-0.095,Sí,Posible error
+P0422,Masculino,68,Consulta externa,2025-06-05 10:00:00,0.77,0.78,-0.01,-1.3,215.0,-0.001,No,Sin alerta
+P0423,Masculino,38,Emergencia,2025-06-27 05:00:00,0.65,,,,,,,Sin alerta
+P0423,Masculino,38,Emergencia,2025-06-27 19:00:00,1.51,0.65,0.86,132.3,14.0,1.474,Sí,Posible error
+P0423,Masculino,38,Emergencia,2025-06-28 06:00:00,1.27,1.51,-0.24,-15.9,11.0,-0.524,No,Sin alerta
+P0423,Masculino,38,Emergencia,2025-06-29 21:00:00,1.34,1.27,0.07,5.5,39.0,0.043,No,Sin alerta
+P0423,Masculino,38,Emergencia,2025-06-30 15:00:00,1.35,1.34,0.01,0.7,18.0,0.013,No,Sin alerta
+P0424,Masculino,80,Consulta externa,2025-05-16 21:00:00,1.29,,,,,,,Sin alerta
+P0424,Masculino,80,Consulta externa,2025-06-05 17:00:00,1.12,1.29,-0.17,-13.2,476.0,-0.009,No,Sin alerta
+P0425,Masculino,19,UCI,2025-03-17 12:00:00,1.17,,,,,,,Sin alerta
+P0425,Masculino,19,UCI,2025-03-18 09:00:00,1.1,1.17,-0.07,-6.0,21.0,-0.08,No,Sin alerta
+P0425,Masculino,19,UCI,2025-03-19 08:00:00,1.09,1.1,-0.01,-0.9,23.0,-0.01,No,Sin alerta
+P0425,Masculino,19,UCI,2025-03-20 08:00:00,1.01,1.09,-0.08,-7.3,24.0,-0.08,No,Sin alerta
+P0426,Femenino,68,Hospitalización,2025-01-14 20:00:00,1.05,,,,,,,Sin alerta
+P0426,Femenino,68,Hospitalización,2025-01-15 20:00:00,1.16,1.05,0.11,10.5,24.0,0.11,No,Sin alerta
+P0426,Femenino,68,Hospitalización,2025-01-17 13:00:00,2.56,1.16,1.4,120.7,41.0,0.82,Sí,Posible error
+P0426,Femenino,68,Hospitalización,2025-01-18 15:00:00,2.49,2.56,-0.07,-2.7,26.0,-0.065,No,Sin alerta
+P0426,Femenino,68,Hospitalización,2025-01-21 08:00:00,2.54,2.49,0.05,2.0,65.0,0.018,No,Sin alerta
+P0427,Masculino,87,Emergencia,2025-02-09 23:00:00,1.57,,,,,,,Sin alerta
+P0427,Masculino,87,Emergencia,2025-02-11 08:00:00,1.43,1.57,-0.14,-8.9,33.0,-0.102,No,Sin alerta
+P0427,Masculino,87,Emergencia,2025-02-12 22:00:00,1.48,1.43,0.05,3.5,38.0,0.032,No,Sin alerta
+P0427,Masculino,87,Emergencia,2025-02-14 14:00:00,1.59,1.48,0.11,7.4,40.0,0.066,No,Sin alerta
+P0427,Masculino,87,Emergencia,2025-02-15 07:00:00,1.42,1.59,-0.17,-10.7,17.0,-0.24,No,Sin alerta
+P0427,Masculino,87,Emergencia,2025-02-15 22:00:00,1.52,1.42,0.1,7.0,15.0,0.16,No,Sin alerta
+P0428,Femenino,59,Consulta externa,2025-01-21 17:00:00,0.89,,,,,,,Sin alerta
+P0428,Femenino,59,Consulta externa,2025-01-26 04:00:00,0.89,0.89,0.0,0.0,107.0,0.0,No,Sin alerta
+P0428,Femenino,59,Consulta externa,2025-02-16 03:00:00,0.76,0.89,-0.13,-14.6,503.0,-0.006,No,Sin alerta
+P0429,Femenino,79,UCI,2025-03-26 18:00:00,2.52,,,,,,,Sin alerta
+P0429,Femenino,79,UCI,2025-03-27 16:00:00,3.11,2.52,0.59,23.4,22.0,0.644,Sí,Sin alerta
+P0429,Femenino,79,UCI,2025-03-28 04:00:00,3.07,3.11,-0.04,-1.3,12.0,-0.08,No,Sin alerta
+P0429,Femenino,79,UCI,2025-03-28 10:00:00,2.92,3.07,-0.15,-4.9,6.0,-0.6,No,Sin alerta
+P0429,Femenino,79,UCI,2025-03-28 17:00:00,2.98,2.92,0.06,2.1,7.0,0.206,No,Sin alerta
+P0430,Masculino,77,Hospitalización,2025-04-20 06:00:00,1.36,,,,,,,Sin alerta
+P0430,Masculino,77,Hospitalización,2025-04-21 15:00:00,1.41,1.36,0.05,3.7,33.0,0.036,No,Sin alerta
+P0430,Masculino,77,Hospitalización,2025-04-23 17:00:00,1.4,1.41,-0.01,-0.7,50.0,-0.005,No,Sin alerta
+P0430,Masculino,77,Hospitalización,2025-04-26 17:00:00,1.44,1.4,0.04,2.9,72.0,0.013,No,Sin alerta
+P0430,Masculino,77,Hospitalización,2025-04-28 01:00:00,1.56,1.44,0.12,8.3,32.0,0.09,No,Sin alerta
+P0431,Masculino,53,Hospitalización,2025-06-21 22:00:00,1.24,,,,,,,Sin alerta
+P0431,Masculino,53,Hospitalización,2025-06-23 01:00:00,1.13,1.24,-0.11,-8.9,27.0,-0.098,No,Sin alerta
+P0431,Masculino,53,Hospitalización,2025-06-24 19:00:00,1.19,1.13,0.06,5.3,42.0,0.034,No,Sin alerta
+P0431,Masculino,53,Hospitalización,2025-06-25 20:00:00,1.27,1.19,0.08,6.7,25.0,0.077,No,Sin alerta
+P0432,Femenino,89,Hospitalización,2025-06-16 20:00:00,0.89,,,,,,,Sin alerta
+P0432,Femenino,89,Hospitalización,2025-06-18 13:00:00,0.55,0.89,-0.34,-38.2,41.0,-0.199,Sí,Cambio clínico
+P0432,Femenino,89,Hospitalización,2025-06-21 09:00:00,0.52,0.55,-0.03,-5.5,68.0,-0.011,No,Sin alerta
+P0432,Femenino,89,Hospitalización,2025-06-24 03:00:00,0.71,0.52,0.19,36.5,66.0,0.069,Sí,Cambio clínico
+P0433,Masculino,26,Hospitalización,2025-01-10 07:00:00,2.59,,,,,,,Sin alerta
+P0433,Masculino,26,Hospitalización,2025-01-13 04:00:00,2.54,2.59,-0.05,-1.9,69.0,-0.017,No,Sin alerta
+P0433,Masculino,26,Hospitalización,2025-01-15 20:00:00,2.66,2.54,0.12,4.7,64.0,0.045,No,Sin alerta
+P0434,Femenino,44,Emergencia,2025-02-27 19:00:00,0.74,,,,,,,Sin alerta
+P0434,Femenino,44,Emergencia,2025-03-01 04:00:00,0.8,0.74,0.06,8.1,33.0,0.044,No,Sin alerta
+P0435,Masculino,47,UCI,2025-05-27 19:00:00,0.97,,,,,,,Sin alerta
+P0435,Masculino,47,UCI,2025-05-28 04:00:00,0.75,0.97,-0.22,-22.7,9.0,-0.587,Sí,Cambio clínico
+P0435,Masculino,47,UCI,2025-05-28 21:00:00,0.31,0.75,-0.44,-58.7,17.0,-0.621,Sí,Cambio extremo
+P0436,Masculino,57,Hospitalización,2025-05-25 16:00:00,1.02,,,,,,,Sin alerta
+P0436,Masculino,57,Hospitalización,2025-05-27 22:00:00,1.04,1.02,0.02,2.0,54.0,0.009,No,Sin alerta
+P0436,Masculino,57,Hospitalización,2025-05-29 22:00:00,1.37,1.04,0.33,31.7,48.0,0.165,Sí,Cambio clínico
+P0437,Masculino,55,Emergencia,2025-01-18 07:00:00,1.15,,,,,,,Sin alerta
+P0437,Masculino,55,Emergencia,2025-01-18 23:00:00,1.05,1.15,-0.1,-8.7,16.0,-0.15,No,Sin alerta
+P0437,Masculino,55,Emergencia,2025-01-20 23:00:00,1.05,1.05,0.0,0.0,48.0,0.0,No,Sin alerta
+P0437,Masculino,55,Emergencia,2025-01-22 14:00:00,0.93,1.05,-0.12,-11.4,39.0,-0.074,No,Sin alerta
+P0437,Masculino,55,Emergencia,2025-01-23 16:00:00,0.92,0.93,-0.01,-1.1,26.0,-0.009,No,Sin alerta
+P0438,Femenino,81,Hospitalización,2025-06-09 12:00:00,0.92,,,,,,,Sin alerta
+P0438,Femenino,81,Hospitalización,2025-06-11 04:00:00,0.81,0.92,-0.11,-12.0,40.0,-0.066,No,Sin alerta
+P0439,Masculino,30,UCI,2025-06-17 18:00:00,0.88,,,,,,,Sin alerta
+P0439,Masculino,30,UCI,2025-06-18 11:00:00,0.9,0.88,0.02,2.3,17.0,0.028,No,Sin alerta
+P0439,Masculino,30,UCI,2025-06-18 23:00:00,0.96,0.9,0.06,6.7,12.0,0.12,No,Sin alerta
+P0439,Masculino,30,UCI,2025-06-19 09:00:00,0.9,0.96,-0.06,-6.2,10.0,-0.144,No,Sin alerta
+P0440,Masculino,67,Consulta externa,2025-02-20 08:00:00,0.81,,,,,,,Sin alerta
+P0440,Masculino,67,Consulta externa,2025-03-04 13:00:00,0.85,0.81,0.04,4.9,293.0,0.003,No,Sin alerta
+P0440,Masculino,67,Consulta externa,2025-03-29 11:00:00,0.84,0.85,-0.01,-1.2,598.0,-0.0,No,Sin alerta
+P0440,Masculino,67,Consulta externa,2025-04-03 12:00:00,0.83,0.84,-0.01,-1.2,121.0,-0.002,No,Sin alerta
+P0440,Masculino,67,Consulta externa,2025-04-08 14:00:00,0.81,0.83,-0.02,-2.4,122.0,-0.004,No,Sin alerta
+P0441,Masculino,38,Hospitalización,2025-01-04 15:00:00,1.02,,,,,,,Sin alerta
+P0441,Masculino,38,Hospitalización,2025-01-05 18:00:00,1.05,1.02,0.03,2.9,27.0,0.027,No,Sin alerta
+P0441,Masculino,38,Hospitalización,2025-01-07 06:00:00,1.62,1.05,0.57,54.3,36.0,0.38,Sí,Cambio clínico
+P0442,Femenino,47,Consulta externa,2025-06-27 15:00:00,0.68,,,,,,,Sin alerta
+P0442,Femenino,47,Consulta externa,2025-07-07 16:00:00,0.73,0.68,0.05,7.4,241.0,0.005,No,Sin alerta
+P0442,Femenino,47,Consulta externa,2025-07-20 02:00:00,0.75,0.73,0.02,2.7,298.0,0.002,No,Sin alerta
+P0443,Masculino,40,Hospitalización,2025-05-25 05:00:00,1.17,,,,,,,Sin alerta
+P0443,Masculino,40,Hospitalización,2025-05-28 00:00:00,1.11,1.17,-0.06,-5.1,67.0,-0.021,No,Sin alerta
+P0443,Masculino,40,Hospitalización,2025-05-29 08:00:00,1.07,1.11,-0.04,-3.6,32.0,-0.03,No,Sin alerta
+P0443,Masculino,40,Hospitalización,2025-05-31 14:00:00,1.24,1.07,0.17,15.9,54.0,0.076,No,Sin alerta
+P0443,Masculino,40,Hospitalización,2025-06-01 17:00:00,2.49,1.24,1.25,100.8,27.0,1.111,Sí,Posible error
+P0444,Femenino,50,Consulta externa,2025-02-16 08:00:00,0.92,,,,,,,Sin alerta
+P0444,Femenino,50,Consulta externa,2025-03-05 17:00:00,0.95,0.92,0.03,3.3,417.0,0.002,No,Sin alerta
+P0444,Femenino,50,Consulta externa,2025-03-26 15:00:00,0.81,0.95,-0.14,-14.7,502.0,-0.007,No,Sin alerta
+P0444,Femenino,50,Consulta externa,2025-04-04 09:00:00,0.78,0.81,-0.03,-3.7,210.0,-0.003,No,Sin alerta
+P0444,Femenino,50,Consulta externa,2025-04-11 03:00:00,0.79,0.78,0.01,1.3,162.0,0.001,No,Sin alerta
+P0444,Femenino,50,Consulta externa,2025-04-27 07:00:00,0.76,0.79,-0.03,-3.8,388.0,-0.002,No,Sin alerta
+P0445,Masculino,27,Hospitalización,2025-03-13 04:00:00,0.76,,,,,,,Sin alerta
+P0445,Masculino,27,Hospitalización,2025-03-13 22:00:00,0.67,0.76,-0.09,-11.8,18.0,-0.12,No,Sin alerta
+P0445,Masculino,27,Hospitalización,2025-03-16 08:00:00,0.6,0.67,-0.07,-10.4,58.0,-0.029,No,Sin alerta
+P0445,Masculino,27,Hospitalización,2025-03-18 10:00:00,0.66,0.6,0.06,10.0,50.0,0.029,No,Sin alerta
+P0446,Femenino,21,Consulta externa,2025-03-05 13:00:00,0.5,,,,,,,Sin alerta
+P0446,Femenino,21,Consulta externa,2025-03-21 18:00:00,0.39,0.5,-0.11,-22.0,389.0,-0.007,Sí,Cambio clínico
+P0447,Masculino,29,Hospitalización,2025-05-12 06:00:00,1.0,,,,,,,Sin alerta
+P0447,Masculino,29,Hospitalización,2025-05-13 21:00:00,1.06,1.0,0.06,6.0,39.0,0.037,No,Sin alerta
+P0447,Masculino,29,Hospitalización,2025-05-16 07:00:00,1.03,1.06,-0.03,-2.8,58.0,-0.012,No,Sin alerta
+P0447,Masculino,29,Hospitalización,2025-05-17 08:00:00,0.93,1.03,-0.1,-9.7,25.0,-0.096,No,Sin alerta
+P0448,Masculino,27,UCI,2025-06-03 04:00:00,1.05,,,,,,,Sin alerta
+P0448,Masculino,27,UCI,2025-06-03 15:00:00,1.09,1.05,0.04,3.8,11.0,0.087,No,Sin alerta
+P0448,Masculino,27,UCI,2025-06-04 09:00:00,1.05,1.09,-0.04,-3.7,18.0,-0.053,No,Sin alerta
+P0448,Masculino,27,UCI,2025-06-05 07:00:00,1.15,1.05,0.1,9.5,22.0,0.109,No,Sin alerta
+P0448,Masculino,27,UCI,2025-06-06 07:00:00,0.96,1.15,-0.19,-16.5,24.0,-0.19,No,Sin alerta
+P0448,Masculino,27,UCI,2025-06-07 04:00:00,1.03,0.96,0.07,7.3,21.0,0.08,No,Sin alerta
+P0449,Masculino,23,Consulta externa,2025-05-21 23:00:00,1.73,,,,,,,Sin alerta
+P0449,Masculino,23,Consulta externa,2025-05-26 09:00:00,1.63,1.73,-0.1,-5.8,106.0,-0.023,No,Sin alerta
+P0449,Masculino,23,Consulta externa,2025-06-03 11:00:00,1.57,1.63,-0.06,-3.7,194.0,-0.007,No,Sin alerta
+P0449,Masculino,23,Consulta externa,2025-06-25 07:00:00,1.7,1.57,0.13,8.3,524.0,0.006,No,Sin alerta
+P0449,Masculino,23,Consulta externa,2025-07-05 22:00:00,1.5,1.7,-0.2,-11.8,255.0,-0.019,No,Sin alerta
+P0450,Femenino,65,Hospitalización,2025-05-14 12:00:00,0.81,,,,,,,Sin alerta
+P0450,Femenino,65,Hospitalización,2025-05-16 13:00:00,0.85,0.81,0.04,4.9,49.0,0.02,No,Sin alerta
+P0451,Masculino,35,Emergencia,2025-02-14 11:00:00,2.29,,,,,,,Sin alerta
+P0451,Masculino,35,Emergencia,2025-02-15 01:00:00,2.39,2.29,0.1,4.4,14.0,0.171,No,Sin alerta
+P0451,Masculino,35,Emergencia,2025-02-16 10:00:00,2.51,2.39,0.12,5.0,33.0,0.087,No,Sin alerta
+P0451,Masculino,35,Emergencia,2025-02-16 23:00:00,2.48,2.51,-0.03,-1.2,13.0,-0.055,No,Sin alerta
+P0452,Masculino,19,Consulta externa,2025-03-19 08:00:00,1.1,,,,,,,Sin alerta
+P0452,Masculino,19,Consulta externa,2025-04-13 18:00:00,1.07,1.1,-0.03,-2.7,610.0,-0.001,No,Sin alerta
+P0452,Masculino,19,Consulta externa,2025-05-12 20:00:00,1.07,1.07,0.0,0.0,698.0,0.0,No,Sin alerta
+P0452,Masculino,19,Consulta externa,2025-05-28 18:00:00,1.09,1.07,0.02,1.9,382.0,0.001,No,Sin alerta
+P0453,Masculino,52,Consulta externa,2025-04-20 12:00:00,1.12,,,,,,,Sin alerta
+P0453,Masculino,52,Consulta externa,2025-04-27 21:00:00,1.08,1.12,-0.04,-3.6,177.0,-0.005,No,Sin alerta
+P0454,Femenino,29,Consulta externa,2025-05-30 23:00:00,1.12,,,,,,,Sin alerta
+P0454,Femenino,29,Consulta externa,2025-06-24 23:00:00,1.22,1.12,0.1,8.9,600.0,0.004,No,Sin alerta
+P0455,Masculino,78,UCI,2025-05-03 21:00:00,1.26,,,,,,,Sin alerta
+P0455,Masculino,78,UCI,2025-05-04 10:00:00,1.37,1.26,0.11,8.7,13.0,0.203,No,Sin alerta
+P0455,Masculino,78,UCI,2025-05-04 17:00:00,1.35,1.37,-0.02,-1.5,7.0,-0.069,No,Sin alerta
+P0456,Femenino,82,Hospitalización,2025-01-10 07:00:00,0.77,,,,,,,Sin alerta
+P0456,Femenino,82,Hospitalización,2025-01-12 20:00:00,0.84,0.77,0.07,9.1,61.0,0.028,No,Sin alerta
+P0456,Femenino,82,Hospitalización,2025-01-14 23:00:00,0.83,0.84,-0.01,-1.2,51.0,-0.005,No,Sin alerta
+P0457,Femenino,63,Hospitalización,2025-04-18 07:00:00,1.1,,,,,,,Sin alerta
+P0457,Femenino,63,Hospitalización,2025-04-19 20:00:00,0.91,1.1,-0.19,-17.3,37.0,-0.123,No,Sin alerta
+P0457,Femenino,63,Hospitalización,2025-04-21 13:00:00,0.94,0.91,0.03,3.3,41.0,0.018,No,Sin alerta
+P0457,Femenino,63,Hospitalización,2025-04-23 01:00:00,1.0,0.94,0.06,6.4,36.0,0.04,No,Sin alerta
+P0457,Femenino,63,Hospitalización,2025-04-25 00:00:00,1.59,1.0,0.59,59.0,47.0,0.301,Sí,Posible error
+P0457,Femenino,63,Hospitalización,2025-04-27 02:00:00,1.33,1.59,-0.26,-16.4,50.0,-0.125,No,Sin alerta
+P0458,Masculino,45,Consulta externa,2025-06-28 00:00:00,1.01,,,,,,,Sin alerta
+P0458,Masculino,45,Consulta externa,2025-07-17 06:00:00,0.99,1.01,-0.02,-2.0,462.0,-0.001,No,Sin alerta
+P0458,Masculino,45,Consulta externa,2025-07-30 05:00:00,0.61,0.99,-0.38,-38.4,311.0,-0.029,Sí,Cambio clínico
+P0458,Masculino,45,Consulta externa,2025-08-22 12:00:00,0.67,0.61,0.06,9.8,559.0,0.003,No,Sin alerta
+P0458,Masculino,45,Consulta externa,2025-08-28 21:00:00,0.68,0.67,0.01,1.5,153.0,0.002,No,Sin alerta
+P0458,Masculino,45,Consulta externa,2025-09-04 05:00:00,0.25,0.68,-0.43,-63.2,152.0,-0.068,Sí,Cambio extremo
+P0459,Masculino,60,Hospitalización,2025-01-15 05:00:00,0.99,,,,,,,Sin alerta
+P0459,Masculino,60,Hospitalización,2025-01-17 15:00:00,2.09,0.99,1.1,111.1,58.0,0.455,Sí,Posible error
+P0459,Masculino,60,Hospitalización,2025-01-19 09:00:00,5.48,2.09,3.39,162.2,42.0,1.937,Sí,Cambio extremo
+P0459,Masculino,60,Hospitalización,2025-01-21 13:00:00,5.13,5.48,-0.35,-6.4,52.0,-0.162,Sí,Sin alerta
+P0459,Masculino,60,Hospitalización,2025-01-23 21:00:00,4.97,5.13,-0.16,-3.1,56.0,-0.069,No,Sin alerta
+P0459,Masculino,60,Hospitalización,2025-01-26 05:00:00,5.31,4.97,0.34,6.8,56.0,0.146,Sí,Sin alerta
+P0460,Masculino,37,Hospitalización,2025-05-10 01:00:00,0.82,,,,,,,Sin alerta
+P0460,Masculino,37,Hospitalización,2025-05-12 15:00:00,0.87,0.82,0.05,6.1,62.0,0.019,No,Sin alerta
+P0460,Masculino,37,Hospitalización,2025-05-14 17:00:00,0.83,0.87,-0.04,-4.6,50.0,-0.019,No,Sin alerta
+P0461,Femenino,56,Emergencia,2025-06-16 04:00:00,1.01,,,,,,,Sin alerta
+P0461,Femenino,56,Emergencia,2025-06-16 14:00:00,3.48,1.01,2.47,244.6,10.0,5.928,Sí,Cambio extremo
+P0462,Femenino,46,Consulta externa,2025-01-02 07:00:00,0.82,,,,,,,Sin alerta
+P0462,Femenino,46,Consulta externa,2025-01-29 23:00:00,0.79,0.82,-0.03,-3.7,664.0,-0.001,No,Sin alerta
+P0462,Femenino,46,Consulta externa,2025-02-19 08:00:00,0.75,0.79,-0.04,-5.1,489.0,-0.002,No,Sin alerta
+P0463,Masculino,60,Hospitalización,2025-04-13 03:00:00,1.27,,,,,,,Sin alerta
+P0463,Masculino,60,Hospitalización,2025-04-14 14:00:00,1.35,1.27,0.08,6.3,35.0,0.055,No,Sin alerta
+P0464,Femenino,37,Hospitalización,2025-02-12 10:00:00,2.55,,,,,,,Sin alerta
+P0464,Femenino,37,Hospitalización,2025-02-13 07:00:00,2.63,2.55,0.08,3.1,21.0,0.091,No,Sin alerta
+P0464,Femenino,37,Hospitalización,2025-02-15 00:00:00,4.02,2.63,1.39,52.9,41.0,0.814,Sí,Cambio clínico
+P0464,Femenino,37,Hospitalización,2025-02-17 23:00:00,4.41,4.02,0.39,9.7,71.0,0.132,Sí,Sin alerta
+P0465,Masculino,69,Hospitalización,2025-04-19 18:00:00,0.92,,,,,,,Sin alerta
+P0465,Masculino,69,Hospitalización,2025-04-20 19:00:00,0.97,0.92,0.05,5.4,25.0,0.048,No,Sin alerta
+P0466,Masculino,77,Hospitalización,2025-03-06 04:00:00,1.47,,,,,,,Sin alerta
+P0466,Masculino,77,Hospitalización,2025-03-08 10:00:00,1.35,1.47,-0.12,-8.2,54.0,-0.053,No,Sin alerta
+P0467,Femenino,77,Hospitalización,2025-06-13 08:00:00,0.69,,,,,,,Sin alerta
+P0467,Femenino,77,Hospitalización,2025-06-14 08:00:00,0.7,0.69,0.01,1.4,24.0,0.01,No,Sin alerta
+P0467,Femenino,77,Hospitalización,2025-06-17 06:00:00,0.73,0.7,0.03,4.3,70.0,0.01,No,Sin alerta
+P0467,Femenino,77,Hospitalización,2025-06-18 07:00:00,1.2,0.73,0.47,64.4,25.0,0.451,Sí,Posible error
+P0468,Femenino,59,Consulta externa,2025-04-21 18:00:00,0.74,,,,,,,Sin alerta
+P0468,Femenino,59,Consulta externa,2025-05-07 18:00:00,1.47,0.74,0.73,98.6,384.0,0.046,Sí,Posible error
+P0468,Femenino,59,Consulta externa,2025-06-02 10:00:00,0.86,1.47,-0.61,-41.5,616.0,-0.024,Sí,Posible error
+P0468,Femenino,59,Consulta externa,2025-06-09 02:00:00,0.75,0.86,-0.11,-12.8,160.0,-0.016,No,Sin alerta
+P0468,Femenino,59,Consulta externa,2025-07-04 12:00:00,0.76,0.75,0.01,1.3,610.0,0.0,No,Sin alerta
+P0469,Masculino,19,Hospitalización,2025-02-12 20:00:00,1.48,,,,,,,Sin alerta
+P0469,Masculino,19,Hospitalización,2025-02-15 08:00:00,1.45,1.48,-0.03,-2.0,60.0,-0.012,No,Sin alerta
+P0470,Masculino,84,Hospitalización,2025-05-30 04:00:00,1.34,,,,,,,Sin alerta
+P0470,Masculino,84,Hospitalización,2025-06-01 04:00:00,0.85,1.34,-0.49,-36.6,48.0,-0.245,Sí,Posible error
+P0470,Masculino,84,Hospitalización,2025-06-03 15:00:00,3.38,0.85,2.53,297.6,59.0,1.029,Sí,Posible error
+P0471,Femenino,68,Hospitalización,2025-06-02 03:00:00,0.93,,,,,,,Sin alerta
+P0471,Femenino,68,Hospitalización,2025-06-04 03:00:00,0.97,0.93,0.04,4.3,48.0,0.02,No,Sin alerta
+P0471,Femenino,68,Hospitalización,2025-06-06 17:00:00,1.07,0.97,0.1,10.3,62.0,0.039,No,Sin alerta
+P0471,Femenino,68,Hospitalización,2025-06-08 19:00:00,1.09,1.07,0.02,1.9,50.0,0.01,No,Sin alerta
+P0471,Femenino,68,Hospitalización,2025-06-10 15:00:00,1.12,1.09,0.03,2.8,44.0,0.016,No,Sin alerta
+P0472,Masculino,57,Emergencia,2025-06-23 10:00:00,0.91,,,,,,,Sin alerta
+P0472,Masculino,57,Emergencia,2025-06-24 11:00:00,0.88,0.91,-0.03,-3.3,25.0,-0.029,No,Sin alerta
+P0472,Masculino,57,Emergencia,2025-06-24 21:00:00,0.85,0.88,-0.03,-3.4,10.0,-0.072,No,Sin alerta
+P0472,Masculino,57,Emergencia,2025-06-26 18:00:00,0.88,0.85,0.03,3.5,45.0,0.016,No,Sin alerta
+P0472,Masculino,57,Emergencia,2025-06-28 00:00:00,0.53,0.88,-0.35,-39.8,30.0,-0.28,Sí,Cambio clínico
+P0473,Femenino,50,UCI,2025-03-08 06:00:00,0.81,,,,,,,Sin alerta
+P0473,Femenino,50,UCI,2025-03-08 16:00:00,0.56,0.81,-0.25,-30.9,10.0,-0.6,Sí,Cambio clínico
+P0473,Femenino,50,UCI,2025-03-09 15:00:00,0.25,0.56,-0.31,-55.4,23.0,-0.323,Sí,Cambio extremo
+P0473,Femenino,50,UCI,2025-03-09 21:00:00,0.26,0.25,0.01,4.0,6.0,0.04,No,Sin alerta
+P0473,Femenino,50,UCI,2025-03-10 21:00:00,0.27,0.26,0.01,3.8,24.0,0.01,No,Sin alerta
+P0473,Femenino,50,UCI,2025-03-11 03:00:00,0.26,0.27,-0.01,-3.7,6.0,-0.04,No,Sin alerta
+P0474,Femenino,67,Consulta externa,2025-02-05 11:00:00,0.76,,,,,,,Sin alerta
+P0474,Femenino,67,Consulta externa,2025-03-06 03:00:00,0.78,0.76,0.02,2.6,688.0,0.001,No,Sin alerta
+P0474,Femenino,67,Consulta externa,2025-03-13 14:00:00,0.79,0.78,0.01,1.3,179.0,0.001,No,Sin alerta
+P0474,Femenino,67,Consulta externa,2025-03-28 14:00:00,0.82,0.79,0.03,3.8,360.0,0.002,No,Sin alerta
+P0474,Femenino,67,Consulta externa,2025-04-27 11:00:00,0.78,0.82,-0.04,-4.9,717.0,-0.001,No,Sin alerta
+P0474,Femenino,67,Consulta externa,2025-05-16 08:00:00,1.85,0.78,1.07,137.2,453.0,0.057,Sí,Posible error
+P0475,Femenino,44,Consulta externa,2025-02-21 01:00:00,0.93,,,,,,,Sin alerta
+P0475,Femenino,44,Consulta externa,2025-03-08 13:00:00,0.88,0.93,-0.05,-5.4,372.0,-0.003,No,Sin alerta
+P0475,Femenino,44,Consulta externa,2025-04-01 16:00:00,1.14,0.88,0.26,29.5,579.0,0.011,Sí,Cambio clínico
+P0476,Masculino,37,Consulta externa,2025-04-22 08:00:00,1.09,,,,,,,Sin alerta
+P0476,Masculino,37,Consulta externa,2025-05-12 20:00:00,1.02,1.09,-0.07,-6.4,492.0,-0.003,No,Sin alerta
+P0476,Masculino,37,Consulta externa,2025-05-20 05:00:00,0.95,1.02,-0.07,-6.9,177.0,-0.009,No,Sin alerta
+P0476,Masculino,37,Consulta externa,2025-06-12 00:00:00,0.88,0.95,-0.07,-7.4,547.0,-0.003,No,Sin alerta
+P0476,Masculino,37,Consulta externa,2025-07-08 05:00:00,0.97,0.88,0.09,10.2,629.0,0.003,No,Sin alerta
+P0477,Femenino,23,Consulta externa,2025-04-21 07:00:00,0.66,,,,,,,Sin alerta
+P0477,Femenino,23,Consulta externa,2025-05-14 02:00:00,0.79,0.66,0.13,19.7,547.0,0.006,No,Sin alerta
+P0478,Femenino,26,Emergencia,2025-05-14 06:00:00,1.13,,,,,,,Sin alerta
+P0478,Femenino,26,Emergencia,2025-05-15 03:00:00,0.99,1.13,-0.14,-12.4,21.0,-0.16,No,Sin alerta
+P0478,Femenino,26,Emergencia,2025-05-15 19:00:00,0.93,0.99,-0.06,-6.1,16.0,-0.09,No,Sin alerta
+P0478,Femenino,26,Emergencia,2025-05-16 19:00:00,0.86,0.93,-0.07,-7.5,24.0,-0.07,No,Sin alerta
+P0478,Femenino,26,Emergencia,2025-05-18 08:00:00,0.8,0.86,-0.06,-7.0,37.0,-0.039,No,Sin alerta
+P0478,Femenino,26,Emergencia,2025-05-19 00:00:00,0.74,0.8,-0.06,-7.5,16.0,-0.09,No,Sin alerta
+P0479,Masculino,58,Hospitalización,2025-06-07 00:00:00,1.14,,,,,,,Sin alerta
+P0479,Masculino,58,Hospitalización,2025-06-08 22:00:00,1.18,1.14,0.04,3.5,46.0,0.021,No,Sin alerta
+P0480,Masculino,32,Hospitalización,2025-04-30 13:00:00,0.93,,,,,,,Sin alerta
+P0480,Masculino,32,Hospitalización,2025-05-01 20:00:00,1.28,0.93,0.35,37.6,31.0,0.271,Sí,Cambio clínico
+P0480,Masculino,32,Hospitalización,2025-05-04 02:00:00,1.4,1.28,0.12,9.4,54.0,0.053,No,Sin alerta
+P0480,Masculino,32,Hospitalización,2025-05-05 17:00:00,1.92,1.4,0.52,37.1,39.0,0.32,Sí,Cambio clínico
+P0481,Femenino,21,Hospitalización,2025-06-20 00:00:00,0.61,,,,,,,Sin alerta
+P0481,Femenino,21,Hospitalización,2025-06-20 19:00:00,0.65,0.61,0.04,6.6,19.0,0.051,No,Sin alerta
+P0481,Femenino,21,Hospitalización,2025-06-23 00:00:00,0.89,0.65,0.24,36.9,53.0,0.109,Sí,Cambio clínico
+P0482,Femenino,45,Hospitalización,2025-03-17 13:00:00,0.66,,,,,,,Sin alerta
+P0482,Femenino,45,Hospitalización,2025-03-19 14:00:00,0.72,0.66,0.06,9.1,49.0,0.029,No,Sin alerta
+P0482,Femenino,45,Hospitalización,2025-03-22 00:00:00,0.58,0.72,-0.14,-19.4,58.0,-0.058,No,Sin alerta
+P0482,Femenino,45,Hospitalización,2025-03-24 11:00:00,0.67,0.58,0.09,15.5,59.0,0.037,No,Sin alerta
+P0482,Femenino,45,Hospitalización,2025-03-25 18:00:00,0.84,0.67,0.17,25.4,31.0,0.132,Sí,Cambio clínico
+P0482,Femenino,45,Hospitalización,2025-03-28 17:00:00,0.88,0.84,0.04,4.8,71.0,0.014,No,Sin alerta
+P0483,Masculino,40,Emergencia,2025-01-14 23:00:00,1.09,,,,,,,Sin alerta
+P0483,Masculino,40,Emergencia,2025-01-16 14:00:00,0.96,1.09,-0.13,-11.9,39.0,-0.08,No,Sin alerta
+P0483,Masculino,40,Emergencia,2025-01-17 03:00:00,0.91,0.96,-0.05,-5.2,13.0,-0.092,No,Sin alerta
+P0483,Masculino,40,Emergencia,2025-01-18 04:00:00,0.87,0.91,-0.04,-4.4,25.0,-0.038,No,Sin alerta
+P0483,Masculino,40,Emergencia,2025-01-19 20:00:00,0.9,0.87,0.03,3.4,40.0,0.018,No,Sin alerta
+P0484,Femenino,44,Emergencia,2025-03-28 05:00:00,1.0,,,,,,,Sin alerta
+P0484,Femenino,44,Emergencia,2025-03-28 23:00:00,1.05,1.0,0.05,5.0,18.0,0.067,No,Sin alerta
+P0484,Femenino,44,Emergencia,2025-03-29 11:00:00,1.08,1.05,0.03,2.9,12.0,0.06,No,Sin alerta
+P0484,Femenino,44,Emergencia,2025-03-31 08:00:00,1.18,1.08,0.1,9.3,45.0,0.053,No,Sin alerta
+P0485,Masculino,85,Hospitalización,2025-06-23 00:00:00,1.2,,,,,,,Sin alerta
+P0485,Masculino,85,Hospitalización,2025-06-24 00:00:00,1.44,1.2,0.24,20.0,24.0,0.24,Sí,Posible error
+P0485,Masculino,85,Hospitalización,2025-06-25 02:00:00,1.51,1.44,0.07,4.9,26.0,0.065,No,Sin alerta
+P0485,Masculino,85,Hospitalización,2025-06-26 22:00:00,1.56,1.51,0.05,3.3,44.0,0.027,No,Sin alerta
+P0485,Masculino,85,Hospitalización,2025-06-29 06:00:00,1.72,1.56,0.16,10.3,56.0,0.069,No,Sin alerta
+P0485,Masculino,85,Hospitalización,2025-06-30 17:00:00,1.6,1.72,-0.12,-7.0,35.0,-0.082,No,Sin alerta
+P0486,Femenino,51,UCI,2025-02-08 18:00:00,0.48,,,,,,,Sin alerta
+P0486,Femenino,51,UCI,2025-02-09 02:00:00,0.53,0.48,0.05,10.4,8.0,0.15,No,Sin alerta
+P0486,Femenino,51,UCI,2025-02-09 15:00:00,0.57,0.53,0.04,7.5,13.0,0.074,No,Sin alerta
+P0486,Femenino,51,UCI,2025-02-10 09:00:00,0.6,0.57,0.03,5.3,18.0,0.04,No,Sin alerta
+P0486,Femenino,51,UCI,2025-02-11 03:00:00,0.6,0.6,0.0,0.0,18.0,0.0,No,Sin alerta
+P0487,Masculino,85,Consulta externa,2025-02-26 00:00:00,1.15,,,,,,,Sin alerta
+P0487,Masculino,85,Consulta externa,2025-03-26 15:00:00,1.21,1.15,0.06,5.2,687.0,0.002,No,Sin alerta
+P0487,Masculino,85,Consulta externa,2025-04-11 11:00:00,1.13,1.21,-0.08,-6.6,380.0,-0.005,No,Sin alerta
+P0487,Masculino,85,Consulta externa,2025-05-02 17:00:00,2.31,1.13,1.18,104.4,510.0,0.056,Sí,Posible error
+P0487,Masculino,85,Consulta externa,2025-05-30 23:00:00,1.6,2.31,-0.71,-30.7,678.0,-0.025,Sí,Cambio clínico
+P0488,Femenino,35,Consulta externa,2025-06-29 00:00:00,0.94,,,,,,,Sin alerta
+P0488,Femenino,35,Consulta externa,2025-07-02 11:00:00,0.97,0.94,0.03,3.2,83.0,0.009,No,Sin alerta
+P0488,Femenino,35,Consulta externa,2025-07-09 01:00:00,1.35,0.97,0.38,39.2,158.0,0.058,Sí,Posible error
+P0489,Masculino,24,Consulta externa,2025-01-01 08:00:00,1.12,,,,,,,Sin alerta
+P0489,Masculino,24,Consulta externa,2025-01-18 13:00:00,0.98,1.12,-0.14,-12.5,413.0,-0.008,No,Sin alerta
+P0490,Femenino,32,Emergencia,2025-04-22 08:00:00,0.85,,,,,,,Sin alerta
+P0490,Femenino,32,Emergencia,2025-04-22 15:00:00,0.84,0.85,-0.01,-1.2,7.0,-0.034,No,Sin alerta
+P0491,Masculino,62,Hospitalización,2025-03-23 22:00:00,1.31,,,,,,,Sin alerta
+P0491,Masculino,62,Hospitalización,2025-03-25 17:00:00,1.27,1.31,-0.04,-3.1,43.0,-0.022,No,Sin alerta
+P0492,Masculino,38,Emergencia,2025-02-19 06:00:00,0.72,,,,,,,Sin alerta
+P0492,Masculino,38,Emergencia,2025-02-20 05:00:00,0.75,0.72,0.03,4.2,23.0,0.031,No,Sin alerta
+P0492,Masculino,38,Emergencia,2025-02-20 13:00:00,0.74,0.75,-0.01,-1.3,8.0,-0.03,No,Sin alerta
+P0493,Masculino,35,Consulta externa,2025-05-24 11:00:00,0.71,,,,,,,Sin alerta
+P0493,Masculino,35,Consulta externa,2025-06-12 03:00:00,0.77,0.71,0.06,8.5,448.0,0.003,No,Sin alerta
+P0493,Masculino,35,Consulta externa,2025-06-30 03:00:00,0.74,0.77,-0.03,-3.9,432.0,-0.002,No,Sin alerta
+P0493,Masculino,35,Consulta externa,2025-07-19 04:00:00,0.73,0.74,-0.01,-1.4,457.0,-0.001,No,Sin alerta
+P0494,Masculino,79,Consulta externa,2025-05-12 07:00:00,0.85,,,,,,,Sin alerta
+P0494,Masculino,79,Consulta externa,2025-06-06 10:00:00,0.88,0.85,0.03,3.5,603.0,0.001,No,Sin alerta
+P0495,Femenino,66,Emergencia,2025-03-21 00:00:00,0.83,,,,,,,Sin alerta
+P0495,Femenino,66,Emergencia,2025-03-21 23:00:00,0.8,0.83,-0.03,-3.6,23.0,-0.031,No,Sin alerta
+P0495,Femenino,66,Emergencia,2025-03-23 14:00:00,0.83,0.8,0.03,3.7,39.0,0.018,No,Sin alerta
+P0495,Femenino,66,Emergencia,2025-03-25 05:00:00,0.82,0.83,-0.01,-1.2,39.0,-0.006,No,Sin alerta
+P0495,Femenino,66,Emergencia,2025-03-26 19:00:00,0.8,0.82,-0.02,-2.4,38.0,-0.013,No,Sin alerta
+P0495,Femenino,66,Emergencia,2025-03-27 23:00:00,0.75,0.8,-0.05,-6.3,28.0,-0.043,No,Sin alerta
+P0496,Femenino,31,Hospitalización,2025-04-09 16:00:00,0.67,,,,,,,Sin alerta
+P0496,Femenino,31,Hospitalización,2025-04-12 00:00:00,0.73,0.67,0.06,9.0,56.0,0.026,No,Sin alerta
+P0496,Femenino,31,Hospitalización,2025-04-14 15:00:00,0.51,0.73,-0.22,-30.1,63.0,-0.084,Sí,Cambio clínico
+P0496,Femenino,31,Hospitalización,2025-04-17 11:00:00,0.47,0.51,-0.04,-7.8,68.0,-0.014,No,Sin alerta
+P0497,Masculino,60,UCI,2025-06-16 14:00:00,1.31,,,,,,,Sin alerta
+P0497,Masculino,60,UCI,2025-06-16 23:00:00,1.39,1.31,0.08,6.1,9.0,0.213,No,Sin alerta
+P0497,Masculino,60,UCI,2025-06-17 21:00:00,1.39,1.39,0.0,0.0,22.0,0.0,No,Sin alerta
+P0497,Masculino,60,UCI,2025-06-18 05:00:00,1.31,1.39,-0.08,-5.8,8.0,-0.24,No,Sin alerta
+P0497,Masculino,60,UCI,2025-06-19 00:00:00,1.15,1.31,-0.16,-12.2,19.0,-0.202,No,Sin alerta
+P0497,Masculino,60,UCI,2025-06-19 08:00:00,1.91,1.15,0.76,66.1,8.0,2.28,Sí,Cambio clínico
+P0498,Masculino,75,Emergencia,2025-05-09 04:00:00,0.98,,,,,,,Sin alerta
+P0498,Masculino,75,Emergencia,2025-05-10 07:00:00,1.19,0.98,0.21,21.4,27.0,0.187,Sí,Posible error
+P0498,Masculino,75,Emergencia,2025-05-11 17:00:00,1.06,1.19,-0.13,-10.9,34.0,-0.092,No,Sin alerta
+P0498,Masculino,75,Emergencia,2025-05-12 01:00:00,1.09,1.06,0.03,2.8,8.0,0.09,No,Sin alerta
+P0498,Masculino,75,Emergencia,2025-05-13 20:00:00,0.99,1.09,-0.1,-9.2,43.0,-0.056,No,Sin alerta
+P0499,Femenino,69,Consulta externa,2025-06-17 16:00:00,0.95,,,,,,,Sin alerta
+P0499,Femenino,69,Consulta externa,2025-07-06 18:00:00,0.94,0.95,-0.01,-1.1,458.0,-0.001,No,Sin alerta
+P0499,Femenino,69,Consulta externa,2025-07-24 12:00:00,0.96,0.94,0.02,2.1,426.0,0.001,No,Sin alerta
+P0500,Masculino,20,Hospitalización,2025-04-19 04:00:00,1.04,,,,,,,Sin alerta
+P0500,Masculino,20,Hospitalización,2025-04-22 00:00:00,1.05,1.04,0.01,1.0,68.0,0.004,No,Sin alerta
+P0500,Masculino,20,Hospitalización,2025-04-25 00:00:00,0.97,1.05,-0.08,-7.6,72.0,-0.027,No,Sin alerta
+P0500,Masculino,20,Hospitalización,2025-04-26 09:00:00,0.97,0.97,0.0,0.0,33.0,0.0,No,Sin alerta
